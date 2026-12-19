@@ -22,3 +22,10 @@ There are no macros, figures or mathematics. `./scan validate` is clean, and eve
 ## Conventions to add
 - A citation of a chapter section printed with a small-capital roman numeral ("III. § 2") is written in ordinary capitals, with non-breaking spaces around "§".
 - A preface's signature and its place and date are plain paragraphs.
+
+## Checked against `transcription/conventions.md` (19 December)
+
+This entry was written before the book conventions reached `main`. Checked against them afterwards:
+
+- No changes needed.
+- Cross-references, by the reviewer's rule (`conventions.md`): every reference to another chapter's article is now an `xref` to its `xml:id`, and PreTeXt prints its own number for it. Changed here: III. § 2. They resolve once those entries are merged; the full trial merge resolves every one.
