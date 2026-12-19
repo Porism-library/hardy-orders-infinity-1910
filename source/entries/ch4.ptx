@@ -140,7 +140,7 @@
             <md>
                 f = \surd(x)\,(lx)^2\, e^{\surd(lx)\,(l_2 x)^2\, e^{\surd(l_2 x)\,(l_3 x)^2}}.
             </md>
-            If we omit one or more of the parts of the expression of <m>f</m> we obtain another function whose increase differs more or less widely from that of <m>f</m>. The question arises as to which parts are of the greatest and which of the least importance; <foreign>i.e.</foreign> as to which are the parts whose omission affects the increase of <m>f</m> most or least fundamentally.
+            If we omit one or more of the parts of the expression of <m>f</m> we obtain another function whose increase differs more or less widely from that of <m>f</m>. The question arises as to which parts are of the greatest and which of the least importance; <foreign xml:lang="la">i.e.</foreign> as to which are the parts whose omission affects the increase of <m>f</m> most or least fundamentally.
         </p>
         <p>
             Taking logarithms we find
@@ -232,7 +232,7 @@
             </md>
         </p>
         <p>
-            And Pincherle<!-- Original: footnote §, p. 25 --><fn><foreign>l.c.</foreign> (see p. 13 above)<!-- XREF: Pincherle's work, cited on p. 13 (chapter II) -->.</fn> has pointed out that these laws are in any case inconsistent with the maintenance of the laws of algebra in their entirety. Thus if
+            And Pincherle<!-- Original: footnote §, p. 25 --><fn><foreign xml:lang="la">l.c.</foreign> (see p. 13 above)<!-- XREF: Pincherle's work, cited on p. 13 (chapter II) -->.</fn> has pointed out that these laws are in any case inconsistent with the maintenance of the laws of algebra in their entirety. Thus if
             <md>
                 Ox = 1, \quad Olx = \lambda,
             </md>
@@ -246,7 +246,7 @@
             </md>
         </p>
         <p>
-            Pincherle has suggested another system of notation; but the best yet formulated is Borel's<!-- Original: footnote ‖, p. 25 --><fn><pubtitle>Leçons sur les séries à termes positifs</pubtitle>, pp. 35 <foreign>et seq.</foreign>; for further information see his recently published <pubtitle>Leçons sur la théorie de la croissance</pubtitle>, pp. 14 <foreign>et seq.</foreign></fn>. Borel preserves the three laws (i), (ii), (iii), the
+            Pincherle has suggested another system of notation; but the best yet formulated is Borel's<!-- Original: footnote ‖, p. 25 --><fn><pubtitle>Leçons sur les séries à termes positifs</pubtitle>, pp. 35 <foreign xml:lang="la">et seq.</foreign>; for further information see his recently published <pubtitle>Leçons sur la théorie de la croissance</pubtitle>, pp. 14 <foreign xml:lang="la">et seq.</foreign></fn>. Borel preserves the three laws (i), (ii), (iii), the
             <!-- page 26 (PDF 40) -->
             commutative law of addition, and the associative law of multiplication. But multiplication is no longer commutative, and only distributive on one side<!-- Original: footnote *, p. 26 (printed below the heading of chapter V) --><fn><m>(a + b)c = ac + bc</m>, but in general <m>a(b + c) \neq ab + ac</m>.</fn>. He would denote the orders of
             <md>

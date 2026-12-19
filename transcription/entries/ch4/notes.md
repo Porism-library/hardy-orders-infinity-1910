@@ -97,3 +97,11 @@ Nothing.
 The Tesseract layer was good for the prose (a few misread words, such as "plansible",
 "faunction", "valnes", "wight", corrected from the image) and useless for mathematics; the "[set sideways on the page: ...]" passages on
 PDF 36 and 38 are the displays, read from the image.
+
+## Checked against `transcription/conventions.md` (19 December)
+
+This entry was written before the book conventions reached `main`. Checked against them afterwards:
+
+- Macro line replaced by the book macro `\asympbar` (`\mathrel{{\asymp}\mkern-14mu{-}}`, ≍ with a bar laid over it; checked in a xelatex build).
+- `foreign` for i.e., l.c., et seq. now carries `xml:lang="la"` (4).
+- The a/α readings below were already by glyph and stay. The glyph description in judgment 1 is reversed against the book convention: α is the heavier letter hooked at the top left, a the round bowl with a stem. The readings themselves were checked at 900–1200 dpi and agree with the convention.
