@@ -21,7 +21,7 @@
         </p>
 
         <p>
-            It may be well to repeat (cf. I. § 4<!-- XREF: chapter I (ch1), § 4 -->) that <m>f</m> and <m>\phi</m> are always supposed to be (at any rate for <m>x \gt x_0</m>) positive, continuous, and monotonic, unless the contrary is stated or clearly implied.
+            It may be well to repeat (cf. <xref ref="ch1-art-4"/>) that <m>f</m> and <m>\phi</m> are always supposed to be (at any rate for <m>x \gt x_0</m>) positive, continuous, and monotonic, unless the contrary is stated or clearly implied.
             Some of our conclusions are valid under more general conditions; but the case thus defined, and the corresponding case in which <m>f</m> or <m>\phi</m> or both of them are negative, are the only cases of importance.
         </p>
 
@@ -89,7 +89,7 @@
 
         <!-- Small type in the original: this paragraph -->
         <p>
-            In interpreting this statement regard must be paid to the conventions laid down in I. § 4<!-- XREF: chapter I (ch1), § 4 -->.
+            In interpreting this statement regard must be paid to the conventions laid down in <xref ref="ch1-art-4"/>.
             Thus if <m>f \succ \phi \succ 1</m>, <m>f'</m> and <m>\phi'</m> are positive, and <m>f' \succ \phi'</m>.
             But if <m>f \succ 1 \succ \phi</m>, <m>\phi</m> is a decreasing function and <m>\phi' \lt 0</m>.
             In this case <m>f' \succ -\phi'</m>, a relation which we have agreed to denote by <m>f' \succ \phi'</m>.
@@ -130,7 +130,7 @@
         <title>Differentiation of <m>L</m>-functions</title>
 
         <p>
-            If <m>f</m> and <m>\phi</m> are <m>L</m>-functions, so are <m>f'</m> and <m>\phi'</m>, and one of the relations <m>f' \succ \phi'</m>, <m>f' \asympbar \phi'</m>, <m>f' \prec \phi'</m> certainly holds (III. § 2<!-- XREF: chapter III (ch3), § 2 -->).
+            If <m>f</m> and <m>\phi</m> are <m>L</m>-functions, so are <m>f'</m> and <m>\phi'</m>, and one of the relations <m>f' \succ \phi'</m>, <m>f' \asympbar \phi'</m>, <m>f' \prec \phi'</m> certainly holds (<xref ref="ch3-art-2"/>).
             Thus in this case <em>both differentiation and integration are always legitimate</em><!-- Original: footnote * on page 38 --><fn>A tacit assumption to this effect underlies much of Du Bois-Reymond's work.</fn><mdash/>this statement, however, being subject to certain exceptions in the cases in which <m>f \asymp 1</m> or <m>\phi \asymp 1</m>.
         </p>
 
@@ -157,7 +157,7 @@
                 <mrow>f'/f \succ 1,\ \log f \succ x,</mrow>
             </md>
             and so <m>\log f \gt \Delta x</m> for <m>x \gt x_0</m>, <ie/> <m>f \gt e^{\Delta x}</m>, or, what is the same thing, <m>f \succ e^{\Delta x}</m>.
-            The last clause of the theorem follows at once from III. § 4<!-- XREF: chapter III (ch3), § 4 -->.
+            The last clause of the theorem follows at once from <xref ref="ch3-art-4"/>.
         </p>
 
         <!-- Original: 2. (italic statement without a heading), page 38 -->
