@@ -2,7 +2,754 @@
 <!-- Original: II. Scales of infinity in general -->
 <chapter xml:id="ch2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Scales of infinity in general</title>
-    <p>
-        Not yet transcribed (printed pages 7-16).
-    </p>
+    <!-- page 7 (PDF 21): the chapter begins below the end of chapter I -->
+
+    <!-- Original: § 1 -->
+    <section xml:id="ch2-art-1">
+        <title/>
+        <p>
+            If we start from a function <m>\phi</m>, such that <m>\phi \succ 1</m>, we can, in a
+            variety of ways, form a series of functions
+            <md>
+                \phi_1 = \phi,\quad \phi_2,\quad \phi_3,\quad \dots,\quad \phi_n,\quad \dots
+            </md>
+            such that the increase of each function is greater than that of its
+            predecessor.  Such a sequence of functions we shall denote for shortness
+            by <m>(\phi_n)</m>.
+        </p>
+        <p>
+            One obvious method is to take <m>\phi_n = \phi^n</m>.  Another is as follows:
+            If <m>\phi \succ x</m>, it is clear that
+            <md>
+                \phi\{\phi(x)\}/\phi(x) \rightarrow \infty,
+            </md>
+            <!-- page 8 (PDF 22) -->
+            and so <m>\phi_2(x) = \phi\phi(x) \succ \phi(x)</m>; similarly
+            <m>\phi_3(x) = \phi\phi_2(x) \succ \phi_2(x)</m>, and so on<!-- Original: footnote * on page 8 --><fn>For some results as to the increase of such iterated functions see VII. §&#xa0;2 (vi).<!-- XREF: chapter VII (ch7), § 2 (vi) --></fn>.
+        </p>
+        <p>
+            Thus the first method, with <m>\phi = x</m>, gives the scale <m>x</m>, <m>x^2</m>,
+            <m>x^3</m>, <m>\dots</m> or <m>(x^n)</m>; the second, with <m>\phi = x^2</m>, gives the
+            scale <m>x^2</m>, <m>x^4</m>, <m>x^8</m>, <m>\dots</m> or <m>(x^{2^n})</m>.
+        </p>
+        <!-- Small type in the original: the next paragraph -->
+        <p>
+            These scales are <em>enumerable</em> scales, formed by a simple progression of
+            functions.  We can also, of course, by replacing the integral parameter <m>n</m> by
+            a continuous parameter <m>a</m>, define scales containing a non-enumerable
+            multiplicity of functions: the simplest is <m>(x^a)</m>, where <m>a</m> is any
+            positive number.  But such scales fill a subordinate <em>rôle</em> in the theory.
+        </p>
+        <p>
+            It is obvious that we can always insert a new term (and therefore, of course, any
+            number of new terms) in a scale at the beginning or between any two terms: thus
+            <m>\surd\phi</m> (or <m>\phi^a</m>, where <m>a</m> is any positive number less than
+            unity) has an increase less than that of any term of the scale, and
+            <m>\surd(\phi_n\phi_{n+1})</m> or <m>\phi_n^a\phi_{n+1}^{1-a}</m> has an increase
+            intermediate between those of <m>\phi_n</m> and <m>\phi_{n+1}</m>.  A less obvious
+            and far more important theorem is the following
+        </p>
+        <!-- Original: unnumbered, bold run-in head "Theorem of Paul du Bois-Reymond.", page 8 -->
+        <theorem xml:id="ch2-theorem-du-bois-reymond">
+            <creator>Paul du Bois-Reymond</creator>
+            <statement>
+                <p>
+                    Given any ascending scale of increasing functions <m>\phi_n</m>, i.e. a
+                    series of functions such that
+                    <m>\phi_1 \prec \phi_2 \prec \phi_3 \prec \dots</m>, we can always find a
+                    function <m>f</m> which increases more rapidly than any function of the
+                    scale, i.e. which satisfies the relation <m>\phi_n \prec f</m> for all values
+                    of <m>n</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            In view of the fundamental importance of this theorem we shall give two entirely
+            different proofs.
+        </p>
+    </section>
+
+    <!-- Original: § 2 -->
+    <section xml:id="ch2-art-2">
+        <title/>
+        <p>
+            (i) We know that <m>\phi_{n+1} \succ \phi_n</m> for all values of <m>n</m>, but this,
+            of course, does not necessarily imply that <m>\phi_{n+1} \geqslant \phi_n</m> for all
+            values of <m>x</m> and <m>n</m> in question<!-- Original: footnote † on page 8 --><fn><m>\phi_{n+1} \succ \phi_n</m> implies <m>\phi_{n+1} > \phi_n</m> for sufficiently large values of <m>x</m>, say for <m>x > x_n</m>.  But <m>x_n</m> may tend to <m>\infty</m> with <m>n</m>.  Thus if <m>\phi_n = x^n/n!</m> we have <m>x_n = n + 1</m>.</fn>.
+            We can, however, construct a new scale of functions <m>\psi_n</m> such that
+        </p>
+        <p>
+            (<em>a</em>) <m>\psi_n</m> is identical with <m>\phi_n</m> for all values of
+            <m>x</m> from a certain value <m>x_n</m> onwards (<m>x_n</m>, of course, depending
+            upon <m>n</m>);
+        </p>
+        <p>
+            (<em>b</em>) <m>\psi_{n+1} \geqslant \psi_n</m> for all values of <m>x</m> and
+            <m>n</m>.
+        </p>
+        <p>
+            For suppose that we have constructed such a scale up to its <m>n</m>th term
+            <m>\psi_n</m>.  Then it is easy to see how to construct <m>\psi_{n+1}</m>.  Since
+            <m>\phi_{n+1} \succ \phi_n</m>, <m>\phi_n \sim \psi_n</m>, it follows that
+            <m>\phi_{n+1} \succ \psi_n</m>, and so <m>\phi_{n+1} > \psi_n</m> from a certain
+            value of <m>x</m> (say <m>x_{n+1}</m>) onwards.  For <m>x \geqslant x_{n+1}</m> we
+            take <m>\psi_{n+1} = \phi_{n+1}</m>.  For <m>x \lt x_{n+1}</m> we give
+            <m>\psi_{n+1}</m> a value equal to the greater of the values of
+            <!-- page 9 (PDF 23) -->
+            <m>\phi_{n+1}</m>, <m>\psi_n</m>.  Then it is obvious that <m>\psi_{n+1}</m>
+            satisfies the conditions (<em>a</em>) and (<em>b</em>).
+        </p>
+        <p>
+            Now let
+            <md>
+                f(n) = \psi_n(n).
+            </md>
+            From <m>f(n)</m> we can deduce a continuous and increasing function <m>f(x)</m>,
+            such that
+            <md>
+                \psi_n(x) \lt f(x) \lt \psi_{n+1}(x)
+            </md>
+            for <m>n \lt x \lt n + 1</m>, by joining the points <m>(n, \psi_n(n))</m> by
+            straight lines or suitably chosen arcs of curves.
+        </p>
+        <!-- Small type in the original: the next paragraph; Fig. 2 stands beside it -->
+        <p>
+            It is perhaps worth while to call attention explicitly to a small point that has
+            sometimes been overlooked (see, <em>e.g.</em>, Borel,
+            <pubtitle>Leçons sur la théorie des fonctions</pubtitle>, p. 114;
+            <pubtitle>Leçons sur les séries à termes positifs</pubtitle>, p. 26).  It is not
+            always the case that the use of straight lines will ensure
+            <md>
+                f(x) > \psi_n(x)
+            </md>
+            for <m>x > n</m> (see, for example, <xref ref="ch2-figure-joining-points"/>, where
+            the dotted line represents an appropriate arc).
+        </p>
+        <!-- Original: Fig. 2, page 9 -->
+        <figure xml:id="ch2-figure-joining-points">
+            <caption/>
+            <image source="ch2-figure-1" width="45%">
+                <description>
+                    <p>
+                        Two vertical lines stand at the abscissae labelled <m>n</m> and
+                        <m>n+1</m>.  Two rising curves cross them: the upper one, labelled
+                        <m>\psi_{n+1}</m> at its right end, and the lower one, labelled
+                        <m>\psi_n</m>.
+                    </p>
+                    <p>
+                        From the point of the curve <m>\psi_n</m> above <m>n</m> (at the foot of
+                        the left vertical line) to the point of the curve <m>\psi_{n+1}</m>
+                        above <m>n+1</m> (at the top of the right vertical line), a straight
+                        chord is drawn.  Between the two verticals the chord falls below the
+                        curve <m>\psi_n</m> for part of the way.  A dotted arc, which continues
+                        below <m>n</m> and above <m>n+1</m>, joins the same two points while
+                        staying above <m>\psi_n</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Then
+            <md>
+                f/\psi_n > \psi_{n+1}/\psi_n
+            </md>
+            for <m>x > n + 1</m>, and so <m>f \succ \psi_n</m>; therefore
+            <m>f \succ \phi_n</m>, and the theorem is proved.
+        </p>
+        <!-- Small type in the original: the next paragraph -->
+        <p>
+            The proof which precedes may be made more general by taking
+            <m>f(n) = \psi_{\lambda_n}(n)</m>, where <m>\lambda_n</m> is an integer depending
+            upon <m>n</m> and tending steadily to infinity with <m>n</m>.
+        </p>
+        <p>
+            (ii) The second proof of Du Bois-Reymond's Theorem proceeds on entirely different
+            lines.  We can always choose positive coefficients <m>a_n</m> so that
+            <md>
+                f(x) = \sum_1^{\infty} a_n\psi_n(x)
+            </md>
+            is convergent for all values of <m>x</m>.  This will certainly be the case, for
+            instance, if
+            <md>
+                1/a_n = \psi_1(1)\psi_2(2) \dots \psi_n(n).
+            </md>
+            For then, if <m>\nu</m> is any integer greater than <m>x</m>,
+            <m>\psi_n(x) \lt \psi_n(n)</m> for <m>n \geqq \nu</m>, and the series will certainly
+            be convergent if
+            <md>
+                \sum_{\nu}^{\infty} \frac{1}{\psi_1(1)\psi_2(2) \dots \psi_{n-1}(n-1)}
+            </md>
+            is convergent, as is obviously the case.
+            <!-- page 10 (PDF 24) -->
+        </p>
+        <p>
+            Also
+            <md>
+                f(x)/\psi_n(x) > a_{n+1}\psi_{n+1}(x)/\psi_n(x) \rightarrow \infty,
+            </md>
+            so that <m>f \succ \phi_n</m> for all values of <m>n</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 3 -->
+    <!-- Small type in the original: the whole of § 3 -->
+    <section xml:id="ch2-art-3">
+        <title/>
+        <p>
+            Suppose, <em>e.g.</em>, that <m>\phi_n = x^n</m>.  If we restrict ourselves to values
+            of <m>x</m> greater than 1, we may take <m>\psi_n = \phi_n = x^n</m>.  The first
+            method of construction would naturally lead to
+            <md>
+                f = n^n = e^{n\log n},
+            </md>
+            or <m>f = (\lambda_n)^n</m>, where <m>\lambda_n</m> is defined as at the end of
+            §&#xa0;<xref ref="ch2-art-2" text="local"/> (i), and each of these functions has an
+            increase greater than that of any power of <m>n</m>.  The second method gives
+            <md>
+                f(x) = \sum_1^{\infty} \frac{x^n}{1^1 2^2 3^3 \dots n^n}.
+            </md>
+        </p>
+        <p>
+            It is known<!-- Original: footnote * on page 10 --><fn><pubtitle>Messenger of Mathematics</pubtitle>, vol. 34, p. 101.</fn> that when <m>x</m> is large the order of magnitude of
+            this function is roughly the same as that of
+            <md>
+                e^{\frac{1}{2}(\log x)^2/\log\log x}.
+            </md>
+        </p>
+        <p>
+            As a matter of fact it is by no means necessary, in general, in order to ensure the
+            convergence of the series by which <m>f(x)</m> is defined, to suppose that
+            <m>a_n</m> decreases so rapidly.  It is very generally sufficient to suppose
+            <m>1/a_n = \phi_n(n)</m>: this is always the case, for example, if
+            <m>\phi_n(x) = \{\phi(x)\}^n</m>, as the series
+            <md>
+                \sum \left\{\frac{\phi(x)}{\phi(n)}\right\}^n
+            </md>
+            is always convergent.  This choice of <m>a_n</m> would, when <m>\phi = x</m>, lead
+            to
+            <md>
+                f(x) = \sum \left(\frac{x}{n}\right)^n \sim \sqrt{\left(\frac{2\pi x}{e}\right)}\, e^{x/e}.
+            </md>
+            <!-- Original: footnote † on page 10, its mark at the end of the display above, before the period --><fn>Lindelöf, <pubtitle>Acta Societatis Fennicae</pubtitle>, t. 31, p. 41; Le Roy, <pubtitle>Bulletin des Sciences Mathématiques</pubtitle>, t. 24, p. 245.</fn>
+        </p>
+        <p>
+            But the simplest choice here is <m>1/a_n = n!</m>, when
+            <md>
+                f(x) = \sum \frac{x^n}{n!} = e^x - 1;
+            </md>
+            it is naturally convenient to disregard the irrelevant term <m>-1</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 4 -->
+    <!-- Small type in the original: the whole of § 4 -->
+    <section xml:id="ch2-art-4">
+        <title/>
+        <p>
+            We can always suppose, if we please, that <m>f(x)</m> is defined by a power series
+            <m>\sum a_n x^n</m> convergent for all values of <m>x</m>, in virtue of a theorem of
+            Poincaré's<!-- Original: footnote ‡ on page 10 --><fn><pubtitle>American Journal of Mathematics</pubtitle>, vol. 14, p. 214.</fn> which is of sufficient intrinsic interest to deserve a formal statement and
+            proof.
+        </p>
+        <!-- Original: unnumbered italic statement with no head, page 10 -->
+        <theorem xml:id="ch2-theorem-poincare">
+            <statement>
+                <p>
+                    Given any continuous increasing function <m>\phi(x)</m>, we can always find
+                    an integral function <m>f(x)</m> (i.e. a function <m>f(x)</m> defined by a
+                    power series <m>\sum a_n x^n</m> convergent for all values of <m>x</m>) such
+                    that <m>f(x) \succ \phi(x)</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The following simple proof is due to Borel<!-- Original: footnote § on page 10 --><fn><pubtitle>Leçons sur les séries à termes positifs</pubtitle>, p. 27.</fn>.
+        </p>
+        <p>
+            Let <m>\Phi(x)</m> be any function (such as the square of <m>\phi</m>) such that
+            <m>\Phi \succ \phi</m>.  Take
+            <!-- page 11 (PDF 25) -->
+            an increasing sequence of numbers <m>a_n</m> such that
+            <m>a_n \rightarrow \infty</m>, and another sequence of numbers <m>b_n</m> such that
+            <md>
+                a_1 \lt b_2 \lt a_2 \lt b_3 \lt a_3 \lt \dots\dots;
+            </md>
+            and let
+            <md>
+                f(x) = \sum \left(\frac{x}{b_n}\right)^{\nu_n},
+            </md>
+            where <m>\nu_n</m> is an integer and <m>\nu_{n+1} > \nu_n</m>.  This series is
+            convergent for all values of <m>x</m>; for the <m>n</m>th root of the <m>n</m>th term
+            is, for sufficiently large values of <m>n</m>, not greater than <m>x/b_n</m>, and so
+            tends to zero.  Now suppose <m>a_n \leqq x \lt a_{n+1}</m>; then
+            <md>
+                f(x) > \left(\frac{a_n}{b_n}\right)^{\nu_n}.
+            </md>
+            Since <m>a_n > b_n</m> we can suppose <m>\nu_n</m> so chosen that (i) <m>\nu_n</m>
+            is greater than any of <m>\nu_1</m>, <m>\nu_2</m>, <m>\dots</m>, <m>\nu_{n-1}</m> and
+            (ii)
+            <md>
+                \left(\frac{a_n}{b_n}\right)^{\nu_n} > \Phi(a_{n+1}).
+            </md>
+            Then
+            <md>
+                f(x) > \Phi(a_{n+1}) > \Phi(x),
+            </md>
+            and so <m>f \succ \phi</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 5 -->
+    <section xml:id="ch2-art-5">
+        <title/>
+        <p>
+            So far we have confined our attention to ascending scales, such as <m>x</m>,
+            <m>x^2</m>, <m>x^3</m>, <m>\dots</m>, <m>x^n</m>, <m>\dots</m> or <m>(x^n)</m>; but it
+            is obvious that we may consider in a similar manner <em>descending</em> scales such
+            as <m>x</m>, <m>\surd x</m>, <m>{}^3\!\surd x</m>, <m>\dots</m>,
+            <m>{}^n\!\surd x</m>, <m>\dots</m> or <m>({}^n\!\surd x)</m>.  It is very generally
+            (though not always) true that if <m>(\phi_n)</m> is an ascending scale, and
+            <m>\psi</m> denotes the function inverse to <m>\phi</m>, then <m>(\psi_n)</m> is a
+            descending scale.
+        </p>
+        <!-- Small type in the original: the next paragraph; Fig. 3 stands beside it -->
+        <p>
+            If <m>\phi > \bar{\phi}</m> for all values of <m>x</m> (or all values greater than
+            some definite value), then a glance at <xref ref="ch2-figure-inverse-functions"/> is
+            enough to show that if <m>\psi</m> and <m>\bar{\psi}</m> are the functions inverse to
+            <m>\phi</m> and <m>\bar{\phi}</m>, then <m>\psi \lt \bar{\psi}</m> for all values of
+            <m>x</m> (or all values greater than some definite value).  We have only to remember
+            that the graph of <m>\psi</m> may be obtained from that of <m>\phi</m> by looking at
+            the latter from a different point of view (interchanging the <em>rôles</em> of
+            <m>x</m> and <m>y</m>).  But it is not true that <m>\phi \succ \bar{\phi}</m>
+            involves <m>\psi \prec \bar{\psi}</m>.  Thus <m>e^x \succ e^x/x</m>.  The function
+            inverse to <m>e^x</m> is <m>\log x</m>: the function inverse to <m>e^x/x</m> is
+            obtained by solving the cquation <m>x = e^y/y</m> with respect to <m>y</m>.  This
+            equation gives
+            <md>
+                y = \log x + \log y,
+            </md>
+            and it is easy to see that <m>y \sim \log x</m>.
+        </p>
+        <!-- Original: Fig. 3, page 11 -->
+        <figure xml:id="ch2-figure-inverse-functions">
+            <caption/>
+            <image source="ch2-figure-2" width="33%">
+                <description>
+                    <p>
+                        A vertical axis labelled <m>y</m> and a horizontal axis labelled
+                        <m>z</m>, meeting at the origin <m>O</m>.  Two increasing curves rise to
+                        the right: the upper one is labelled <m>\phi</m>, the lower one
+                        <m>\bar{\phi}</m>.
+                    </p>
+                    <p>
+                        A horizontal line drawn from the <m>y</m>-axis meets the curve
+                        <m>\phi</m> first and the curve <m>\bar{\phi}</m> further to the right,
+                        showing that the same height is reached sooner on <m>\phi</m> than on
+                        <m>\bar{\phi}</m>.  From the point where it meets <m>\phi</m> a vertical
+                        line descends to the horizontal axis, crossing the lower curve
+                        <m>\bar{\phi}</m> on the way.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <!-- Original: unnumbered italic statement with no head, pages 11-12 -->
+        <theorem xml:id="ch2-theorem-descending">
+            <statement>
+                <p>
+                    Given a scale of increasing functions <m>\phi_n</m> such that
+                    <md>
+                        \phi_1 \succ \phi_2 \succ \phi_3 \succ \dots \succ 1,
+                    </md>
+                    <!-- page 12 (PDF 26) -->
+                    we can find an increasing function <m>f</m> such that
+                    <m>\phi_n \succ f \succ 1</m> for all values of <m>n</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The reader will find no difficulty in modifying the argument of
+            §&#xa0;<xref ref="ch2-art-2" text="local"/> (i) so as to establish this proposition.
+        </p>
+    </section>
+
+    <!-- Original: § 6 -->
+    <section xml:id="ch2-art-6">
+        <title/>
+        <p>
+            The following extensions of Du Bois-Reymond's Theorem (and the corresponding
+            theorem for descending scales) are due to Hadamard<!-- Original: footnote * on page 12 --><fn><pubtitle>Acta Mathematica</pubtitle>, t. 18, pp. 319 <em>et scq.</em></fn>.
+        </p>
+        <!-- Original: unnumbered italic statement with no head, page 12 (the first of three) -->
+        <theorem xml:id="ch2-theorem-hadamard-ascending">
+            <statement>
+                <p>
+                    Given
+                    <md>
+                        \phi_1 \prec \phi_2 \prec \phi_3 \prec \dots \prec \phi_n \prec \dots \prec \Phi,
+                    </md>
+                    we can find <m>f</m> so that <m>\phi_n \prec f \prec \Phi</m> for all values
+                    of <m>n</m>.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: unnumbered italic statement with no head, page 12 (the second of three) -->
+        <theorem xml:id="ch2-theorem-hadamard-descending">
+            <statement>
+                <p>
+                    Given
+                    <md>
+                        \psi_1 \succ \psi_2 \succ \psi_3 \succ \dots \succ \psi_n \succ \dots \succ \Psi,
+                    </md>
+                    we can find <m>f</m> so that <m>\psi_n \succ f \succ \Psi</m> for all values
+                    of <m>n</m>.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: unnumbered italic statement with no head, page 12 (the third of three) -->
+        <theorem xml:id="ch2-theorem-hadamard-between">
+            <statement>
+                <p>
+                    Given an ascending sequence <m>(\phi_n)</m> and a descending sequence
+                    <m>(\psi_p)</m> such that <m>\phi_n \prec \psi_p</m> for all values of
+                    <m>n</m> and <m>p</m>, we can find <m>f</m> so that
+                    <md>
+                        \phi_n \prec f \prec \psi_p
+                    </md>
+                    for all values of <m>n</m> and <m>p</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            To prove the first of these theorems we have only to observe that
+            <md>
+                \Phi/\phi_1 \succ \Phi/\phi_2 \succ \dots \succ \Phi/\phi_n \succ \dots \succ 1,
+            </md>
+            and to construct a function <m>F</m> (as we can in virtue of the theorem of
+            §&#xa0;<xref ref="ch2-art-5" text="local"/>) which tends to infinity more slowly than
+            any of the functions <m>\Phi/\phi_n</m>.  Then
+            <md>
+                f = \Phi/F
+            </md>
+            is a function such as is required.  Similarly for the second theorem.  The third is
+            rather more difficult to prove.
+        </p>
+        <!-- Small type in the original: from here to the end of § 6 (page 13); Fig. 4 stands beside the first paragraphs -->
+        <p>
+            In the first place, we may suppose that <m>\phi_{n+1} > \phi_n</m> for all values of
+            <m>x</m> and <m>n</m>: for if this is not so we can modify the definitions of the
+            functions <m>\phi_n</m> as in §&#xa0;<xref ref="ch2-art-2" text="local"/> (i).
+            Similarly we may suppose <m>\psi_{p+1} \lt \psi_p</m> for all values of <m>x</m> and
+            <m>p</m>.
+        </p>
+        <p>
+            Secondly, we may suppose that, if <m>x</m> is fixed,
+            <m>\phi_n \rightarrow \infty</m> as <m>n \rightarrow \infty</m>, and
+            <m>\psi_p \rightarrow 0</m> as <m>p \rightarrow \infty</m>.  For if this is not true
+            of the functions given, we can replace them by <m>H_n\phi_n</m> and
+            <m>K_p\psi_p</m>, where <m>(H_n)</m> is an increasing sequence of constants, tending
+            to <m>\infty</m> with <m>n</m>, and <m>(K_p)</m> a decreasing sequence of constants
+            whose limit as <m>p \rightarrow \infty</m> is zero.
+        </p>
+        <p>
+            Since <m>\psi_p \succ \phi_n</m> but, for any given <m>x</m>,
+            <m>\psi_p \lt \phi_n</m> for sufficiently large values of <m>n</m>, it is clear (see
+            <xref ref="ch2-figure-intersections"/>) that the curve <m>y = \psi_p</m> intersects
+            the curve <m>y = \phi_n</m> for all sufficiently large values of <m>n</m> (say for
+            <m>n \geqslant n_p</m>).
+        </p>
+        <!-- Original: Fig. 4, page 12 -->
+        <figure xml:id="ch2-figure-intersections">
+            <caption/>
+            <image source="ch2-figure-3" width="47%">
+                <description>
+                    <p>
+                        Three roughly parallel curves rise gently from left to right; the lower
+                        two are labelled, from the bottom, <m>\phi_n</m> and <m>\phi_{n+1}</m> at
+                        their left ends.  Two steeper curves cross them, rising from bottom to
+                        top: the left one labelled <m>\psi_p</m> and the right one
+                        <m>\psi_{p+1}</m> at their lower ends.
+                    </p>
+                    <p>
+                        Three crossing points are marked with dots: <m>\mathsf{P}_{n,p}</m>,
+                        where <m>\psi_p</m> crosses <m>\phi_n</m>; <m>\mathsf{P}_{n+1,p}</m>,
+                        where <m>\psi_p</m> crosses <m>\phi_{n+1}</m>; and
+                        <m>\mathsf{P}_{n,p+1}</m>, on the curve <m>\psi_{p+1}</m> to the right
+                        of <m>\mathsf{P}_{n+1,p}</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            <!-- page 13 (PDF 27) -->
+            At this point we shall, in order to avoid unessential detail, introduce a
+            restrictive hypothesis which can be avoided by a slight modification of the
+            argument<!-- Original: footnote * on page 13 --><fn>See Hadamard's original paper quoted above.</fn>, but which does not seriously impair the generality of the result.
+            We shall assume that no curve <m>y = \psi_p</m> intersects any curve
+            <m>y = \phi_n</m> in more than one point; let us denote this point, if it exists, by
+            <m>P_{n,p}</m>.
+        </p>
+        <p>
+            If <m>p</m> is fixed, <m>P_{n,p}</m> exists for <m>n > n_p</m>; similarly, if
+            <m>n</m> is fixed, <m>P_{n,p}</m> exists for <m>p > p_n</m>.  And as either <m>n</m>
+            or <m>p</m> increases, so do both the ordinate or the abscissa of <m>P_{n,p}</m>.
+            The curve <m>\psi_p</m> contains all the points <m>P_{n,p}</m> for which <m>p</m> has
+            a fixed value: and <m>y = \phi_n</m> contains all the points for which <m>n</m> has a
+            fixed value.
+        </p>
+        <p>
+            It is clear that, in order to define a function <m>f</m> which tends to infinity
+            more rapidly than any <m>\phi_n</m> and less rapidly than any <m>\psi_p</m>, all that
+            we have to do is to draw a curve, making everywhere a positive acute angle with each
+            of the axes of coordinates, and crossing all the curves <m>y = \phi_n</m> from below
+            to above, and all the curves <m>y = \psi_p</m> from above to below.
+        </p>
+        <p>
+            Choose a positive integer <m>N_p</m>, corresponding to each value of <m>p</m>, such
+            that (i) <m>N_p > n_p</m> and (ii) <m>N_p \rightarrow \infty</m> as
+            <m>p \rightarrow \infty</m>.  Then <m>P_{N_p,p}</m> exists for each value of
+            <m>p</m>.  And it is clear that we have only to join the points <m>P_{N_1,1}</m>,
+            <m>P_{N_2,2}</m>, <m>P_{N_3,3}</m>, <m>\dots</m> by straight lines or other suitably
+            chosen arcs of curves in order to obtain a curve which fulfils our purpose.  The
+            theorem is therefore established.
+        </p>
+    </section>
+
+    <!-- Original: § 7 -->
+    <section xml:id="ch2-art-7">
+        <title/>
+        <p>
+            Some very interesting considerations relating to scales of infinity have been
+            developed by Pincherle<!-- Original: footnote † on page 13 --><fn><pubtitle>Memorie della Accademia delle Scienze di Bologna</pubtitle> (ser. 4, t. 5, p. 739).</fn>.
+        </p>
+        <p>
+            We have defined <m>f \succ \phi</m> to mean <m>f/\phi \rightarrow \infty</m>, or,
+            what is the same thing,
+            <!-- Original: (1) of § 7 -->
+            <md xml:id="ch2-eq-7-1" number="yes">
+                \log f - \log\phi \rightarrow \infty.
+            </md>
+        </p>
+        <p>
+            We might equally well have defined <m>f \succ \phi</m> to mean
+            <!-- Original: (2) of § 7 -->
+            <md xml:id="ch2-eq-7-2" number="yes">
+                F(f) - F(\phi) \rightarrow \infty,
+            </md>
+            where <m>F(x)</m> is any function which tends steadily to infinity with <m>x</m>
+            (<em>e.g.</em> <m>x</m>, <m>e^x</m>).  Let us say that if
+            <xref ref="ch2-eq-7-2"/> holds then
+            <!-- Original: (3) of § 7 -->
+            <md xml:id="ch2-eq-7-3" number="yes">
+                f \succ \phi\ \ (F),
+            </md>
+            so that <m>f \succ \phi</m> is equivalent to <m>f \succ \phi\ \ (\log x)</m>.
+            Similarly we define <m>f \prec \phi\ \ (F)</m> to mean that
+            <m>F(f) - F(\phi) \rightarrow -\infty</m>, and <m>f \asymp \phi\ \ (F)</m> to mean
+            that <m>F(f) - F(\phi)</m> remains between certain fixed limits.  Thus
+            <md>
+                <mrow>x + \log x \asymp x,\quad x + \log x \succ x\ \ (x),</mrow>
+                <mrow>x + 1 \asymp x\ \ (x),\quad x + 1 \succ x\ \ (e^x),</mrow>
+            </md>
+            since <m>e^{x+1} - e^x = (e - 1)e^x \rightarrow \infty</m>.
+        </p>
+        <p>
+            <!-- page 14 (PDF 28) -->
+            It is clear that the more rapid the increase of <m>F</m>, the more likely is it to
+            discriminate between the rates of increase of two given functions <m>f</m> and
+            <m>\phi</m>.  More precisely, <em>if</em>
+            <md>
+                f \succ \phi\ \ (F),
+            </md>
+            <em>and</em> <m>\bar{F} = FF_1</m><em>, where</em> <m>F_1</m> <em>is any increasing
+            function, then will</em>
+            <md>
+                f \succ \phi\ \ (\bar{F}).
+            </md>
+            For
+            <md>
+                \bar{F}(f) - \bar{F}(\phi) = F(f)F_1(f) - F(\phi)F_1(\phi) > \{F(f) - F(\phi)\}F_1(\phi) \rightarrow \infty.
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 8 -->
+    <section xml:id="ch2-art-8">
+        <title/>
+        <p>
+            The substance of the following theorems is due in part to Pincherle and in part to
+            Du Bois-Reymond<!-- Original: footnote * on page 14 --><fn>Pincherle, <em>l.c.</em>; Du Bois-Reymond, <pubtitle>Math. Annalen</pubtitle>, Bd. 8, S. 390 <em>et seq.</em></fn>.
+        </p>
+        <!-- Original: three numbered italic statements 1.-3., page 14 -->
+        <p>
+            <ol marker="1.">
+                <li>
+                    <em>However rapid the increase of</em> <m>f</m><em>, as compared with that
+                    of</em> <m>\phi</m><em>, we can so choose</em> <m>F</m> <em>that</em>
+                    <m>f \asymp \phi\ \ (F)</m>.
+                </li>
+                <li>
+                    <em>If</em> <m>f - \phi</m> <em>is positive for</em> <m>x > x_0</m><em>, we
+                    can so choose</em> <m>F</m> <em>that</em> <m>f \succ \phi\ \ (F)</m>.
+                </li>
+                <li>
+                    <em>If</em> <m>f - \phi</m> <em>is monotonic and not negative for</em>
+                    <m>x > x_0</m><em>, and</em> <m>f \asymp \phi\ \ (F)</m><em>, however great
+                    be the increase of</em> <m>F</m><em>, then</em> <m>f = \phi</m> <em>from a
+                    certain value of</em> <m>x</m> <em>onwards.</em>
+                </li>
+            </ol>
+        </p>
+        <p>
+            (1) If <m>f \succ \phi</m>, we may regard <m>f</m> as an increasing function of
+            <m>\phi</m>, say
+            <md>
+                f = \theta(\phi),
+            </md>
+            where <m>\theta(x) \succ x</m>.  We can choose a constant <m>g</m> greater than 1,
+            and then choose <m>X</m> so that <m>\theta(x) > gx</m> for <m>x > X</m>.  Let
+            <m>a</m> be any number greater than <m>X</m>, and let
+            <md>
+                a_1 = \theta(a),\quad a_2 = \theta(a_1),\quad a_3 = \theta(a_2),\quad \dots.
+            </md>
+            Then <m>(a_n)</m> is an increasing sequence, and <m>a_n \rightarrow \infty</m>, since
+            <m>a_n > g^n a</m>.
+        </p>
+        <p>
+            We can now construct an increasing function <m>F</m> such that
+            <md>
+                F(a_n) = \tfrac{1}{2}nK,
+            </md>
+            where <m>K</m> is a constant.  Then if <m>a_{\nu-1} \leqq x \leqq a_\nu</m>,
+            <m>a_\nu \leqq \theta(x) \leqq a_{\nu+1}</m>, and
+            <md>
+                F\{\theta(x)\} - F(x) \lt F(a_{\nu+1}) - F(a_{\nu-1}) \lt K.
+            </md>
+            Accordingly <m>F(f) - F(\phi)</m> remains less than a constant, and so the first
+            theorem is established.
+        </p>
+        <p>
+            (2) Let <m>f - \phi = \lambda</m>, so that <m>\lambda > 0</m>.  If <m>\lambda</m>, as
+            <m>x</m> increases, remains greater than a constant <m>K</m>, then
+            <md>
+                e^f - e^\phi > (e^K - 1)e^\phi \rightarrow \infty,
+            </md>
+            so that we may take <m>F(x) = e^x</m>.
+        </p>
+        <p>
+            <!-- page 15 (PDF 29) -->
+            If it is not true that <m>\lambda \geqq K</m>, <m>\lambda</m> assumes values less
+            than any assignable positive number, as <m>x \rightarrow \infty</m>.  Let
+            <m>\bar{\lambda}(x)</m> be defined as the lower limit of <m>\lambda(\xi)</m> for
+            <m>\xi \leqq x</m>.  Then <m>\bar{\lambda}</m> tends steadily to zero as
+            <m>x \rightarrow \infty</m>, and <m>\bar{\lambda} \leqq \lambda</m>.  We may also
+            regard <m>\bar{\lambda}</m> as a steadily decreasing function of <m>\phi</m>, say
+            <m>\bar{\lambda} = \mu(\phi)</m>.
+        </p>
+        <p>
+            Let <m>\varpi(\phi)</m> be an increasing function of <m>\phi</m> such that
+            <m>\varpi \succ 1/\mu</m>, <m>\mu\varpi \succ 1</m>.  Then if
+            <md>
+                <mrow>F = \int^{\phi} \varpi(t)\,dt,</mrow>
+                <mrow>F(f) - F(\phi) = \int_{\phi}^{\phi+\lambda} \varpi\,dt \geqq \int_{\phi}^{\phi+\mu(\phi)} \varpi\,dt > \mu(\phi)\varpi(\phi) \succ 1,</mrow>
+            </md>
+            and <m>F(x)</m> fulfils the requirement of theorem 2.  The third theorem is
+            obviously a mere corollary of the second.
+        </p>
+        <!-- Small type in the original: from here to the end of § 8 -->
+        <p>
+            The reader will find it instructive to deduce or prove independently the following
+            three theorems, which are closely analogous to those which have just been proved.
+        </p>
+        <p>
+            <ol marker="1.">
+                <li>
+                    <em>However great be the increase of</em> <m>f</m> <em>as compared with that
+                    of</em> <m>\phi</m><em>, we can determine an increasing function</em>
+                    <m>F</m> <em>such that</em> <m>F(f) \asymp F(\phi)</m>.
+                </li>
+                <li>
+                    <em>If</em> <m>f - \phi</m> <em>is positive for</em> <m>x > x_0</m><em>, we
+                    can determine an increasing function</em> <m>F</m> <em>such that</em>
+                    <m>F(f) \succ F(\phi)</m>.
+                </li>
+                <li>
+                    <em>If</em> <m>f - \phi</m> <em>is monotonic and not negative for</em>
+                    <m>x > x_0</m><em>, and</em> <m>F(f) \asymp F(\phi)</m><em>, however great
+                    the increase of</em> <m>F</m><em>, then</em> <m>f = \phi</m> <em>from a
+                    certain value of</em> <m>x</m> <em>onwards.</em>
+                </li>
+            </ol>
+        </p>
+        <p>
+            To these he may add the theorem (analogous to that proved at the end of
+            §&#xa0;<xref ref="ch2-art-7" text="local"/>) that <m>f \succ \phi</m>
+            <em>involves</em> <m>F(f) \succ F(\phi)</m> <em>if</em> <m>\log F(x)/\log x</m>
+            <em>is an increasing function</em> (a condition which may for practical purposes be
+            replaced by <m>F \succ x</m>).
+        </p>
+    </section>
+
+    <!-- Original: § 9 -->
+    <section xml:id="ch2-art-9">
+        <title/>
+        <p>
+            Let us consider some examples of the theorems of the last paragraph.
+        </p>
+        <!-- Small type in the original: (i)-(iii), to the end of § 9 -->
+        <p>
+            (i) Let <m>f = x^m</m> <m>(m > 1)</m> and <m>\phi = x</m>.  Then, following the
+            argument of §&#xa0;<xref ref="ch2-art-8" text="local"/> (1), we have
+            <m>\theta(\phi) = \phi^m</m>.  We may take
+            <md>
+                a = e,\quad a_1 = e^m,\quad a_2 = e^{m^2},\quad \dots,\quad a_n = e^{m^n},\quad \dots,
+            </md>
+            and we have to define <m>F</m> so that
+            <md>
+                F(e^{m^n}) = \tfrac{1}{2}nK.
+            </md>
+            The most natural solution of this equation is
+            <md>
+                F(x) = K\log\log x/2\log m.
+            </md>
+            And in fact
+            <md>
+                F(x^m) - F(x) = \frac{K}{2\log m}\{\log(m\log x) - \log\log x\} = \tfrac{1}{2}K,
+            </md>
+            so that <m>x^m \asymp x\ \ (F)</m>.
+        </p>
+        <p>
+            <!-- page 16 (PDF 30) -->
+            (ii) Let <m>f = e^x + e^{-x}</m>, <m>\phi = e^x</m>.  Following the argument of
+            §&#xa0;<xref ref="ch2-art-8" text="local"/> (2), we find
+            <md>
+                \lambda = e^{-x} = \bar{\lambda},\quad \mu(\phi) = 1/\phi,
+            </md>
+            and we may take <m>\varpi(\phi) = \phi^{1+a}</m> <m>(a > 0)</m>.  This makes
+            <m>F</m> a constant multiple of <m>x^{2+a}</m>, and it is easy to verify that
+            <md>
+                (e^x + e^{-x})^k - e^{kx} \rightarrow \infty,
+            </md>
+            if <m>k > 2</m>.
+        </p>
+        <p>
+            (iii) The relation <m>F(f) \asymp F(\phi)</m> is equivalent to
+            <m>f \asymp \phi\ \ (\log F)</m>.  Using the result of (i) we see that
+            <m>F(x^m) \asymp F(x)</m> if <m>F \preccurlyeq \log x</m>.  Similarly, using the
+            result of (ii), we see that <m>F(e^x + e^{-x}) \succ F(e^x)</m> if
+            <m>F \succcurlyeq e^{x^k}</m> <m>(k > 2)</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 10 -->
+    <section xml:id="ch2-art-10">
+        <title/>
+        <p>
+            Before leaving this part of our subject, let us observe that all of the substance of
+            §§&#xa0;<xref ref="ch2-art-1" text="local"/><ndash/><xref ref="ch2-art-6" text="local"/>
+            of this section may be extended to the case in which our symbols <m>\succ</m>, etc.,
+            are defined by reference to an arbitrary increasing function <m>F</m>.  We leave it
+            as an exercise to the reader to effect these extensions.
+        </p>
+    </section>
 </chapter>
