@@ -1,7 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="preface" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Preface</title>
+    <!-- page [v] (PDF 11) -->
     <p>
-        Not yet transcribed (printed pages [v]).
+        The ideas of Du Bois-Reymond's <foreign xml:lang="de"><em>Infinitärcalcül</em></foreign> are of great and
+        growing importance in all branches of the theory of functions.
+        With the particular system of notation that he invented, it is, no
+        doubt, quite possible to dispense; but it can hardly be denied that
+        the notation is exceedingly useful, being clear, concise, and expressive
+        in a very high degree. In any case Du Bois-Reymond was a
+        mathematician of such power and originality that it would be a great pity if
+        so much of his best work were allowed to be forgotten.
+    </p>
+    <p>
+        There is, in Du Bois-Reymond's original memoirs, a good deal that
+        would not be accepted as conclusive by modern analysts. He is also
+        at times exceedingly obscure; his work would beyond doubt have
+        attracted much more attention had it not been for the somewhat
+        repugnant garb iu which he was unfortunately wont to clothe his most
+        valuable ideas. I have therefore attempted, in the following pages,
+        to bring the <foreign xml:lang="de"><em>Infinitärcalcül</em></foreign> up to date, stating explicitly and proving
+        carefully a number of general theorems the truth of which Du
+        Bois-Reymond seems to have tacitly assumed<mdash/>I may instance in particular
+        the theorem of III.&#xa0;§&#xa0;2<!-- XREF: Chapter III, section 2 (entry ch3) -->.
+    </p>
+    <p>
+        I have to thank Messrs J. E. Littlewood and G. N. Watson for
+        their kindness in reading the proof-sheets, and Mr J. Jackson for the
+        numerical results contained in <xref ref="appendix-3"/><!-- Original: Appendix III -->.
+    </p>
+    <p>
+        G. H. H.
+    </p>
+    <p>
+        Trinity College,
+        <em>April</em>, 1910.
     </p>
 </preface>
