@@ -187,7 +187,7 @@
                 <cell><m>lx</m></cell>
                 <cell><m>x^a</m></cell>
                 <cell><m>e^x</m></cell>
-                <cell><m>e^{\alpha x^{\beta}}</m></cell>
+                <cell><m>e^{a x^{\beta}}</m></cell>
                 <cell><m>e_2 x</m></cell>
                 <cell><m>e_3 x</m></cell>
                 <cell><m>\dots</m></cell>
@@ -233,9 +233,9 @@
                         On the other hand, if the last integral is divergent we can find <m>f</m> so that <m>f'/f \succ \phi(f)</m>.
                     </p>
                     <p>
-                        [Thus we cannot find a function <m>f</m> which tends to infinity so slowly that <m>f'/f \prec 1/x^a</m> (<m>a \gt 1</m>).
+                        [Thus we cannot find a function <m>f</m> which tends to infinity so slowly that <m>f'/f \prec 1/x^\alpha</m> (<m>\alpha \gt 1</m>).
                         But we can find <m>f</m> so that <m>f'/f \prec 1/x\, lx\, llx</m> (<eg/> <m>f = l_3 x</m>).
-                        We cannot find <m>f</m> so that <m>f'/f \succ f^a</m> or <m>f' \succ f^{1+a}</m> (<m>a \gt 0</m>).
+                        We cannot find <m>f</m> so that <m>f'/f \succ f^\alpha</m> or <m>f' \succ f^{1+\alpha}</m> (<m>\alpha \gt 0</m>).
                         But we can find <m>f</m> so that <m>f'/f \succ lf</m> (<eg/> <m>f = e_3 x</m>).]
                     </p>
                 </li>
