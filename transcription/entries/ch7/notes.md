@@ -84,3 +84,9 @@ This entry was written before the book conventions reached `main`. Checked again
 - Small-type comments use the book's wording: `<!-- Small type in the original: from here ... -->` and `<!-- End of small type -->`.
 - a/α by Zach's rule (now in `transcription/conventions.md`): a = the glyph with the longer tail that looks more italic, α = the other; checked at 600–1000 dpi against p. 42 (PDF 56) and p. 23 (PDF 37). p. 43 (PDF 57): f = e^{(lx)^a}, where a ≻ ½ → f = e^{(lx)^α}, where α ≻ ½. The display on p. 42 (f(x+a)/f(x) = e^{lf(x+a)−lf(x)} = e{a f′(x+α)/f(x+α)}, 0 < α < a) already read as the reviewer reads it. The sign in "α ≻ ½" is unchanged (`\succ`).
 - Cross-references, by the reviewer's rule (`conventions.md`): every reference to another chapter's article is now an `xref` to its `xml:id`, and PreTeXt prints its own number for it. Changed here: II. § 8, IV. §§ 3–4, VI. § 4. They resolve once those entries are merged; the full trial merge resolves every one.
+
+## After the AI review (19 December)
+
+Claude and Codex reviewed the entry as first transcribed; these are the fixes from their findings that I checked on the scan.
+
+- PDF 57: "where α ≻ ½" is now "where α > ½". The print has the ordinary greater-than sign.

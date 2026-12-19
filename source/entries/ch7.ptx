@@ -187,7 +187,7 @@
         <p>
             The reader will easily prove this by the aid of the preceding results. He
             will also find it instructive to calculate the increase of <m>f_n</m> when <m>f = e^{\surd(lx)}</m> and
-            when <m>f = e^{(lx)^\alpha}</m>, where <m>\alpha \succ \frac{1}{2}</m>.
+            when <m>f = e^{(lx)^\alpha}</m>, where <m>\alpha \gt \frac{1}{2}</m>.
         </p>
     </section>
 
