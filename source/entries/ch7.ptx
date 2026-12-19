@@ -118,7 +118,7 @@
         <!-- page 43 (PDF 57) -->
         <p>
             The condition <m>a \prec f'/f''</m> may be simplified by means of the theorem of
-            VI. § 4<!-- XREF: chapter VI, article 4 -->. Thus if <m>t \prec 1/x</m> (<foreign xml:lang="la">i.e.</foreign> if <m>f \prec x^{\delta}</m>) it is equivalent to <m>a \prec x</m>.
+            <xref ref="ch6-art-4"/>. Thus if <m>t \prec 1/x</m> (<foreign xml:lang="la">i.e.</foreign> if <m>f \prec x^{\delta}</m>) it is equivalent to <m>a \prec x</m>.
         </p>
 
         <!-- Original: (iv), italic statement without heading -->
@@ -197,7 +197,7 @@
         <paragraphs xml:id="ch7-paragraphs-accuracy-approximations">
             <title>The accuracy of approximations</title>
             <p>
-                We have already (IV. §§ 3<ndash/>4<!-- XREF: chapter IV, articles 3-4 -->) had occasion to use the notion
+                We have already (<xref first="ch4-art-3" last="ch4-art-4"/>) had occasion to use the notion
                 of an approximation to the increase of a function, and to distinguish
                 legitimate and illegitimate forms of approximation. Du Bois-Reymond
                 has given the following more precise definitions.
@@ -239,7 +239,7 @@
                 </md>
             </p>
             <p>
-                Now (II. § 8<!-- XREF: chapter II, article 8 -->) we can find an increasing function <m>F</m> so that
+                Now (<xref ref="ch2-art-8"/>) we can find an increasing function <m>F</m> so that
                 <m>F(\eta_1) \asymp F(\eta_2)</m>: if <m>F</m> satisfies this condition, any more slowly increasing
                 function will do so too. <em>The slower the increase of <m>F</m> must
                 be taken, the rougher the approximation.</em>
