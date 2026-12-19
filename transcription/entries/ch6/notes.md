@@ -94,3 +94,12 @@ This entry was written before the book conventions reached `main`. Checked again
 - The slanted ⩾ in "x ⩾ x₁" (p. 36) is `\geqslant`, not `\geq`.
 - a/α by Zach's rule (now in `transcription/conventions.md`): a = the glyph with the longer tail that looks more italic, α = the other; checked at 600–1000 dpi against p. 42 (PDF 56) and p. 23 (PDF 37). p. 39 (PDF 53): the table's e^{αx^β} → e^{ax^β} (reviewer's reading); in the bracketed paragraph, 1/x^a (a > 1) → 1/x^α (α > 1) and f^a, f^{1+a} (a > 0) → f^α, f^{1+α} (α > 0), the full-size letter in the brackets being the round α.
 - Cross-references, by the reviewer's rule (`conventions.md`): every reference to another chapter's article is now an `xref` to its `xml:id`, and PreTeXt prints its own number for it. Changed here: I. § 4 (2), III. §§ 2, 4. They resolve once those entries are merged; the full trial merge resolves every one.
+
+## After the AI review (19 December)
+
+Claude and Codex reviewed the entry as first transcribed; these are the fixes from their findings that I checked on the scan.
+
+- PDF 54, theorem (iii): the last relation in the chain is the barred ≍ (`\asympbar`), like the others. It was `\asymp`.
+- PDF 52–53: `<ie/>` and `<eg/>` are now `foreign xml:lang="la"`. PDF 52: the defined term *type* is now `term`.
+- PDF 54–55: "*Examples.*" is now a `paragraphs` titled Examples, holding (i)–(iv).
+- The two theorems of § 3 already keep their printed labels 1. and 2. in Original comments.

@@ -156,7 +156,7 @@
             <md>
                 <mrow>f'/f \succ 1,\ \log f \succ x,</mrow>
             </md>
-            and so <m>\log f \gt \Delta x</m> for <m>x \gt x_0</m>, <ie/> <m>f \gt e^{\Delta x}</m>, or, what is the same thing, <m>f \succ e^{\Delta x}</m>.
+            and so <m>\log f \gt \Delta x</m> for <m>x \gt x_0</m>, <foreign xml:lang="la">i.e.</foreign> <m>f \gt e^{\Delta x}</m>, or, what is the same thing, <m>f \succ e^{\Delta x}</m>.
             The last clause of the theorem follows at once from <xref ref="ch3-art-4"/>.
         </p>
 
@@ -171,7 +171,7 @@
         </theorem>
 
         <p>
-            When <m>f</m> is an increasing function we shall call <m>f'/f</m> the <em>type</em> <m>t</m> of <m>f</m><!-- Original: footnote ‡ on page 38 --><fn>Du Bois-Reymond calls <m>f/f'</m> the type; the notation here adopted seems slightly more convenient.</fn>: it being understood that <m>t</m> may be replaced by any simpler function <m>\tau</m> such that <m>t \asympbar \tau</m>.
+            When <m>f</m> is an increasing function we shall call <m>f'/f</m> the <term>type</term> <m>t</m> of <m>f</m><!-- Original: footnote ‡ on page 38 --><fn>Du Bois-Reymond calls <m>f/f'</m> the type; the notation here adopted seems slightly more convenient.</fn>: it being understood that <m>t</m> may be replaced by any simpler function <m>\tau</m> such that <m>t \asympbar \tau</m>.
             The type of a <em>decreasing</em> function <m>f</m> we define to be
             <!-- page 39 (PDF 53) -->
             the same as that of the increasing function <m>1/f</m>.
@@ -234,9 +234,9 @@
                     </p>
                     <p>
                         [Thus we cannot find a function <m>f</m> which tends to infinity so slowly that <m>f'/f \prec 1/x^\alpha</m> (<m>\alpha \gt 1</m>).
-                        But we can find <m>f</m> so that <m>f'/f \prec 1/x\, lx\, llx</m> (<eg/> <m>f = l_3 x</m>).
+                        But we can find <m>f</m> so that <m>f'/f \prec 1/x\, lx\, llx</m> (<foreign xml:lang="la">e.g.</foreign> <m>f = l_3 x</m>).
                         We cannot find <m>f</m> so that <m>f'/f \succ f^\alpha</m> or <m>f' \succ f^{1+\alpha}</m> (<m>\alpha \gt 0</m>).
-                        But we can find <m>f</m> so that <m>f'/f \succ lf</m> (<eg/> <m>f = e_3 x</m>).]
+                        But we can find <m>f</m> so that <m>f'/f \succ lf</m> (<foreign xml:lang="la">e.g.</foreign> <m>f = e_3 x</m>).]
                     </p>
                 </li>
                 <li>
@@ -292,7 +292,7 @@
                                 If <m>t \asympbar 1/x</m> (so that <m>f = x^{\mu} f_1</m>, where <m>x^{-\delta} \prec f_1 \prec x^{\delta}</m>), then if <m>\mu</m> is not integral either set of formulae is valid.
                                 But if <m>\mu</m> is integral
                                 <md>
-                                    <mrow>f \asympbar xf' \asympbar x^2 f'' \dots \asympbar x^{\mu} f^{(\mu)} \asympbar x^{\mu} f^{(\mu+1)}/t_1 \asymp x^{\mu+1} f^{(\mu+2)}/t_1 \dots,</mrow>
+                                    <mrow>f \asympbar xf' \asympbar x^2 f'' \dots \asympbar x^{\mu} f^{(\mu)} \asympbar x^{\mu} f^{(\mu+1)}/t_1 \asympbar x^{\mu+1} f^{(\mu+2)}/t_1 \dots,</mrow>
                                 </md>
                                 where <m>t_1</m> is the type of <m>f_1</m>.
                             </p>
@@ -348,8 +348,9 @@
         </p>
 
         <!-- Small type in the original: from "Examples." to "ultimately negative." on page 41 -->
+        <paragraphs>
+            <title>Examples</title>
         <p>
-            <em>Examples.</em>
             (i) If <m>f = e^{\surd x}</m>, then <m>t = 1/\surd x \succ 1/x</m>, and <m>f^{(n)} \asympbar e^{\surd x}/(\surd x)^n</m>.
             If <m>f = e^{(\log x)^2}</m>, then <m>t = (\log x)/x \succ 1/x</m>, and <m>f^{(n)} \asympbar e^{(\log x)^2} (\log x)^n/x^n</m>.
         </p>
@@ -388,6 +389,7 @@
         <p>
             If <m>f</m> is a positive increasing function, then if <m>t \succ 1/x</m> all the derivatives are ultimately positive, while if <m>t \prec 1/x</m> they are alternately ultimately positive and ultimately negative.
         </p>
+        </paragraphs>
         <!-- End of small type -->
     </section>
 
