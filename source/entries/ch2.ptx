@@ -115,7 +115,7 @@
         <!-- Small type in the original: the next paragraph; Fig. 2 stands beside it -->
         <p>
             It is perhaps worth while to call attention explicitly to a small point that has
-            sometimes been overlooked (see, <em>e.g.</em>, Borel,
+            sometimes been overlooked (see, <foreign xml:lang="la">e.g.</foreign>, Borel,
             <pubtitle>Leçons sur la théorie des fonctions</pubtitle>, p. 114;
             <pubtitle>Leçons sur les séries à termes positifs</pubtitle>, p. 26).  It is not
             always the case that the use of straight lines will ensure
@@ -196,7 +196,7 @@
     <section xml:id="ch2-art-3">
         <title/>
         <p>
-            Suppose, <em>e.g.</em>, that <m>\phi_n = x^n</m>.  If we restrict ourselves to values
+            Suppose, <foreign xml:lang="la">e.g.</foreign>, that <m>\phi_n = x^n</m>.  If we restrict ourselves to values
             of <m>x</m> greater than 1, we may take <m>\psi_n = \phi_n = x^n</m>.  The first
             method of construction would naturally lead to
             <md>
@@ -378,7 +378,7 @@
         <title/>
         <p>
             The following extensions of Du Bois-Reymond's Theorem (and the corresponding
-            theorem for descending scales) are due to Hadamard<!-- Original: footnote * on page 12 --><fn><pubtitle>Acta Mathematica</pubtitle>, t. 18, pp. 319 <em>et seq.</em></fn>.
+            theorem for descending scales) are due to Hadamard<!-- Original: footnote * on page 12 --><fn><pubtitle>Acta Mathematica</pubtitle>, t. 18, pp. 319 <foreign xml:lang="la">et seq.</foreign></fn>.
         </p>
         <!-- Original: unnumbered italic statement with no head, page 12 (the first of three) -->
         <theorem xml:id="ch2-theorem-hadamard-ascending">
@@ -537,7 +537,7 @@
                 F(f) - F(\phi) \rightarrow \infty,
             </md>
             where <m>F(x)</m> is any function which tends steadily to infinity with <m>x</m>
-            (<em>e.g.</em> <m>x</m>, <m>e^x</m>).  Let us say that if
+            (<foreign xml:lang="la">e.g.</foreign> <m>x</m>, <m>e^x</m>).  Let us say that if
             <xref ref="ch2-eq-7-2"/> holds then
             <!-- Original: (3) of § 7 -->
             <md xml:id="ch2-eq-7-3" number="yes">
@@ -578,7 +578,7 @@
         <title/>
         <p>
             The substance of the following theorems is due in part to Pincherle and in part to
-            Du Bois-Reymond<!-- Original: footnote * on page 14 --><fn>Pincherle, <em>l.c.</em>; Du Bois-Reymond, <pubtitle>Math. Annalen</pubtitle>, Bd. 8, S. 390 <em>et seq.</em></fn>.
+            Du Bois-Reymond<!-- Original: footnote * on page 14 --><fn>Pincherle, <foreign xml:lang="la">l.c.</foreign>; Du Bois-Reymond, <pubtitle>Math. Annalen</pubtitle>, Bd. 8, S. 390 <foreign xml:lang="la">et seq.</foreign></fn>.
         </p>
         <!-- Original: three numbered italic statements 1.-3., page 14 -->
         <p>
