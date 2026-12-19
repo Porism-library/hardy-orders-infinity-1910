@@ -62,7 +62,7 @@
         </p>
         <p>
             (i) If <m>f/\phi \to \infty</m> with <m>x</m>, we shall say that the rate of increase, or
-            simply the <em>increase</em>, of <m>f</m> is greater than that of <m>\phi</m>, and shall write
+            simply the <term>increase</term>, of <m>f</m> is greater than that of <m>\phi</m>, and shall write
             <md>
                 <mrow>f \succ \phi.</mrow>
             </md>
@@ -145,9 +145,10 @@
                     <p>
                         Axes OX and OY. Two increasing curves rise from left to right, the upper
                         labelled phi 1 and the lower phi 2, the upper growing faster.
-                        A broken line labelled f zigzags between them: from P1 on phi 1 above
-                        x1, to P2 on phi 2 above x2, steeply up to P3 on phi 1 above x3, down
-                        to P4 on phi 2 above x4, and steeply up again. Vertical lines join
+                        A broken line labelled f climbs between them like a staircase and never
+                        falls: from P1 on phi 1 above x1 it rises gently to P2 on phi 2 above x2,
+                        steeply to P3 on phi 1 above x3, gently to P4 on phi 2 above x4, and
+                        steeply again beyond. Vertical lines join
                         x1, x2, x3 and x4 on the axis OX to the curves.
                     </p>
                 </description>
