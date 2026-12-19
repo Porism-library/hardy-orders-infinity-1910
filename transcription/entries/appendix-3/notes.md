@@ -42,7 +42,7 @@ Printed pages 58-62, PDF pages 72-76.  File: `source/entries/appendix-3.ptx`.
 
 ## Conventions to add
 
-(No `transcription/conventions.md` exists; these are the choices this entry made.)
+(These are the choices this entry made; those the book adopts are now in `transcription/conventions.md`.)
 
 1. **Decimal point.**  The book prints the raised decimal point (2·718, ·9).  Written as
    an ordinary point (2.718, .9), in text and in mathematics, following the rule of the
@@ -94,3 +94,10 @@ Printed pages 58-62, PDF pages 72-76.  File: `source/entries/appendix-3.ptx`.
 ## Unreadable
 
 None.
+
+## Checked against `transcription/conventions.md` (19 December)
+
+This entry was written before the book conventions reached `main`. Checked against them afterwards:
+
+- √2, √3 written `\surd 2`, `\surd 3` (2).
+- Italic i.e., ibid. changed from `em` to `<foreign xml:lang="la">` (2).
