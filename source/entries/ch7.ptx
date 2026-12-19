@@ -2,7 +2,462 @@
 <!-- Original: VII. Some developments of Du Bois-Reymond's Infinitärcalcül -->
 <chapter xml:id="ch7" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Some developments of Du Bois-Reymond's Infinitärcalcül</title>
-    <p>
-        Not yet transcribed (printed pages 41-46).
-    </p>
+
+    <!-- page 41 (PDF 55) -->
+    <!-- Original: 1. -->
+    <section xml:id="ch7-section-1">
+        <title/>
+        <p>
+            We shall conclude our account of the general theory by a brief
+            sketch of some interesting results due in the main to Du Bois-Reymond.
+            For further details we must refer to his memoirs catalogued in the
+            <xref ref="appendix-1" text="custom">Bibliographical Appendix</xref>.
+        </p>
+
+        <!-- Original: unnumbered italic subhead, centred, page 41 -->
+        <paragraphs xml:id="ch7-paragraphs-functions-ratio">
+            <title>The functions <m>\dfrac{f(x+a)}{f(x)}</m>, <m>\dfrac{f(ax)}{f(x)}</m>, etc</title>
+            <p>
+                It is often necessary to obtain approximations to such functions as
+                <md>
+                    <mrow>f(x+a)/f(x),</mrow>
+                </md>
+                where <m>a</m> is itself a function of <m>x</m>, which for simplicity we suppose
+                positive, and which may tend to infinity with <m>x</m>. In this connection
+                <!-- page 42 (PDF 56) -->
+                Du Bois-Reymond<!-- Original: footnote * --><fn><pubtitle>Math. Annalen</pubtitle>, Bd. 8, S. 363 <foreign xml:lang="la">et seq.</foreign></fn>
+                has proved a whole series of theorems: it will be
+                sufficient for our present purpose to give a few specimens of his results.
+                In what follows it will be assumed throughout that all the functions
+                dealt with are <m>L</m>-functions, or at any rate such that any pair of them
+                satisfy one of the relations <m>f \succ \phi</m>, <m>f \asympbar \phi</m>, <m>f \prec \phi</m>, and that such
+                relations may be differentiated or integrated. This being so we
+                have
+                <md>
+                    <mrow>\frac{f(x+a)}{f(x)} = e^{lf(x+a) - lf(x)} = e\left\{a\frac{f'(x+\alpha)}{f(x+\alpha)}\right\},</mrow>
+                </md>
+                where <m>0 \lt \alpha \lt a</m>. This expression has certainly the limit unity if
+                <m>f' \preccurlyeq f</m> and <m>a \prec 1</m>. Hence
+                <md>
+                    <!-- Original: (1) -->
+                    <mrow xml:id="ch7-equation-1-1" number="yes">f(x+a) \sim f(x)</mrow>
+                </md>
+                if <m>a \prec 1</m> and <m>e^{-\Delta x} \prec f \prec e_{\Delta x}</m>. If <m>f'/f \prec 1</m>, <foreign xml:lang="la">i.e.</foreign> if <m>e^{-\delta x} \prec f \prec e^{\delta x}</m>, the
+                relation <xref ref="ch7-equation-1-1"/> holds for <m>a \prec f/f'</m>: it certainly holds, for instance, if
+                <m>a = x\{f(x)\}^{-\mu}</m>, where <m>\mu \gt 0</m>, since <m>x/f^{\mu} \prec f/f'</m> whenever <m>f \succ 1</m><!-- Original: footnote † --><fn>For <m>\int^{\infty} f^{-1-\mu} f'\, dx</m> is convergent, and so <m>f'/f^{1+\mu} \prec 1/x</m>.</fn>.
+            </p>
+            <p>
+                If <m>a \asympbar f/f'</m> (as <foreign xml:lang="la">e.g.</foreign> if <m>f = e^{\mu x} f_1</m>, where <m>e^{-\delta x} \prec f_1 \prec e^{\delta x}</m>, and <m>a \asympbar 1</m>),
+                <m>f(x+a)/f(x)</m> will tend to a limit different from unity.
+            </p>
+            <p>
+                Again
+                <md>
+                    <mrow>\frac{f(x+a)}{f(x)} = e\left\{a\frac{f'(x)}{f(x)}\,\frac{t(x+\alpha)}{t(x)}\right\},</mrow>
+                </md>
+                where <m>t = f'/f</m>. Hence
+                <md>
+                    <!-- Original: (2) -->
+                    <mrow xml:id="ch7-equation-1-2" number="yes">\frac{f(x+a)}{f(x)} = e\left\{u\frac{f'(x)}{f(x)}\right\} \quad (u \sim a)</mrow>
+                </md>
+                in all cases in which <m>t(x+\alpha)/t(x) \sim 1</m>; as for example if <m>a \preccurlyeq 1</m>,
+                <m>e^{-\delta x} \prec t \prec e^{\delta x}</m>, or, what is the same thing, if
+                <md>
+                    <mrow>a \preccurlyeq 1,\quad e^{-e^{\delta x}} \prec f \prec e^{e^{\delta x}}.</mrow>
+                </md>
+            </p>
+            <p>
+                The reader will find it instructive to write down conditions under
+                which the equation <xref ref="ch7-equation-1-2"/> holds when <m>u \asympbar a</m> is substituted for <m>u \sim a</m>, and
+                to consider in what circumstances either relation holds when <m>a \succ 1</m>.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="ch7-section-2">
+        <title/>
+        <p>
+            The reader is also recommended to verify some of the
+            following results:
+        </p>
+
+        <!-- Original: (i), italic statement without heading -->
+        <proposition xml:id="ch7-proposition-2-i">
+            <title>(i)</title>
+            <statement>
+                <p>
+                    If <m>1 \prec a \prec x</m> and <m>x^{-\Delta} \prec f \prec x^{\Delta}</m>, then <m>f(x+a)/f(x) \sim 1</m>.
+                </p>
+            </statement>
+        </proposition>
+
+        <!-- Original: (ii), italic statement without heading -->
+        <proposition xml:id="ch7-proposition-2-ii">
+            <title>(ii)</title>
+            <statement>
+                <p>
+                    If <m>f \prec x</m> and <m>a \prec 1/f'</m>, or if <m>f \asympbar x</m> and <m>a \prec 1</m>, then <m>f(x+a) - f(x) \prec 1</m>.
+                </p>
+            </statement>
+        </proposition>
+
+        <!-- Original: (iii), italic statement without heading -->
+        <proposition xml:id="ch7-proposition-2-iii">
+            <title>(iii)</title>
+            <statement>
+                <p>
+                    If <m>e^{-\delta x} \prec f \prec e^{\delta x}</m> and <m>a \prec f'/f''</m>, then
+                    <md>
+                        <mrow>f(x+a) - f(x) \sim af'(x).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </proposition>
+
+        <!-- page 43 (PDF 57) -->
+        <p>
+            The condition <m>a \prec f'/f''</m> may be simplified by means of the theorem of
+            VI. § 4<!-- XREF: chapter VI, article 4 -->. Thus if <m>t \prec 1/x</m> (<foreign xml:lang="la">i.e.</foreign> if <m>f \prec x^{\delta}</m>) it is equivalent to <m>a \prec x</m>.
+        </p>
+
+        <!-- Original: (iv), italic statement without heading -->
+        <proposition xml:id="ch7-proposition-2-iv">
+            <title>(iv)</title>
+            <statement>
+                <p>
+                    If <m>x^{-\delta} \prec a \prec x^{\delta}</m>, <m>(lx)^{-\Delta} \prec f \prec (lx)^{\Delta}</m>, then <m>f(ax)/f(x) \sim 1</m>.
+                </p>
+            </statement>
+        </proposition>
+
+        <!-- Original: (v), italic statement without heading -->
+        <proposition xml:id="ch7-proposition-2-v">
+            <title>(v)</title>
+            <statement>
+                <p>
+                    If <m>e^{-\Delta\sqrt{(lx)}} \prec f \prec e^{\Delta\sqrt{(lx)}}</m>, then
+                    <md>
+                        <mrow>\frac{f\{xf(x)\}}{f(x)} \asympbar 1,\quad e\left\{\frac{xlf(x)f'(x)}{f(x)}\right\} \asympbar 1;</mrow>
+                    </md>
+                    and the limits of the two functions are the same: and if <m>e^{-\delta\sqrt{(lx)}} \prec e^{\delta\sqrt{(lx)}}</m> this
+                    limit is unity.
+                </p>
+            </statement>
+        </proposition>
+
+        <p>
+            Suppose, <foreign xml:lang="la">e.g.</foreign> <m>f \succ 1</m>, and let <m>f(x) = \phi(lx)</m>; then, if <m>a = f(x)</m>,
+            <md>
+                <mrow>\frac{f(ax)}{f(x)} = e^{l\phi(lx+la) - l\phi(lx)} = e^{la\phi'(lx+la_1)/\phi(lx+la_1)},</mrow>
+            </md>
+            where <m>1 \lt a_1 \lt a</m>. The exponent is
+            <md>
+                <mrow>l\phi(lx+la_1)\frac{\phi'(lx+la_1)}{\phi(lx+la_1)}\,\frac{l\phi(lx)}{l\phi(lx+la_1)}.</mrow>
+            </md>
+        </p>
+        <p>
+            Now <m>a = f(x) \prec x^{\delta}</m> and therefore <m>la_1 \preccurlyeq la \prec lx</m>, and so, by <xref ref="ch7-proposition-2-i" text="title"/>,
+            <md>
+                <mrow>l\phi(lx+la_1) \sim l\phi(lx)</mrow>
+            </md>
+            if <m>l\phi \prec x^{\Delta}</m> or if <m>f \prec e^{(lx)^{\Delta}}</m>, which is certainly the case. Hence the exponent
+            is asymptotically equivalent to
+            <md>
+                <mrow>l\phi(u)\phi'(u)/\phi(u),</mrow>
+            </md>
+            where <m>u = lx + la_1</m>. And <m>l\phi(\phi'/\phi) \preccurlyeq 1</m> if <m>(l\phi)^2 \preccurlyeq u</m>, <foreign xml:lang="la">i.e.</foreign> if <m>\phi \preccurlyeq e^{\Delta\sqrt{u}}</m> or
+            <m>f \preccurlyeq e^{\Delta\sqrt{(lx)}}</m>. In this case <m>f(ax) \asympbar f(x)</m>; and it is easy to see that if
+            <m>f \preccurlyeq e^{\delta\sqrt{(lx)}}</m> the symbol <m>\asympbar</m> may be replaced by <m>\sim</m>.
+        </p>
+
+        <!-- Original: (vi), italic statement without heading -->
+        <proposition xml:id="ch7-proposition-2-vi">
+            <title>(vi)</title>
+            <statement>
+                <p>
+                    If <m>f(x) = x\phi(x)</m>, and <m>e^{-\delta\sqrt{(lx)}} \prec \phi \prec e^{\delta\sqrt{(lx)}}</m>, then
+                    <md>
+                        <mrow>f_2(x) \equiv ff(x) \sim x\phi^2, \dots, f_n \sim x\phi^n, \dots.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </proposition>
+
+        <p>
+            The reader will easily prove this by the aid of the preceding results. He
+            will also find it instructive to calculate the increase of <m>f_n</m> when <m>f = e^{\sqrt{(lx)}}</m> and
+            when <m>f = e^{(lx)^a}</m>, where <m>a \succ \frac{1}{2}</m>.
+        </p>
+    </section>
+
+    <!-- Original: 3., preceded by the unnumbered italic subhead "The accuracy of approximations." -->
+    <section xml:id="ch7-section-3">
+        <title/>
+        <paragraphs xml:id="ch7-paragraphs-accuracy-approximations">
+            <title>The accuracy of approximations</title>
+            <p>
+                We have already (IV. §§ 3<ndash/>4<!-- XREF: chapter IV, articles 3-4 -->) had occasion to use the notion
+                of an approximation to the increase of a function, and to distinguish
+                legitimate and illegitimate forms of approximation. Du Bois-Reymond
+                has given the following more precise definitions.
+            </p>
+            <p>
+                He defines <m>\psi(x, u, u_1, \dots)</m> to be an <q>approximate form</q> of <m>y</m> if
+                <md>
+                    <mrow>y = \psi(x, u, u_1, \dots),</mrow>
+                </md>
+                <m>\psi</m> being a known function, and <m>u</m>, <m>u_1</m>, <m>\dots</m> unknown functions whose
+                increase is, however, subject to certain limitations. It is clear that
+                it is really useless, however, to insert more than one unknown function
+                <!-- page 44 (PDF 58) -->
+                <m>u</m> in <m>\psi</m>. The effect of the presence of <m>u</m> is to define a certain stretch
+                within which the increase of <m>y</m> lies, and the presence of several <m>u</m>'s can
+                effect no more. We shall therefore consider only approximate forms
+                of the type
+                <md>
+                    <!-- Original: (1) -->
+                    <mrow xml:id="ch7-equation-3-1" number="yes">y = \psi(x, u).</mrow>
+                </md>
+            </p>
+            <p>
+                Thus
+                <md>
+                    <!-- Original: (2) -->
+                    <mrow xml:id="ch7-equation-3-2" number="yes">e^{x^u}\ (u \sim 1),\quad e^{(1+u)x}\ (u \prec 1),\quad x^{1+u}e^x\ (u \prec 1)</mrow>
+                </md>
+                are approximate forms of <m>y = xe^x/lx</m>; the second clearly closer than
+                the first and the third than the second.
+            </p>
+            <p>
+                The closeness of an approximation may be measured as follows.
+                The presence of <m>u</m> in <xref ref="ch7-equation-3-1"/> lends a certain degree of indeterminateness
+                to the increase of <m>y</m>: all that we can say (the increase of <m>u</m> being
+                known to lie between certain limits) is that <m>y</m> lies in a certain interval
+                <md>
+                    <mrow>\eta_1 \preccurlyeq y \preccurlyeq \eta_2.</mrow>
+                </md>
+            </p>
+            <p>
+                Now (II. § 8<!-- XREF: chapter II, article 8 -->) we can find an increasing function <m>F</m> so that
+                <m>F(\eta_1) \asymp F(\eta_2)</m>: if <m>F</m> satisfies this condition, any more slowly increasing
+                function will do so too. <em>The slower the increase of <m>F</m> must
+                be taken, the rougher the approximation.</em>
+            </p>
+            <p>
+                The facts may be stated the other way round. Given <m>y</m>, and a
+                function <m>F</m>, such that <m>1 \prec F \prec x</m>, we can determine an interval
+                <m>\eta_1 \preccurlyeq y \preccurlyeq \eta_2</m> such that <m>F(\eta_1) \asymp F(\eta_2)</m>. The slower the increase of <m>F</m>,
+                the larger this interval may be taken; if <m>F \asymp x</m> it vanishes, if <m>F \asymp 1</m>
+                it may be taken as large as we please. If <m>F = lx</m> it might be <m>(y^{\delta}, y^{\Delta})</m>;
+                if <m>F = l_2x</m> it might be
+                <md>
+                    <mrow>e^{(ly)^{\delta}},\quad e^{(ly)^{\Delta}},</mrow>
+                </md>
+                and so on. No logarithmico-exponential form of <m>F</m>, however, can give
+                an interval as large as <m>(\log y, e^y)</m>; a function <m>F</m> such that <m>F(y) \asymp F(e^y)</m>
+                must transcend any logarithmico-exponential scale.
+            </p>
+            <!-- Small type begins (to the end of the article, page 45) -->
+            <p>
+                Let us consider the approximations <xref ref="ch7-equation-3-2"/> for <m>xe^x/lx</m>.
+            </p>
+            <p>
+                (i) If <m>y = e^{x^u}</m> <m>(u \sim 1)</m>, <m>y</m> lies in the interval <m>e^{x^{1-\delta}}</m>, <m>e^{x^{1+\delta}}</m>. Since
+                <md>
+                    <mrow>ll(e^{x^{1-\delta}}) = (1-\delta)lx \asymp ll(e^{x^{1+\delta}})</mrow>
+                </md>
+                we may take <m>F = llx</m>, or even <m>F = (llx)^{\Delta}</m>: but the increase of <m>F</m> cannot be
+                taken as large as <m>(lx)^{\delta}</m>.
+            </p>
+            <p>
+                (ii) If <m>y = e^{(1+u)x}</m> <m>(u \prec 1)</m>, <m>y</m> lies in the interval <m>e^{(1-\delta)x}</m>, <m>e^{(1+\delta)x}</m>. Then we
+                may take <m>F = (lx)^{\Delta}</m>, but we cannot take <m>F = e^{(lx)^{\delta}}</m>.
+            </p>
+            <p>
+                (iii) If <m>y = x^{1+u}e^x</m> we may, as the reader will easily verify, take <m>F = e^{(lx)^{\mu}}</m>,
+                where <m>\mu</m> is any number less than unity.
+            </p>
+            <!-- page 45 (PDF 59) -->
+            <p>
+                Another example of an approximation is given by the formula
+                <md>
+                    <mrow>\frac{f(x+a)}{f(x)} = e\left\{u\frac{f'(x)}{f(x)}\right\} \quad (u \sim a).</mrow>
+                </md>
+            </p>
+            <p>
+                If, <foreign xml:lang="la">e.g.</foreign>, <m>a</m> is a constant,
+                <md>
+                    <mrow>l\left\{\frac{f(x+a)}{f(x)}\right\} \sim l\left\{e\left[\frac{f'(x)}{f(x)}\right]\right\},</mrow>
+                </md>
+                and the degree of accuracy of the approximation is great enough to be
+                measured by the function <m>F = lx</m>.
+            </p>
+            <!-- Small type ends -->
+        </paragraphs>
+    </section>
+
+    <!-- Original: 4., preceded by the unnumbered italic subhead "The approximate solution of equations." -->
+    <section xml:id="ch7-section-4">
+        <title/>
+        <paragraphs xml:id="ch7-paragraphs-approximate-solution">
+            <title>The approximate solution of equations</title>
+            <p>
+                It is often important to obtain an asymptotic solution of an
+                equation <m>f(x, y) = 0</m>, <foreign xml:lang="la">i.e.</foreign> to find a function whose increase gives an
+                approximation to that of <m>y</m>. No very general methods of procedure
+                can be given, but the kind of methods which may be pursued are
+                worth illustrating by a few examples.
+            </p>
+            <p>
+                (i) Suppose that the equation is
+                <md>
+                    <!-- Original: (1) -->
+                    <mrow xml:id="ch7-equation-4-1" number="yes">x = y\kappa(y),</mrow>
+                </md>
+                where <m>y^{-\delta} \prec \kappa \prec y^{\delta}</m>. If the increase of <m>\kappa</m> is so slow that <m>\kappa\{y\kappa(y)\} \asymp \kappa(y)</m>
+                it is clear that
+                <md>
+                    <mrow>y \asymp x/\kappa(y) \asymp x/\kappa(x):</mrow>
+                </md>
+                and if the increase of <m>\kappa</m> is slow enough we may have <m>y \sim x/\kappa(x)</m>.
+            </p>
+            <p>
+                The conditions
+                <md>
+                    <mrow>e^{-\Delta\sqrt{(ly)}} \prec \kappa(y) \prec e^{\Delta\sqrt{(ly)}},\quad e^{-\delta\sqrt{(ly)}} \prec \kappa(y) \prec e^{\delta\sqrt{(ly)}}</mrow>
+                </md>
+                are, by the result <xref ref="ch7-proposition-2-v" text="title"/> of <xref ref="ch7-section-2"/>, enough to ensure the truth of these
+                hypotheses; and then <m>y = ux/\kappa(x)</m>, where <m>u \asymp 1</m> (or <m>u \sim 1</m>) is an
+                approximate solution of our equation.
+            </p>
+            <!-- Small type begins -->
+            <p>
+                Du Bois-Reymond has proved that the more elaborate approximations
+                <md>
+                    <mrow>y = ux/\{\kappa(x/\kappa)\},\quad y = ux\kappa^{-1/\{1+(x\kappa'/\kappa)\}}</mrow>
+                </md>
+                have a wider range of validity: and that more elaborate approximations still
+                may be constructed valid within the range
+                <md>
+                    <mrow>e^{-\Delta(ly)^{1-\delta}} \prec \kappa \prec e^{\Delta(ly)^{1-\delta}}.</mrow>
+                </md>
+            </p>
+            <!-- Small type ends -->
+            <p>
+                The more general equation
+                <md>
+                    <mrow>x = y^m\kappa(y)</mrow>
+                </md>
+                can clearly be reduced to the form considered above by writing <m>x^m</m> for
+                <m>x</m> and <m>\kappa^m</m> for <m>\kappa</m>.
+            </p>
+            <!-- page 46 (PDF 60) -->
+            <p>
+                In general, if <m>x = \phi(y)</m>, the more rapid the increase of <m>\phi</m> the more
+                precisely can we determine the increase of <m>y</m> as a function of <m>x</m>. Thus if
+                <md>
+                    <mrow>x = ye^y</mrow>
+                </md>
+                we have <m>lx = y + ly</m> and
+                <md>
+                    <mrow>y = lx - ly = lx(1+u),</mrow>
+                </md>
+                where <m>u \sim ly/lx \sim llx/lx</m>. This is a solution of a much more precise
+                kind than those considered above.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="ch7-section-5">
+        <title/>
+        <p>
+            The reader will find it instructive to examine the following
+            results:
+        </p>
+        <!-- Small type begins -->
+        <p>
+            (i) Let
+            <md>
+                <mrow>x = ye^{(ly)^{3/8}}.</mrow>
+            </md>
+            This is an example of the work of <xref ref="ch7-section-4"/>: and
+            <md>
+                <mrow>y \sim xe^{-(lx)^{3/8}}.</mrow>
+            </md>
+        </p>
+        <p>
+            (ii) Let
+            <md>
+                <mrow>x = ye^{(ly)^{5/8}}.</mrow>
+            </md>
+            Here
+            <md>
+                <mrow>y \amp \sim xe\left[-(lx)^{5/8}\{1 - (lx)^{-3/8}\}^{5/8}\right]</mrow>
+                <mrow>\amp \sim xe\left\{-(lx)^{5/8} + \tfrac{5}{8}(lx)^{1/4}\right\}.</mrow>
+            </md>
+        </p>
+        <p>
+            (iii) Let
+            <md>
+                <mrow>x = y^m(ly)^{m_1}(l_2y)^{m_2}\dots(l_ry)^{m_r}.</mrow>
+            </md>
+            Here
+            <md>
+                <mrow>y \sim m^{m_1/m}x^{1/m}(lx)^{-m_1/m}\dots(l_rx)^{-m_r/m}.</mrow>
+            </md>
+        </p>
+        <p>
+            (iv) Let
+            <md>
+                <mrow>x = e^{y^2}ly.</mrow>
+            </md>
+            Here
+            <md>
+                <mrow>y = \sqrt{(lx - l_3x)} + u \quad (u \prec 1).</mrow>
+            </md>
+        </p>
+        <p>
+            (v) As an example of another type, Du Bois-Reymond has considered
+            the equation
+            <md>
+                <mrow>f(x+y) - f(x) = C,</mrow>
+            </md>
+            where <m>C</m> is a positive constant. He finds
+            <md>
+                <mrow>y \sim C/f'(x) \quad (f(x) \succ lx),</mrow>
+                <mrow>y = xe\{Cu/xf'(x)\} \quad (u \sim 1,\ lx \succ f(x) \succ llx),</mrow>
+            </md>
+            and so on: the forms of the solution when <m>f \asymp lx</m>, <m>f \asymp llx</m>, <m>\dots</m> are exceptional.
+        </p>
+        <p>
+            (vi) As an example of an approximation pushed to greater lengths let us
+            take the following result: if
+            <md>
+                <mrow>x = yly,</mrow>
+            </md>
+            then
+            <md>
+                <mrow>y = \frac{x}{lx}\left\{1 + \frac{llx}{lx} + \frac{(llx)^2}{(lx)^2} - \frac{llx}{(lx)^2}\right\} + u,</mrow>
+            </md>
+            where
+            <md>
+                <mrow>u \asympbar \frac{x(llx)^3}{(lx)^4}.</mrow>
+            </md>
+        </p>
+        <!-- Small type ends -->
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="ch7-section-6">
+        <title/>
+        <p>
+            Here we may bring our account of the general theory to a
+            close. It is a theory that has found, and is finding, a large and
+            increasing variety of applications in various branches of mathematics:
+            the nature of some of these applications the reader may glean from
+            <xref ref="appendix-2" text="custom">Appendix II</xref>.
+        </p>
+    </section>
 </chapter>
