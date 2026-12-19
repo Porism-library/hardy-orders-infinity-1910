@@ -13,7 +13,7 @@
             logarithmic and exponential functions.
         </p>
         <p>
-            We have already seen (II. § 3<!-- XREF: chapter II, § 3 -->) that
+            We have already seen (<xref ref="ch2-art-3"/>) that
             <md>
                 <mrow>e^x \succ x^n</mrow>
             </md>
@@ -22,7 +22,7 @@
             <md>
                 <mrow>\log x \prec x^{1/n}</mrow>
             </md>
-            for any value of <m>n</m><!-- Original: footnote * on p. 16 --><fn>It was pointed out above (II. § 5<!-- XREF: chapter II, § 5 -->) that <m>\phi \succ \bar{\phi}</m> does not necessarily involve <m>\psi \prec \bar{\psi}</m> (<m>\psi</m>, <m>\bar{\psi}</m> being the functions inverse to <m>\phi</m>, <m>\bar{\phi}</m>). But it does involve <m>\psi \lt \bar{\psi}</m> for sufficiently large values of <m>x</m>, and therefore <m>\psi \preccurlyeq \bar{\psi}</m>. Hence <m>\phi \succ \phi_n</m> (for any <m>n</m>) involves <m>\psi \preccurlyeq \psi_n</m> (for any <m>n</m>) and therefore, if <m>(\psi_n)</m> is a descending scale, as is in this case obvious, <m>\psi \prec \psi_n</m> for any <m>n</m>. For proofs of the relations <m>e^x \succ x^n</m>, <m>\log x \prec x^{1/n}</m>, proceeding on different lines, see my <pubtitle>Course of pure mathematics</pubtitle>, pp. 345, 350.</fn>.
+            for any value of <m>n</m><!-- Original: footnote * on p. 16 --><fn>It was pointed out above (<xref ref="ch2-art-5"/>) that <m>\phi \succ \bar{\phi}</m> does not necessarily involve <m>\psi \prec \bar{\psi}</m> (<m>\psi</m>, <m>\bar{\psi}</m> being the functions inverse to <m>\phi</m>, <m>\bar{\phi}</m>). But it does involve <m>\psi \lt \bar{\psi}</m> for sufficiently large values of <m>x</m>, and therefore <m>\psi \preccurlyeq \bar{\psi}</m>. Hence <m>\phi \succ \phi_n</m> (for any <m>n</m>) involves <m>\psi \preccurlyeq \psi_n</m> (for any <m>n</m>) and therefore, if <m>(\psi_n)</m> is a descending scale, as is in this case obvious, <m>\psi \prec \psi_n</m> for any <m>n</m>. For proofs of the relations <m>e^x \succ x^n</m>, <m>\log x \prec x^{1/n}</m>, proceeding on different lines, see my <pubtitle>Course of pure mathematics</pubtitle>, pp. 345, 350.</fn>.
         </p>
         <p>
             It is easy to deduce that
@@ -61,7 +61,7 @@
             </md>
             where <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m>, <m>\epsilon</m>
             are any positive numbers; and we can of course
-            construct non-enumerable (II. § 1<!-- XREF: chapter II, § 1 -->) as well as enumerable scales.
+            construct non-enumerable (<xref ref="ch2-art-1"/>) as well as enumerable scales.
             Similarly we can construct any number of descending scales, each
             composed of functions whose increase is less than that of any functions
             in any preceding scale: for example
