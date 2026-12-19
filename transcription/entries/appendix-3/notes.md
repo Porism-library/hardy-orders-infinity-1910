@@ -101,3 +101,10 @@ This entry was written before the book conventions reached `main`. Checked again
 
 - √2, √3 written `\surd 2`, `\surd 3` (2).
 - Italic i.e., ibid. changed from `em` to `<foreign xml:lang="la">` (2).
+
+## After the AI review (19 December)
+
+Claude and Codex reviewed the entry as first transcribed; these are the fixes from their findings that I checked on the scan.
+
+- PDF 72: the reference to Appendix II is a plain `<xref ref="appendix-2"/>` (PreTeXt prints Appendix B).
+- PDF 75 "the number of terms be found" and PDF 76 "tben for x = 100": at 1000 dpi both show a closed b, so they are real misprints (for "he" and "then"). They are kept as printed, with misprint comments.
