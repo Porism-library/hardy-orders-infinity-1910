@@ -217,9 +217,9 @@
     <section xml:id="ch4-art-5">
         <title>Attempts to represent orders of infinity by symbols</title>
         <p>
-            It is natural to try to devise some simple method of representing orders of infinity by symbols which can be manipulated according to laws resembling as far as possible those of ordinary algebra. Thus Thomae<!-- Original: footnote *, p. 25 --><fn><pubtitle>Elementare Theorie der analytischen Funktionen</pubtitle>, S. 112.</fn> has proposed to represent the order of infinity of <m>f = x^a (lx)^{a_1} (l_2 x)^{a_2} \ldots</m> by<!-- Original: footnote †, p. 25, marked at the end of the display --><fn>The reader will not confuse this use of the symbol <m>O</m> (which does not extend beyond this paragraph) with that explained in I. § 5<!-- XREF: chapter I, article 5 -->.</fn>
+            It is natural to try to devise some simple method of representing orders of infinity by symbols which can be manipulated according to laws resembling as far as possible those of ordinary algebra. Thus Thomae<!-- Original: footnote *, p. 25 --><fn><pubtitle>Elementare Theorie der analytischen Funktionen</pubtitle>, S. 112.</fn> has proposed to represent the order of infinity of <m>f = x^\alpha (lx)^{\alpha_1} (l_2 x)^{\alpha_2} \ldots</m> by<!-- Original: footnote †, p. 25, marked at the end of the display --><fn>The reader will not confuse this use of the symbol <m>O</m> (which does not extend beyond this paragraph) with that explained in I. § 5<!-- XREF: chapter I, article 5 -->.</fn>
             <md>
-                Of = a + a_1 l_1 + a_2 l_2 + \ldots,
+                Of = \alpha + \alpha_1 l_1 + \alpha_2 l_2 + \ldots,
             </md>
             where the symbols <m>l_1</m>, <m>l_2</m>, <m>\ldots</m> are to be regarded as new units. It is clear that these units cannot, in relation to one another, obey the Axiom of Archimedes<!-- Original: footnote ‡, p. 25 --><fn><q>If <m>x \gt y \gt 0</m>, we can find an integer <m>n</m> such that <m>ny \gt x</m>.</q></fn>: however great <m>n</m>, <m>nl_2</m> cannot be as great as <m>l_1</m>, nor <m>nl_1</m> as great as 1.
         </p>

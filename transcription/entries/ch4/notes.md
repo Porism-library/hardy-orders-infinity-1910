@@ -104,4 +104,5 @@ This entry was written before the book conventions reached `main`. Checked again
 
 - Macro line replaced by the book macro `\asympbar` (`\mathrel{{\asymp}\mkern-14mu{-}}`, ≍ with a bar laid over it; checked in a xelatex build).
 - `foreign` for i.e., l.c., et seq. now carries `xml:lang="la"` (4).
-- The a/α readings below were already by glyph and stay. The glyph description in judgment 1 is reversed against the book convention: α is the heavier letter hooked at the top left, a the round bowl with a stem. The readings themselves were checked at 900–1200 dpi and agree with the convention.
+- The a/α readings below were already by glyph and stay. The glyph description in judgment 1 is reversed against the book convention: α is the heavier letter hooked at the top left, a the round bowl with a stem. The readings on p. 23 were checked at 900–1200 dpi; see the next point for p. 25.
+- a/α by Zach's rule (now in `transcription/conventions.md`): a = the glyph with the longer tail that looks more italic, α = the other; checked at 600–1000 dpi against p. 42 (PDF 56) and p. 23 (PDF 37). Changed on p. 25 (PDF 39): Thomae's f = x^a(lx)^{a₁}(l₂x)^{a₂}… → x^α(lx)^{α₁}(l₂x)^{α₂}…, and Of = a + a₁l₁ + a₂l₂ + … → Of = α + α₁l₁ + α₂l₂ + … (the full-size letters are the round, upright α; the superscripts follow them). Every other a/α in the chapter already agreed.
