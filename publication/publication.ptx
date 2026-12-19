@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Publication file.  The numbering mimics the original's levels where PreTeXt allows it. -->
+<publication>
+    <source>
+        <directories generated="../generated-assets"/>
+    </source>
+    <numbering>
+        <divisions level="2"/>
+        <blocks level="1"/>
+        <equations level="1"/>
+        <figures level="1"/>
+        <footnotes level="0"/>
+    </numbering>
+</publication>
