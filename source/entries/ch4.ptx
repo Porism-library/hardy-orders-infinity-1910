@@ -22,7 +22,7 @@
             </md>
         </p>
         <p>
-            If <m>\phi_1 \succ \phi_2</m>, <m>e^{\phi_1} \succ e^{\phi_2}</m> (II. § 8)<!-- XREF: chapter II, article 8 -->. Thus <xref ref="ch4-equation-1-2"/> will certainly be satisfied if
+            If <m>\phi_1 \succ \phi_2</m>, <m>e^{\phi_1} \succ e^{\phi_2}</m> (<xref ref="ch2-art-8"/>). Thus <xref ref="ch4-equation-1-2"/> will certainly be satisfied if
             <md>
                 \log x \prec \log f \prec x^\delta.
             </md>
@@ -92,12 +92,12 @@
         <p>
             These scales, and the analogous scales which can be interpolated between other pairs of the fundamental logarithmico-exponential orders, possess
             <!-- page 23 (PDF 37) -->
-            another interesting property. The two scales written above <em>cover up</em> (to put it roughly) <em>the whole interval between <m>x^\gamma</m> and <m>ex^\gamma</m>, so far as <m>L</m>-functions</em> (III. § 2)<!-- XREF: chapter III, article 2 --> <em>are concerned</em>: that is to say, it is impossible that an <m>L</m>-function <m>f</m> should satisfy
+            another interesting property. The two scales written above <em>cover up</em> (to put it roughly) <em>the whole interval between <m>x^\gamma</m> and <m>ex^\gamma</m>, so far as <m>L</m>-functions</em> (<xref ref="ch3-art-2"/>) <em>are concerned</em>: that is to say, it is impossible that an <m>L</m>-function <m>f</m> should satisfy
             <md>
                 <mrow>f \amp \succ e_r(l_r x)^{1+\delta}, \amp \amp \text{(every } r\text{)},</mrow>
                 <mrow>f \amp \prec e_{r+1}(l_r x)^{1-\delta}, \amp \amp \text{(every } r\text{)};</mrow>
             </md>
-            and the corresponding pairs of scales lying between <m>(l_{k+1} x)^\gamma</m> and <m>(l_k x)^\gamma</m>, or between <m>e_k x^\gamma</m> and <m>e_{k+1} x^\gamma</m>, possess a similar property. This property is analogous to that possessed (III. § 3)<!-- XREF: chapter III, article 3 --> by the scales <m>(l_r x)</m>, <m>(e_r x)</m>; viz. that no <m>L</m>-function <m>f</m> can satisfy <m>f \succ e_r x</m>, or <m>1 \prec f \prec l_r x</m>, for all values of <m>r</m>. A little consideration is all that is needed to render this theorem plausible: to attempt to carry out the details of a formal proof would occupy more space than we can afford.
+            and the corresponding pairs of scales lying between <m>(l_{k+1} x)^\gamma</m> and <m>(l_k x)^\gamma</m>, or between <m>e_k x^\gamma</m> and <m>e_{k+1} x^\gamma</m>, possess a similar property. This property is analogous to that possessed (<xref ref="ch3-art-3"/>) by the scales <m>(l_r x)</m>, <m>(e_r x)</m>; viz. that no <m>L</m>-function <m>f</m> can satisfy <m>f \succ e_r x</m>, or <m>1 \prec f \prec l_r x</m>, for all values of <m>r</m>. A little consideration is all that is needed to render this theorem plausible: to attempt to carry out the details of a formal proof would occupy more space than we can afford.
         </p>
     </section>
 
@@ -153,7 +153,7 @@
             <md>
                 l_2 f = l_2 x - l2 + \epsilon, \quad l_3 f = l_3 x + \epsilon,
             </md>
-            where (I. § 5)<!-- XREF: chapter I, article 5 --> in each of the last equations <m>\epsilon</m> denotes a function (not the same function) which tends to zero as <m>x \to \infty</m>. If we neglect this term in each of them in turn we deduce the approximations
+            where (<xref ref="ch1-art-5"/>) in each of the last equations <m>\epsilon</m> denotes a function (not the same function) which tends to zero as <m>x \to \infty</m>. If we neglect this term in each of them in turn we deduce the approximations
             <md>
                 (1)\ f = x, \qquad (2)\ f = \surd x.
             </md>
@@ -200,7 +200,7 @@
             It is important to have clear ideas as to the degree of accuracy of such representations of <m>f</m>. The simplest method is to take logarithms repeatedly, as in <xref ref="ch4-art-3"/> above.
         </p>
         <p>
-            In the first example the term <m>\epsilon</m> does not affect the increase of <m>f</m>: we have <m>f \sim ex^\alpha</m>. This is not true in the second; but <m>lf \sim x^\alpha</m>, so that the term <m>\epsilon</m> does not affect the increase of <m>lf</m>; while in the third this is not true, though <m>llf \sim \alpha</m>. Of the three formulae the first gives the most, and the last the least, information as to the increase of <m>f</m> (see also VII. § 3<!-- XREF: chapter VII, article 3 -->).
+            In the first example the term <m>\epsilon</m> does not affect the increase of <m>f</m>: we have <m>f \sim ex^\alpha</m>. This is not true in the second; but <m>lf \sim x^\alpha</m>, so that the term <m>\epsilon</m> does not affect the increase of <m>lf</m>; while in the third this is not true, though <m>llf \sim \alpha</m>. Of the three formulae the first gives the most, and the last the least, information as to the increase of <m>f</m> (see also <xref ref="ch7-section-3"/>).
         </p>
         <!-- page 25 (PDF 39) -->
         <p>
@@ -217,7 +217,7 @@
     <section xml:id="ch4-art-5">
         <title>Attempts to represent orders of infinity by symbols</title>
         <p>
-            It is natural to try to devise some simple method of representing orders of infinity by symbols which can be manipulated according to laws resembling as far as possible those of ordinary algebra. Thus Thomae<!-- Original: footnote *, p. 25 --><fn><pubtitle>Elementare Theorie der analytischen Funktionen</pubtitle>, S. 112.</fn> has proposed to represent the order of infinity of <m>f = x^\alpha (lx)^{\alpha_1} (l_2 x)^{\alpha_2} \ldots</m> by<!-- Original: footnote †, p. 25, marked at the end of the display --><fn>The reader will not confuse this use of the symbol <m>O</m> (which does not extend beyond this paragraph) with that explained in I. § 5<!-- XREF: chapter I, article 5 -->.</fn>
+            It is natural to try to devise some simple method of representing orders of infinity by symbols which can be manipulated according to laws resembling as far as possible those of ordinary algebra. Thus Thomae<!-- Original: footnote *, p. 25 --><fn><pubtitle>Elementare Theorie der analytischen Funktionen</pubtitle>, S. 112.</fn> has proposed to represent the order of infinity of <m>f = x^\alpha (lx)^{\alpha_1} (l_2 x)^{\alpha_2} \ldots</m> by<!-- Original: footnote †, p. 25, marked at the end of the display --><fn>The reader will not confuse this use of the symbol <m>O</m> (which does not extend beyond this paragraph) with that explained in <xref ref="ch1-art-5"/>.</fn>
             <md>
                 Of = \alpha + \alpha_1 l_1 + \alpha_2 l_2 + \ldots,
             </md>
@@ -232,7 +232,7 @@
             </md>
         </p>
         <p>
-            And Pincherle<!-- Original: footnote §, p. 25 --><fn><foreign xml:lang="la">l.c.</foreign> (see p. 13 above)<!-- XREF: Pincherle's work, cited on p. 13 (chapter II) -->.</fn> has pointed out that these laws are in any case inconsistent with the maintenance of the laws of algebra in their entirety. Thus if
+            And Pincherle<!-- Original: footnote §, p. 25 --><fn><foreign xml:lang="la">l.c.</foreign> (see <xref ref="ch2-fn-p13" text="custom">p. 13</xref> above).</fn> has pointed out that these laws are in any case inconsistent with the maintenance of the laws of algebra in their entirety. Thus if
             <md>
                 Ox = 1, \quad Olx = \lambda,
             </md>
