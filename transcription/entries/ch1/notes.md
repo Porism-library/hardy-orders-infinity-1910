@@ -81,3 +81,4 @@ This entry was written before the book conventions reached `main`. Checked again
 
 - `\asymplim` renamed to the book macro `\asympbar` (`\mathrel{{\asymp}\mkern-14mu{-}}`, ≍ with a bar laid over it; checked in a xelatex build), used in all 12 places; the macro line in `source/main.ptx` is the book's.
 - Italic e.g., i.e., et seq. changed from `em` to `<foreign xml:lang="la">` (8).
+- Cross-references, by the reviewer's rule (`conventions.md`): every reference to another chapter's article is now an `xref` to its `xml:id`, and PreTeXt prints its own number for it. Changed here: V. § 3. They resolve once those entries are merged; the full trial merge resolves every one.
