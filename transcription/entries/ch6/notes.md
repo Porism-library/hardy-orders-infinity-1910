@@ -10,7 +10,7 @@
 - Added one macro to `source/main.ptx`: `\asympbar` (see below).
 - Pass 3: `validate.sh .` is clean, and every reference has its target. I did not build the book.
 
-## Conventions to add (no `transcription/conventions.md` exists)
+## Conventions to add
 
 1. **≍ with a bar between the smile and the frown** ("ratio tends to a limit"; used heavily
    on pp. 37-41). Unicode and LaTeX have no such glyph, so I added the macro
@@ -84,3 +84,11 @@ Nothing.
 
 `source/entries/ch6.ptx`, the macro line in `source/main.ptx`,
 `transcription/entries/ch6/{manifest.md,notes.md,zoom/*.png}`. No figures, so no `assets/ch6-*`.
+
+## Checked against `transcription/conventions.md` (19 December)
+
+This entry was written before the book conventions reached `main`. Checked against them afterwards:
+
+- `\asympbar` redefined as the book macro `\asympbar` (`\mathrel{{\asymp}\mkern-14mu{-}}`, ≍ with a bar laid over it; checked in a xelatex build); the uses are unchanged.
+- Small surds written `\surd` instead of `\sqrt{...}` (6: √2, √x).
+- The slanted ⩾ in "x ⩾ x₁" (p. 36) is `\geqslant`, not `\geq`.

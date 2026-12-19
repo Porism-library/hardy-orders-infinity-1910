@@ -43,7 +43,7 @@
             <md>
                 <mrow>\left(\int_a^{x_0} f\, dt + H \int_a^{x_0} \phi\, dt\right)\Big/ \Phi \lt \epsilon</mrow>
             </md>
-            for <m>x \geq x_1</m>, as we certainly can if <m>\Phi \succ 1</m>, the result follows.
+            for <m>x \geqslant x_1</m>, as we certainly can if <m>\Phi \succ 1</m>, the result follows.
             Similarly in the other case.
             From this lemma we can at once deduce the following
         </p>
@@ -114,11 +114,11 @@
             but <m>\phi'</m> does not tend to infinity (vanishing for an infinity of values of <m>x</m>).
             Again if
             <md>
-                <mrow>\phi = e^x(\sqrt{2} + \sin x) + \tfrac{1}{2}x^2,</mrow>
+                <mrow>\phi = e^x(\surd 2 + \sin x) + \tfrac{1}{2}x^2,</mrow>
             </md>
             we have
             <md>
-                <mrow>\phi' = e^x(\sqrt{2} + \sin x + \cos x) + x</mrow>
+                <mrow>\phi' = e^x(\surd 2 + \sin x + \cos x) + x</mrow>
             </md>
             and <m>\phi \asymp e^x</m>, while <m>\phi'</m> oscillates between the orders of <m>e^x</m> and <m>x</m>.
             It is possible, though less easy, to obtain examples of this character in which <m>\phi'</m> also is monotonic.
@@ -350,7 +350,7 @@
         <!-- Small type in the original: from "Examples." to "ultimately negative." on page 41 -->
         <p>
             <em>Examples.</em>
-            (i) If <m>f = e^{\sqrt{x}}</m>, then <m>t = 1/\sqrt{x} \succ 1/x</m>, and <m>f^{(n)} \asympbar e^{\sqrt{x}}/(\sqrt{x})^n</m>.
+            (i) If <m>f = e^{\surd x}</m>, then <m>t = 1/\surd x \succ 1/x</m>, and <m>f^{(n)} \asympbar e^{\surd x}/(\surd x)^n</m>.
             If <m>f = e^{(\log x)^2}</m>, then <m>t = (\log x)/x \succ 1/x</m>, and <m>f^{(n)} \asympbar e^{(\log x)^2} (\log x)^n/x^n</m>.
         </p>
 
