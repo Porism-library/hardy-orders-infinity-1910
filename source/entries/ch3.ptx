@@ -110,7 +110,7 @@
             stages of the work.
             It is important to exclude such a function
             <md>
-                <mrow>\tfrac{1}{2}\{e^{\sqrt{(-x^2)}} + e^{-\sqrt{(-x^2)}}\},</mrow>
+                <mrow>\tfrac{1}{2}\{e^{\surd(-x^2)} + e^{-\surd(-x^2)}\},</mrow>
             </md>
             which, with a suitable interpretation of the roots, is equal to <m>\cos x</m>.
         </p>
@@ -134,7 +134,7 @@
 
         <p>
             We may classify <m>L</m>-functions as follows, by a method due to
-            Liouville<!-- Original: footnote * on p. 18 --><fn>See my tract <pubtitle>The integration of functions of a single variable</pubtitle> (No. 2 of this series), pp. 5 <foreign>et seq.</foreign>, where references to Liouville's original memoirs are given.</fn>.
+            Liouville<!-- Original: footnote * on p. 18 --><fn>See my tract <pubtitle>The integration of functions of a single variable</pubtitle> (No. 2 of this series), pp. 5 <foreign xml:lang="la">et seq.</foreign>, where references to Liouville's original memoirs are given.</fn>.
             An <m>L</m>-function is of order zero if it is purely algebraical;
             of order 1 if the functional symbols <m>l(\dots)</m> and <m>e(\dots)</m> which occur
             in it bear only on algebraical functions; of order 2 if they bear only
@@ -157,7 +157,7 @@
             Hence it is enough to prove that, if
             the results stated are true of <m>L</m>-functions of order <m>n - 1</m>, then an
             <m>L</m>-function of order <m>n</m> is ultimately continuous and of constant sign,
-            <foreign>i.e.</foreign> that it is continuous and cannot vanish for a series of values of <m>x</m>
+            <foreign xml:lang="la">i.e.</foreign> that it is continuous and cannot vanish for a series of values of <m>x</m>
             increasing beyond limit.
             For, if this is true of any <m>L</m>-function of
             order <m>n</m>, it is true of the derivative of any such function; and
@@ -193,7 +193,7 @@
         <p>
             Let us suppose our conclusions established in so far as relates to
             functions of the type <m>M</m>.
-            Then it follows by a well known theorem<!-- Original: footnote * on p. 19 --><fn>If <m>F(x, y)</m> is a function of <m>x</m> and <m>y</m> which vanishes for <m>x = a</m>, <m>y = b</m>, and has derivatives <m>\dfrac{\partial F}{\partial x}</m>, <m>\dfrac{\partial F}{\partial y}</m> continuous about <m>(a, b)</m>, and if <m>\dfrac{\partial F}{\partial y}</m> does not vanish for <m>x = a</m>, <m>y = b</m>, then there is a unique continuous function <m>y</m> which is equal to <m>b</m> when <m>x = a</m>, and satisfies the equation <m>F(x, y) = 0</m> identically. See, <foreign>e.g.</foreign>, W. H. Young, <pubtitle>Proc. Lond. Math. Soc.</pubtitle>, vol. 7, pp. 397 <foreign>et seq.</foreign></fn>
+            Then it follows by a well known theorem<!-- Original: footnote * on p. 19 --><fn>If <m>F(x, y)</m> is a function of <m>x</m> and <m>y</m> which vanishes for <m>x = a</m>, <m>y = b</m>, and has derivatives <m>\dfrac{\partial F}{\partial x}</m>, <m>\dfrac{\partial F}{\partial y}</m> continuous about <m>(a, b)</m>, and if <m>\dfrac{\partial F}{\partial y}</m> does not vanish for <m>x = a</m>, <m>y = b</m>, then there is a unique continuous function <m>y</m> which is equal to <m>b</m> when <m>x = a</m>, and satisfies the equation <m>F(x, y) = 0</m> identically. See, <foreign xml:lang="la">e.g.</foreign>, W. H. Young, <pubtitle>Proc. Lond. Math. Soc.</pubtitle>, vol. 7, pp. 397 <foreign xml:lang="la">et seq.</foreign></fn>
             that <m>f_n</m> is continuous, and, since <m>f_n = 0</m> involves <m>M_p = 0</m>, that <m>f_n</m> also is
             ultimately of constant sign.
         </p>
@@ -265,7 +265,7 @@
             admitted into the definition of <m>L</m>-functions, are of an <em>explicit</em> character.
             We might admit such functions as
             <md>
-                <mrow>e_2 \sqrt{(ly)},</mrow>
+                <mrow>e_2 \surd(ly),</mrow>
             </md>
             where <m>y^5 + y - x = 0</m>.
             But the case contemplated in the definition

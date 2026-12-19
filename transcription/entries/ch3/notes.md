@@ -74,3 +74,11 @@ Nothing.
 
 Nothing in the text or the mathematics, apart from the damaged letters under judgment 7.
 The "3" of "pp. 397" (footnote, PDF 33) is damaged but readable.
+
+## Checked against `transcription/conventions.md` (19 December)
+
+This entry was written before the book conventions reached `main`. Checked against them afterwards:
+
+- Macro line replaced by the book macro `\asympbar` (`\mathrel{{\asymp}\mkern-14mu{-}}`, ≍ with a bar laid over it; checked in a xelatex build).
+- √(−x²), √(ly) written `\surd(...)` instead of `\sqrt{(...)}` (3): the book prints the small surd without a vinculum.
+- `foreign` for e.g., i.e., et seq. now carries `xml:lang="la"` (4).
