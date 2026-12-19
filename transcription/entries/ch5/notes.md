@@ -100,3 +100,11 @@
   page numbers and the signature marks "H." (p. 33) and "3—2" (p. 35) are left out.
 - No HTML or PDF build was made, as the job instructs, so `\asympbar` and the amssymb
   relations still need checking in both outputs.
+
+## Checked against `transcription/conventions.md` (19 December)
+
+This entry was written before the book conventions reached `main`. Checked against them afterwards:
+
+- Macro line replaced by the book macro `\asympbar` (`\mathrel{{\asymp}\mkern-14mu{-}}`, ≍ with a bar laid over it; checked in a xelatex build).
+- All small surds written `\surd` instead of `\sqrt{...}` (10: √(log₁₀n), √(2πi), √(2π), √x, √e); the large radical over a fraction on p. 32 stays `\sqrt{\left(...\right)}`.
+- The raised decimal point in ·53… written as an ordinary point (.53…), not `{\cdot}53` (2).

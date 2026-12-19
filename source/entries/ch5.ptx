@@ -62,7 +62,7 @@
             <md>
                 <mrow>f(n) = 10^{[(\log_{10} n)^{1/\tau}]^{\tau}}, \qquad (\tau \gt 1),</mrow>
             </md>
-            where <m>[x]</m> denotes the integral part of <m>x</m>. It is easily proved, for instance, when <m>\tau = 2</m>, that the increase of <m>f(n)</m> varies between that of <m>n</m> and that of <m>n \mathbin{.} 10^{1 - 2\sqrt{(\log_{10} n)}}</m>. We shall not do more than mention functions of this type. They are defined, most naturally, as functions of an integral variable <m>n</m>: if we extend the definition to the continuous variable, the resulting function is discontinuous. The definition can of course be modified so as to give a
+            where <m>[x]</m> denotes the integral part of <m>x</m>. It is easily proved, for instance, when <m>\tau = 2</m>, that the increase of <m>f(n)</m> varies between that of <m>n</m> and that of <m>n \mathbin{.} 10^{1 - 2\surd(\log_{10} n)}</m>. We shall not do more than mention functions of this type. They are defined, most naturally, as functions of an integral variable <m>n</m>: if we extend the definition to the continuous variable, the resulting function is discontinuous. The definition can of course be modified so as to give a
             <!-- page 28 (PDF 42) -->
             continuous function of <m>x</m> with substantially the same properties; but it is not easy to effect this by a simple, natural, and explicit formula.
         </p>
@@ -212,9 +212,9 @@
             <p>
                 The increase of <m>\phi</m> is obviously at least as great as that of <m>\varpi</m>; it may be expected to be greater: but it is, in ordinary cases, not so very much greater<mdash/>the increase of <m>\varpi</m> gives a very fair approximation to that of <m>\phi</m>. Thus, if <m>\phi(x) = e^x</m>, <m>a_n = 1/n!</m>, and <m>\xi_i = i</m>. And for <m>i \lt x \lt i + 1</m> we have
                 <md>
-                    <mrow>e^i \lt \phi \lt e^{i+1}, \quad (1 - \epsilon_i)\frac{e^i}{\sqrt{(2\pi i)}} \lt \varpi \lt (1 + \epsilon_i)\frac{e^{i+1}}{\sqrt{(2\pi i)}}.</mrow>
+                    <mrow>e^i \lt \phi \lt e^{i+1}, \quad (1 - \epsilon_i)\frac{e^i}{\surd(2\pi i)} \lt \varpi \lt (1 + \epsilon_i)\frac{e^{i+1}}{\surd(2\pi i)}.</mrow>
                 </md>
-                <fn>The second pair of inequalities are an immediate consequence of Stirling's theorem, that <m>i! \sim i^{i+\frac{1}{2}} e^{-i} \sqrt{(2\pi)}</m>.</fn>Thus <m>\phi \succ \varpi</m>, but <m>\log\phi \sim \log\varpi</m>: the difference between the increases of <m>\phi</m> and <m>\varpi</m> is small compared with the increases themselves.
+                <fn>The second pair of inequalities are an immediate consequence of Stirling's theorem, that <m>i! \sim i^{i+\frac{1}{2}} e^{-i} \surd(2\pi)</m>.</fn>Thus <m>\phi \succ \varpi</m>, but <m>\log\phi \sim \log\varpi</m>: the difference between the increases of <m>\phi</m> and <m>\varpi</m> is small compared with the increases themselves.
             </p>
             <p>
                 Now let
@@ -267,7 +267,7 @@
                 <md>
                     <mrow>f(x) \asymp v_i = 2^{(1+\theta)2^i} = 2^{\alpha x},</mrow>
                 </md>
-                where <m>\alpha = (1 + \theta)2^{-1-\theta}</m>. This is a maximum when <m>1 + \theta = 1/(\log 2)</m>, when it is equal to <m>1/(e\log 2) = {\cdot}53\ldots</m>. Hence the increase of <m>f(x)</m> oscillates (roughly) between that of <m>2^{{\cdot}53\ldots x}</m> and <m>2^{\frac{1}{2}x+1}</m><fn>The latter function is multiplied by 2, as there are two equal terms when <m>\theta = 0</m> or I.</fn>.
+                where <m>\alpha = (1 + \theta)2^{-1-\theta}</m>. This is a maximum when <m>1 + \theta = 1/(\log 2)</m>, when it is equal to <m>1/(e\log 2) = .53\ldots</m>. Hence the increase of <m>f(x)</m> oscillates (roughly) between that of <m>2^{.53\ldots x}</m> and <m>2^{\frac{1}{2}x+1}</m><fn>The latter function is multiplied by 2, as there are two equal terms when <m>\theta = 0</m> or I.</fn>.
             </p>
             <p>
                 Similar considcrations may be applied to the more general series
@@ -278,7 +278,7 @@
                 <md>
                     <mrow>f(x) = \sum \frac{x^{n^3}}{(n^3)!},</mrow>
                 </md>
-                the increase of which oscillates between the increases of <m>e^x/\sqrt{x}</m> and
+                the increase of which oscillates between the increases of <m>e^x/\surd x</m> and
                 <md>
                     <mrow>x^{-\frac{1}{2}} e^{x - \frac{9}{8}x^{1/3}}.</mrow>
                 </md>
@@ -383,8 +383,8 @@
         <p>
             For simplicity let us take <m>a = \frac{1}{2}</m>, <m>\alpha = 1</m>. Then the equations of <m>Q_{2n}Q_{2n+1}</m> and of <m>Q_{2n+1}Q_{2n+2}</m> are respectively
             <md>
-                <mrow>y \amp = e_{n-1}\{\sqrt{e}\,(l_{n-1}x)\} = e_{n-2}\{(l_{n-2}x)^{\sqrt{e}}\} = \lambda_n(x),</mrow>
-                <mrow>y \amp = e_n\{(l_{n-1}x)/\sqrt{e}\} = e_{n-1}\{(l_{n-2}x)^{1/\sqrt{e}}\} = \mu_n(x),</mrow>
+                <mrow>y \amp = e_{n-1}\{\surd e\,(l_{n-1}x)\} = e_{n-2}\{(l_{n-2}x)^{\surd e}\} = \lambda_n(x),</mrow>
+                <mrow>y \amp = e_n\{(l_{n-1}x)/\surd e\} = e_{n-1}\{(l_{n-2}x)^{1/\surd e}\} = \mu_n(x),</mrow>
             </md>
             say. Now (IV. § 1<!-- XREF: chapter IV, § 1 -->)
             <md>
@@ -426,7 +426,7 @@
             <md>
                 <mrow>\varpi(x) = \int_2^x \frac{dt}{\log t} + \rho(x) = \mathit{Li}(x) + \rho(x),</mrow>
             </md>
-            where <m>|\rho(x)| \prec x(\log x)^{-\Delta}</m>. The precise order of <m>\rho(x)</m> has not yet been determined, but there is reason to anticipate that <m>\rho(x) \preccurlyeq \sqrt{x}/(\log x)</m>.
+            where <m>|\rho(x)| \prec x(\log x)^{-\Delta}</m>. The precise order of <m>\rho(x)</m> has not yet been determined, but there is reason to anticipate that <m>\rho(x) \preccurlyeq \surd x/(\log x)</m>.
         </p>
     </section>
     <!-- Chapter VI begins below, on the same page 36 (PDF 50). -->
