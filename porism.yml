@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: hardy-orders-infinity-1910
+scan: {provider: internet-archive, provider_id: "cu31924001523426", sha256: 6ea82db78a5c027903f1cb92ab654f016e593de4cfea26f1734887ae8f19dfa7}
