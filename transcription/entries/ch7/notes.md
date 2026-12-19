@@ -82,3 +82,4 @@ This entry was written before the book conventions reached `main`. Checked again
 - Small surds written `\surd(...)` instead of `\sqrt{(...)}` (15).
 - Results (i)–(vi) of § 2 are `theorem`s titled "(i)"…"(vi)", not `proposition`s (book rule: unheaded italic statements are theorems); ids are now `ch7-theorem-2-i` … and the manifest follows.
 - Small-type comments use the book's wording: `<!-- Small type in the original: from here ... -->` and `<!-- End of small type -->`.
+- a/α by Zach's rule (now in `transcription/conventions.md`): a = the glyph with the longer tail that looks more italic, α = the other; checked at 600–1000 dpi against p. 42 (PDF 56) and p. 23 (PDF 37). p. 43 (PDF 57): f = e^{(lx)^a}, where a ≻ ½ → f = e^{(lx)^α}, where α ≻ ½. The display on p. 42 (f(x+a)/f(x) = e^{lf(x+a)−lf(x)} = e{a f′(x+α)/f(x+α)}, 0 < α < a) already read as the reviewer reads it. The sign in "α ≻ ½" is unchanged (`\succ`).
