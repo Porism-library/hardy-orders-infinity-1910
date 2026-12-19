@@ -83,27 +83,27 @@
         </p>
 
         <!-- Original: (i), italic statement without heading -->
-        <proposition xml:id="ch7-proposition-2-i">
+        <theorem xml:id="ch7-theorem-2-i">
             <title>(i)</title>
             <statement>
                 <p>
                     If <m>1 \prec a \prec x</m> and <m>x^{-\Delta} \prec f \prec x^{\Delta}</m>, then <m>f(x+a)/f(x) \sim 1</m>.
                 </p>
             </statement>
-        </proposition>
+        </theorem>
 
         <!-- Original: (ii), italic statement without heading -->
-        <proposition xml:id="ch7-proposition-2-ii">
+        <theorem xml:id="ch7-theorem-2-ii">
             <title>(ii)</title>
             <statement>
                 <p>
                     If <m>f \prec x</m> and <m>a \prec 1/f'</m>, or if <m>f \asympbar x</m> and <m>a \prec 1</m>, then <m>f(x+a) - f(x) \prec 1</m>.
                 </p>
             </statement>
-        </proposition>
+        </theorem>
 
         <!-- Original: (iii), italic statement without heading -->
-        <proposition xml:id="ch7-proposition-2-iii">
+        <theorem xml:id="ch7-theorem-2-iii">
             <title>(iii)</title>
             <statement>
                 <p>
@@ -113,7 +113,7 @@
                     </md>
                 </p>
             </statement>
-        </proposition>
+        </theorem>
 
         <!-- page 43 (PDF 57) -->
         <p>
@@ -122,29 +122,29 @@
         </p>
 
         <!-- Original: (iv), italic statement without heading -->
-        <proposition xml:id="ch7-proposition-2-iv">
+        <theorem xml:id="ch7-theorem-2-iv">
             <title>(iv)</title>
             <statement>
                 <p>
                     If <m>x^{-\delta} \prec a \prec x^{\delta}</m>, <m>(lx)^{-\Delta} \prec f \prec (lx)^{\Delta}</m>, then <m>f(ax)/f(x) \sim 1</m>.
                 </p>
             </statement>
-        </proposition>
+        </theorem>
 
         <!-- Original: (v), italic statement without heading -->
-        <proposition xml:id="ch7-proposition-2-v">
+        <theorem xml:id="ch7-theorem-2-v">
             <title>(v)</title>
             <statement>
                 <p>
-                    If <m>e^{-\Delta\sqrt{(lx)}} \prec f \prec e^{\Delta\sqrt{(lx)}}</m>, then
+                    If <m>e^{-\Delta\surd(lx)} \prec f \prec e^{\Delta\surd(lx)}</m>, then
                     <md>
                         <mrow>\frac{f\{xf(x)\}}{f(x)} \asympbar 1,\quad e\left\{\frac{xlf(x)f'(x)}{f(x)}\right\} \asympbar 1;</mrow>
                     </md>
-                    and the limits of the two functions are the same: and if <m>e^{-\delta\sqrt{(lx)}} \prec e^{\delta\sqrt{(lx)}}</m> this
+                    and the limits of the two functions are the same: and if <m>e^{-\delta\surd(lx)} \prec e^{\delta\surd(lx)}</m> this
                     limit is unity.
                 </p>
             </statement>
-        </proposition>
+        </theorem>
 
         <p>
             Suppose, <foreign xml:lang="la">e.g.</foreign> <m>f \succ 1</m>, and let <m>f(x) = \phi(lx)</m>; then, if <m>a = f(x)</m>,
@@ -157,7 +157,7 @@
             </md>
         </p>
         <p>
-            Now <m>a = f(x) \prec x^{\delta}</m> and therefore <m>la_1 \preccurlyeq la \prec lx</m>, and so, by <xref ref="ch7-proposition-2-i" text="title"/>,
+            Now <m>a = f(x) \prec x^{\delta}</m> and therefore <m>la_1 \preccurlyeq la \prec lx</m>, and so, by <xref ref="ch7-theorem-2-i" text="title"/>,
             <md>
                 <mrow>l\phi(lx+la_1) \sim l\phi(lx)</mrow>
             </md>
@@ -166,27 +166,27 @@
             <md>
                 <mrow>l\phi(u)\phi'(u)/\phi(u),</mrow>
             </md>
-            where <m>u = lx + la_1</m>. And <m>l\phi(\phi'/\phi) \preccurlyeq 1</m> if <m>(l\phi)^2 \preccurlyeq u</m>, <foreign xml:lang="la">i.e.</foreign> if <m>\phi \preccurlyeq e^{\Delta\sqrt{u}}</m> or
-            <m>f \preccurlyeq e^{\Delta\sqrt{(lx)}}</m>. In this case <m>f(ax) \asympbar f(x)</m>; and it is easy to see that if
-            <m>f \preccurlyeq e^{\delta\sqrt{(lx)}}</m> the symbol <m>\asympbar</m> may be replaced by <m>\sim</m>.
+            where <m>u = lx + la_1</m>. And <m>l\phi(\phi'/\phi) \preccurlyeq 1</m> if <m>(l\phi)^2 \preccurlyeq u</m>, <foreign xml:lang="la">i.e.</foreign> if <m>\phi \preccurlyeq e^{\Delta\surd u}</m> or
+            <m>f \preccurlyeq e^{\Delta\surd(lx)}</m>. In this case <m>f(ax) \asympbar f(x)</m>; and it is easy to see that if
+            <m>f \preccurlyeq e^{\delta\surd(lx)}</m> the symbol <m>\asympbar</m> may be replaced by <m>\sim</m>.
         </p>
 
         <!-- Original: (vi), italic statement without heading -->
-        <proposition xml:id="ch7-proposition-2-vi">
+        <theorem xml:id="ch7-theorem-2-vi">
             <title>(vi)</title>
             <statement>
                 <p>
-                    If <m>f(x) = x\phi(x)</m>, and <m>e^{-\delta\sqrt{(lx)}} \prec \phi \prec e^{\delta\sqrt{(lx)}}</m>, then
+                    If <m>f(x) = x\phi(x)</m>, and <m>e^{-\delta\surd(lx)} \prec \phi \prec e^{\delta\surd(lx)}</m>, then
                     <md>
                         <mrow>f_2(x) \equiv ff(x) \sim x\phi^2, \dots, f_n \sim x\phi^n, \dots.</mrow>
                     </md>
                 </p>
             </statement>
-        </proposition>
+        </theorem>
 
         <p>
             The reader will easily prove this by the aid of the preceding results. He
-            will also find it instructive to calculate the increase of <m>f_n</m> when <m>f = e^{\sqrt{(lx)}}</m> and
+            will also find it instructive to calculate the increase of <m>f_n</m> when <m>f = e^{\surd(lx)}</m> and
             when <m>f = e^{(lx)^a}</m>, where <m>a \succ \frac{1}{2}</m>.
         </p>
     </section>
@@ -258,7 +258,7 @@
                 an interval as large as <m>(\log y, e^y)</m>; a function <m>F</m> such that <m>F(y) \asymp F(e^y)</m>
                 must transcend any logarithmico-exponential scale.
             </p>
-            <!-- Small type begins (to the end of the article, page 45) -->
+            <!-- Small type in the original: from here to the end of the article (page 45) -->
             <p>
                 Let us consider the approximations <xref ref="ch7-equation-3-2"/> for <m>xe^x/lx</m>.
             </p>
@@ -293,7 +293,7 @@
                 and the degree of accuracy of the approximation is great enough to be
                 measured by the function <m>F = lx</m>.
             </p>
-            <!-- Small type ends -->
+            <!-- End of small type -->
         </paragraphs>
     </section>
 
@@ -325,13 +325,13 @@
             <p>
                 The conditions
                 <md>
-                    <mrow>e^{-\Delta\sqrt{(ly)}} \prec \kappa(y) \prec e^{\Delta\sqrt{(ly)}},\quad e^{-\delta\sqrt{(ly)}} \prec \kappa(y) \prec e^{\delta\sqrt{(ly)}}</mrow>
+                    <mrow>e^{-\Delta\surd(ly)} \prec \kappa(y) \prec e^{\Delta\surd(ly)},\quad e^{-\delta\surd(ly)} \prec \kappa(y) \prec e^{\delta\surd(ly)}</mrow>
                 </md>
-                are, by the result <xref ref="ch7-proposition-2-v" text="title"/> of <xref ref="ch7-section-2"/>, enough to ensure the truth of these
+                are, by the result <xref ref="ch7-theorem-2-v" text="title"/> of <xref ref="ch7-section-2"/>, enough to ensure the truth of these
                 hypotheses; and then <m>y = ux/\kappa(x)</m>, where <m>u \asymp 1</m> (or <m>u \sim 1</m>) is an
                 approximate solution of our equation.
             </p>
-            <!-- Small type begins -->
+            <!-- Small type in the original: from here -->
             <p>
                 Du Bois-Reymond has proved that the more elaborate approximations
                 <md>
@@ -343,7 +343,7 @@
                     <mrow>e^{-\Delta(ly)^{1-\delta}} \prec \kappa \prec e^{\Delta(ly)^{1-\delta}}.</mrow>
                 </md>
             </p>
-            <!-- Small type ends -->
+            <!-- End of small type -->
             <p>
                 The more general equation
                 <md>
@@ -376,7 +376,7 @@
             The reader will find it instructive to examine the following
             results:
         </p>
-        <!-- Small type begins -->
+        <!-- Small type in the original: from here -->
         <p>
             (i) Let
             <md>
@@ -415,7 +415,7 @@
             </md>
             Here
             <md>
-                <mrow>y = \sqrt{(lx - l_3x)} + u \quad (u \prec 1).</mrow>
+                <mrow>y = \surd(lx - l_3x) + u \quad (u \prec 1).</mrow>
             </md>
         </p>
         <p>
@@ -446,7 +446,7 @@
                 <mrow>u \asympbar \frac{x(llx)^3}{(lx)^4}.</mrow>
             </md>
         </p>
-        <!-- Small type ends -->
+        <!-- End of small type -->
     </section>
 
     <!-- Original: 6. -->

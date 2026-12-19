@@ -63,7 +63,7 @@ of p. 46. The end of VI (§ 5 and its footnote on Cauchy and Stolz) at the top o
     number, are inside the display.
 11. A damaged "o" in "the other way round" (PDF 58) is transcribed "other".
 
-## Conventions to add (no conventions.md exists)
+## Conventions to add
 
 - Barred ≍: `\asympbar` (macro in main.ptx); ≼/≽ as `\preccurlyeq`/`\succcurlyeq`; ∼ as `\sim`.
 - Surd followed by parentheses, √(lx): `\sqrt{(lx)}`, keeping the parentheses; √u: `\sqrt{u}`.
@@ -73,3 +73,12 @@ of p. 46. The end of VI (§ 5 and its footnote on Cauchy and Stolz) at the top o
 - Italic unnumbered subheads inside a chapter: `paragraphs` with the subhead as title.
 - Italic unheaded results labelled (i), (ii), ...: `proposition` titled "(i)".
 - Ranges "3—4": `<ndash/>`.
+
+## Checked against `transcription/conventions.md` (19 December)
+
+This entry was written before the book conventions reached `main`. Checked against them afterwards:
+
+- Macro line replaced by the book macro `\asympbar` (`\mathrel{{\asymp}\mkern-14mu{-}}`, ≍ with a bar laid over it; checked in a xelatex build).
+- Small surds written `\surd(...)` instead of `\sqrt{(...)}` (15).
+- Results (i)–(vi) of § 2 are `theorem`s titled "(i)"…"(vi)", not `proposition`s (book rule: unheaded italic statements are theorems); ids are now `ch7-theorem-2-i` … and the manifest follows.
+- Small-type comments use the book's wording: `<!-- Small type in the original: from here ... -->` and `<!-- End of small type -->`.

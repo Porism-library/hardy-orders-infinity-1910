@@ -28,12 +28,12 @@ INFINITÄRCALCÜL." Title kept as in the placeholder (ordinary case, no final pe
 |---|---|---|---|
 | § 1 (1) | 42 (56) | equation (mrow) | ch7-equation-1-1 |
 | § 1 (2) | 42 (56) | equation | ch7-equation-1-2 |
-| § 2 (i) | 42 (56) | proposition (italic statement, no heading) | ch7-proposition-2-i |
-| § 2 (ii) | 42 (56) | proposition | ch7-proposition-2-ii |
-| § 2 (iii) | 42 (56) | proposition | ch7-proposition-2-iii |
-| § 2 (iv) | 43 (57) | proposition | ch7-proposition-2-iv |
-| § 2 (v) | 43 (57) | proposition | ch7-proposition-2-v |
-| § 2 (vi) | 43 (57) | proposition | ch7-proposition-2-vi |
+| § 2 (i) | 42 (56) | theorem (italic statement, no heading) | ch7-theorem-2-i |
+| § 2 (ii) | 42 (56) | theorem | ch7-theorem-2-ii |
+| § 2 (iii) | 42 (56) | theorem | ch7-theorem-2-iii |
+| § 2 (iv) | 43 (57) | theorem | ch7-theorem-2-iv |
+| § 2 (v) | 43 (57) | theorem | ch7-theorem-2-v |
+| § 2 (vi) | 43 (57) | theorem | ch7-theorem-2-vi |
 | § 3 (1) | 44 (58) | equation | ch7-equation-3-1 |
 | § 3 (2) | 44 (58) | equation | ch7-equation-3-2 |
 | § 4 (1) | 45 (59) | equation | ch7-equation-4-1 |
