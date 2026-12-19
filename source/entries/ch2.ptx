@@ -36,16 +36,16 @@
         <p>
             These scales are <em>enumerable</em> scales, formed by a simple progression of
             functions.  We can also, of course, by replacing the integral parameter <m>n</m> by
-            a continuous parameter <m>a</m>, define scales containing a non-enumerable
-            multiplicity of functions: the simplest is <m>(x^a)</m>, where <m>a</m> is any
+            a continuous parameter <m>\alpha</m>, define scales containing a non-enumerable
+            multiplicity of functions: the simplest is <m>(x^\alpha)</m>, where <m>\alpha</m> is any
             positive number.  But such scales fill a subordinate <em>rôle</em> in the theory.
         </p>
         <p>
             It is obvious that we can always insert a new term (and therefore, of course, any
             number of new terms) in a scale at the beginning or between any two terms: thus
-            <m>\surd\phi</m> (or <m>\phi^a</m>, where <m>a</m> is any positive number less than
+            <m>\surd\phi</m> (or <m>\phi^\alpha</m>, where <m>\alpha</m> is any positive number less than
             unity) has an increase less than that of any term of the scale, and
-            <m>\surd(\phi_n\phi_{n+1})</m> or <m>\phi_n^a\phi_{n+1}^{1-a}</m> has an increase
+            <m>\surd(\phi_n\phi_{n+1})</m> or <m>\phi_n^\alpha\phi_{n+1}^{1-\alpha}</m> has an increase
             intermediate between those of <m>\phi_n</m> and <m>\phi_{n+1}</m>.  A less obvious
             and far more important theorem is the following
         </p>
@@ -725,8 +725,8 @@
             <md>
                 \lambda = e^{-x} = \bar{\lambda},\quad \mu(\phi) = 1/\phi,
             </md>
-            and we may take <m>\varpi(\phi) = \phi^{1+a}</m> <m>(a > 0)</m>.  This makes
-            <m>F</m> a constant multiple of <m>x^{2+a}</m>, and it is easy to verify that
+            and we may take <m>\varpi(\phi) = \phi^{1+\alpha}</m> <m>(\alpha > 0)</m>.  This makes
+            <m>F</m> a constant multiple of <m>x^{2+\alpha}</m>, and it is easy to verify that
             <md>
                 (e^x + e^{-x})^k - e^{kx} \rightarrow \infty,
             </md>

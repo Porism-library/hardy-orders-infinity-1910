@@ -49,7 +49,11 @@ numbered lists of three italic propositions, and page comments for pp. 7-16.
    number", "φ^a", "φₙ^a φₙ₊₁^{1−a}" (p. 8) and "φ^{1+a} (a > 0)", "x^{2+a}" (p. 16).
    At 300 dpi the glyph has a round bowl and a tail and is close to α.  I read it as the
    italic a, the same as "a" in "Let a be any number" (p. 14).  The OCR also reads a.
-   **Decided by the reviewer:** Latin italic a, as transcribed.
+   **Decided by the reviewer, by the glyph:** α.  P. 23 (PDF 37) prints both letters side
+   by side in "(a, A, α > 0)": the Latin italic a is a round bowl with a stem (as in the
+   italic word "rates" there), α is heavier and hooked at the top left.  The letter on
+   pp. 8 and 16 is the hooked form, so it is now `\alpha`.  The a of "Let a be any
+   number" and a₁, a₂, … (p. 14) is the round form with a stem, and stays Latin a.
 7. **Footnote mark inside a display** (PDF 24): the † follows the display
    "f(x) = Σ(x/n)ⁿ ∼ √(2πx/e) e^{x/e} †." The `fn` stands right after the `md`, in the
    same paragraph.  The period is inside the display.
@@ -91,10 +95,10 @@ numbered lists of three italic propositions, and page comments for pp. 7-16.
 ## Could not settle
 
 Nothing is marked UNREADABLE.  Item 6 above (a or α) was the least sure reading; the reviewer
-settled it as a Latin a.
+settled it as α, by the glyph.
 
 ## Review of chapter II
 
-The reviewer kept judgments 1-5, 7, 8, 10, 11 and 12 as they are, settled 6 (Latin a),
+The reviewer kept judgments 1-5, 7, 8, 10, 11 and 12 as they are, settled 6 (α, by the glyph),
 and asked that the glyph choices of 9 be one choice for the whole book.  Those choices are
 now in `transcription/conventions.md`.

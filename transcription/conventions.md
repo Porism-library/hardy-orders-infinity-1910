@@ -18,7 +18,7 @@ is raised in its notes for the reviewer rather than changed silently.
 | inline surd without a vinculum: √φ, √(φψ), √x | `\surd\phi`, `\surd(\phi\psi)`, `\surd x` | |
 | ∛x, ⁿ√x | `{}^3\!\surd x`, `{}^n\!\surd x` | |
 | large radical over a fraction | `\sqrt{\left(...\right)}` | adds a vinculum the original lacks; accepted |
-| the parameter that looks like a or α | Latin italic `a` | settled on pp. 8 and 16 of chapter II |
+| Latin italic a and α | `a`, `\alpha` | Latin italic a = round bowl with a stem (as in the italic word 'rates', p. 23); α = heavier, hooked at the top left; p. 23 (PDF 37) prints both side by side in '(a, A, α > 0)'. Transcribe by the glyph. |
 
 ## Markup
 
