@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: G. H. Hardy, Orders of Infinity, Cambridge, Cambridge University Press, 1910. -->
+<!-- Catalog record: books/hardy-orders-infinity-1910.yml.  Scan: internet-archive cu31924001523426. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-hardy-orders-infinity-1910">
+        <title>Orders of Infinity</title>
+        <subtitle>The 'Infinitärcalcül' of Paul du Bois-Reymond</subtitle>
+
+        <frontmatter>
+            <bibinfo>
+                <author><personname>G. H. Hardy</personname></author>
+            </bibinfo>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <!-- Original: Preface, printed pages [v] -->
+            <xi:include href="entries/preface.ptx"/>
+        </frontmatter>
+
+        <!-- Original: I. Introduction, printed pages 1-7 -->
+        <xi:include href="entries/ch1.ptx"/>
+        <!-- Original: II. Scales of infinity in general, printed pages 7-16 -->
+        <xi:include href="entries/ch2.ptx"/>
+        <!-- Original: III. Logarithmico-exponential scales, printed pages 16-21 -->
+        <xi:include href="entries/ch3.ptx"/>
+        <!-- Original: IV. Special problems connected with logarithmico-exponential scales, printed pages 21-26 -->
+        <xi:include href="entries/ch4.ptx"/>
+        <!-- Original: V. Functions which do not conform to any logarithmico-exponential scale, printed pages 26-36 -->
+        <xi:include href="entries/ch5.ptx"/>
+        <!-- Original: VI. Differentiation and integration, printed pages 36-41 -->
+        <xi:include href="entries/ch6.ptx"/>
+        <!-- Original: VII. Some developments of Du Bois-Reymond's Infinitärcalcül, printed pages 41-46 -->
+        <xi:include href="entries/ch7.ptx"/>
+
+        <backmatter>
+            <!-- Original: I. General bibliography, printed pages 47-48 -->
+            <xi:include href="entries/appendix-1.ptx"/>
+            <!-- Original: II. A sketch of some applications, with references, printed pages 48-57 -->
+            <xi:include href="entries/appendix-2.ptx"/>
+            <!-- Original: III. Some numerical illustrations, printed pages 58-62 -->
+            <xi:include href="entries/appendix-3.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
