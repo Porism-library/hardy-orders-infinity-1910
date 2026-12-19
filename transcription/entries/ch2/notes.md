@@ -49,7 +49,7 @@ numbered lists of three italic propositions, and page comments for pp. 7-16.
    number", "φ^a", "φₙ^a φₙ₊₁^{1−a}" (p. 8) and "φ^{1+a} (a > 0)", "x^{2+a}" (p. 16).
    At 300 dpi the glyph has a round bowl and a tail and is close to α.  I read it as the
    italic a, the same as "a" in "Let a be any number" (p. 14).  The OCR also reads a.
-   Please check at 600 dpi.
+   **Decided by the reviewer:** Latin italic a, as transcribed.
 7. **Footnote mark inside a display** (PDF 24): the † follows the display
    "f(x) = Σ(x/n)ⁿ ∼ √(2πx/e) e^{x/e} †." The `fn` stands right after the `md`, in the
    same paragraph.  The period is inside the display.
@@ -78,16 +78,23 @@ numbered lists of three italic propositions, and page comments for pp. 7-16.
 12. **"(a)" and "(b)"** in § 2 (i) are printed with italic letters, kept with `em`.  The
     final "n" of (b) prints heavier than its neighbours.  I took this as inking, not bold.
 
-## What looks wrong in the original (kept as printed)
+## What looked wrong in the original
 
 - PDF 25 (p. 11): "solving the cquation".  The letter has no bar and reads c.
-  Transcribed "cquation", following the skill's rule for damaged letters.  If the
-  reviewer judges it a failure of the scan rather than of the type, it should become
+  **Decided by the reviewer:** a failure of the scan, not a misprint; corrected to
   "equation".
-- PDF 26 (p. 12), footnote *: "et scq.", the same e-without-bar.  Transcribed "scq.".
-  The same formula on PDF 28 reads "et seq." clearly.
-- PDF 27 (p. 13): "so do both the ordinate or the abscissa": kept.
+- PDF 26 (p. 12), footnote *: "et scq.", the same e-without-bar.
+  **Decided by the reviewer:** corrected to "et seq.", as on PDF 28.
+- PDF 27 (p. 13): "so do both the ordinate or the abscissa": kept as printed
+  (reviewer agreed).
 
 ## Could not settle
 
-Nothing is marked UNREADABLE.  Item 6 above (a or α) is the reading I am least sure of.
+Nothing is marked UNREADABLE.  Item 6 above (a or α) was the least sure reading; the reviewer
+settled it as a Latin a.
+
+## Review of chapter II
+
+The reviewer kept judgments 1-5, 7, 8, 10, 11 and 12 as they are, settled 6 (Latin a),
+and asked that the glyph choices of 9 be one choice for the whole book.  Those choices are
+now in `transcription/conventions.md`.

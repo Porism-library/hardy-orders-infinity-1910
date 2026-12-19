@@ -324,7 +324,7 @@
             <m>x</m> and <m>y</m>).  But it is not true that <m>\phi \succ \bar{\phi}</m>
             involves <m>\psi \prec \bar{\psi}</m>.  Thus <m>e^x \succ e^x/x</m>.  The function
             inverse to <m>e^x</m> is <m>\log x</m>: the function inverse to <m>e^x/x</m> is
-            obtained by solving the cquation <m>x = e^y/y</m> with respect to <m>y</m>.  This
+            obtained by solving the equation <m>x = e^y/y</m> with respect to <m>y</m>.  This
             equation gives
             <md>
                 y = \log x + \log y,
@@ -378,7 +378,7 @@
         <title/>
         <p>
             The following extensions of Du Bois-Reymond's Theorem (and the corresponding
-            theorem for descending scales) are due to Hadamard<!-- Original: footnote * on page 12 --><fn><pubtitle>Acta Mathematica</pubtitle>, t. 18, pp. 319 <em>et scq.</em></fn>.
+            theorem for descending scales) are due to Hadamard<!-- Original: footnote * on page 12 --><fn><pubtitle>Acta Mathematica</pubtitle>, t. 18, pp. 319 <em>et seq.</em></fn>.
         </p>
         <!-- Original: unnumbered italic statement with no head, page 12 (the first of three) -->
         <theorem xml:id="ch2-theorem-hadamard-ascending">
