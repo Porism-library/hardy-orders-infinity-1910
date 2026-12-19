@@ -199,7 +199,7 @@
                 <md>
                     <mrow>\varpi(x) = a_{\nu} x^{\nu}</mrow>
                 </md>
-                is the greatest term of the series. In general one term will be the greatest, but for certain particular values of <m>x</m>, say <m>\xi_1</m>, <m>\xi_2</m>, <m>\ldots</m>, two consecutive terms will be equal<fn>We leave aside the possibility, which obviously applies only to particular cases, of more tban two terms being equal.</fn>.
+                is the greatest term of the series. In general one term will be the greatest, but for certain particular values of <m>x</m>, say <m>\xi_1</m>, <m>\xi_2</m>, <m>\ldots</m>, two consecutive terms will be equal<fn>We leave aside the possibility, which obviously applies only to particular cases, of more tban<!-- Misprint in the original: "tban" for "than"; kept as printed --> two terms being equal.</fn>.
             </p>
             <!-- page 31 (PDF 45) -->
             <p>
@@ -237,7 +237,7 @@
                 <md>
                     <mrow>N(x) = N_i, \qquad (x_i \leqq x \lt x_{i+1}).</mrow>
                 </md>
-                <fn><m>N_i</m>, <m>x_i</m> are, of course, not the same as <m>\nu_i</m>, <m>\xi_i</m> above.</fn>But, as <m>x</m> increases from <m>x_i</m> to <m>x_{i+1}</m>, the order of <m>a_{N_i} x^{N_i}</m>, considered as a function of <m>x</m>, may vary considerably, since <m>N_i</m>, though depending on the interval <m>(x_i, x_{i+1})</m>, does not depend on the particular position of <m>x</m> in that interval. And so it is clear that we are in this way likely to be led to functions whose increase is irregular in the sense explained in <xref ref="ch5-art-1" text="custom">§ 1</xref>.
+                <fn><m>N_i</m>, <m>x_i</m> are, of course, not the same as <m>\nu_i</m>, <m>\xi_i</m> above.</fn>But, as <m>x</m> increases from <m>x_i</m> to <m>x_{i+1}</m>, the order of <m>a_{N_i} x^{N_i}</m>, considered as a function of <m>x</m>, may vary considerably, since <m>N_i</m>, though depending on the interval <m>(x_i, x_{i+1})</m>, does not depend on the particular position of <m>x</m> in that interval. And so it is clear that we are in this way likely to be led to functions whose increase is irregular in the sense explained in <xref ref="ch5-art-1"/>.
             </p>
             <!-- page 32 (PDF 46) -->
             <p>
@@ -267,10 +267,10 @@
                 <md>
                     <mrow>f(x) \asymp v_i = 2^{(1+\theta)2^i} = 2^{\alpha x},</mrow>
                 </md>
-                where <m>\alpha = (1 + \theta)2^{-1-\theta}</m>. This is a maximum when <m>1 + \theta = 1/(\log 2)</m>, when it is equal to <m>1/(e\log 2) = .53\ldots</m>. Hence the increase of <m>f(x)</m> oscillates (roughly) between that of <m>2^{.53\ldots x}</m> and <m>2^{\frac{1}{2}x+1}</m><fn>The latter function is multiplied by 2, as there are two equal terms when <m>\theta = 0</m> or I.</fn>.
+                where <m>\alpha = (1 + \theta)2^{-1-\theta}</m>. This is a maximum when <m>1 + \theta = 1/(\log 2)</m>, when it is equal to <m>1/(e\log 2) = .53\ldots</m>. Hence the increase of <m>f(x)</m> oscillates (roughly) between that of <m>2^{.53\ldots x}</m> and <m>2^{\frac{1}{2}x+1}</m><fn>The latter function is multiplied by 2, as there are two equal terms when <m>\theta = 0</m> or <m>1</m>.</fn>.
             </p>
             <p>
-                Similar considcrations may be applied to the more general series
+                Similar considerations may be applied to the more general series
                 <md>
                     <mrow>\sum \frac{x^{a^n}}{b^{na^n}},</mrow>
                 </md>
@@ -287,7 +287,7 @@
             <p>
                 Before we leave this subject let us call attention to a point of considerable
                 <!-- page 33 (PDF 47) -->
-                interest suggested by the foregoing examples. In forming the logarithmico-exponential scales we started from the scale <m>x</m>, <m>x^2</m>, <m>\ldots</m> and then formed the function <m>\sum \dfrac{x^n}{n!}</m>. If we had started, as wc equally well might have done, from the scale <m>x^2</m>, <m>x^4</m>, <m>x^8</m>, <m>\ldots</m> (cf. <xref ref="ch2-art-1"/>), we should have becn led to choose, as a function transcending this scale, not <m>e^x</m> but some such function as
+                interest suggested by the foregoing examples. In forming the logarithmico-exponential scales we started from the scale <m>x</m>, <m>x^2</m>, <m>\ldots</m> and then formed the function <m>\sum \dfrac{x^n}{n!}</m>. If we had started, as we equally well might have done, from the scale <m>x^2</m>, <m>x^4</m>, <m>x^8</m>, <m>\ldots</m> (cf. <xref ref="ch2-art-1"/>), we should have been led to choose, as a function transcending this scale, not <m>e^x</m> but some such function as
                 <md>
                     <mrow>\sum \frac{x^{2^n}}{(2^n)!}.</mrow>
                 </md>
@@ -300,7 +300,7 @@
     <section xml:id="ch5-art-5">
         <title>Functions which transcend the logarithmico-exponential scales</title>
         <p>
-            We turn our attention now to functions for which the logarithmico-exponential scales are not inapplicable but <em>insufficient</em> (<xref ref="ch5-art-2" text="custom">§ 2</xref>). Of the existence of such functions we are already assured. Thus a function which assumes the values <m>e_1(1)</m>, <m>e_2(2)</m>, <m>\ldots</m>, <m>e_{\nu}(\nu)</m>, <m>\ldots</m> for <m>x = 1</m>, <m>2</m>, <m>\ldots</m>, <m>\nu</m>, <m>\ldots</m> certainly has an increase greater than that of any logarithmico-exponential function. No such function, however, has as yet made its appearance naturally in analysis; it will be sufficient, therefore, to mention two examples of such functions which transcend the logarithmico-exponential scales in quite different manners.
+            We turn our attention now to functions for which the logarithmico-exponential scales are not inapplicable but <em>insufficient</em> (<xref ref="ch5-art-2"/>). Of the existence of such functions we are already assured. Thus a function which assumes the values <m>e_1(1)</m>, <m>e_2(2)</m>, <m>\ldots</m>, <m>e_{\nu}(\nu)</m>, <m>\ldots</m> for <m>x = 1</m>, <m>2</m>, <m>\ldots</m>, <m>\nu</m>, <m>\ldots</m> certainly has an increase greater than that of any logarithmico-exponential function. No such function, however, has as yet made its appearance naturally in analysis; it will be sufficient, therefore, to mention two examples of such functions which transcend the logarithmico-exponential scales in quite different manners.
         </p>
         <p>
             (i) The series
@@ -408,7 +408,7 @@
     <section xml:id="ch5-art-6">
         <title>The importance of the logarithmico-exponential scales</title>
         <p>
-            As we have seen in the earlier paragraphs of this section, it is possible, in a variety of ways, to construct functions whose increase cannot be measured by any <m>L</m>-function. It is none the less true that no one yet has succeeded in defining a mode of increase genuinely independent of all logarithmico-exponential modes. Our irregularly increasing functions oscillate, according to a logarithmico-exponential law of oscillation, between two logarithmico-exponential functions; the functions of <xref ref="ch5-art-5" text="custom">§ 5</xref> were constructed expressly to fill certain gaps in the logarithmico-exponential scales. No function has yet presented itself in analysis the laws of whose increase, in so far as they can be stated at all, cannot be stated, so to say, in logarithmico-exponential terms.
+            As we have seen in the earlier paragraphs of this section, it is possible, in a variety of ways, to construct functions whose increase cannot be measured by any <m>L</m>-function. It is none the less true that no one yet has succeeded in defining a mode of increase genuinely independent of all logarithmico-exponential modes. Our irregularly increasing functions oscillate, according to a logarithmico-exponential law of oscillation, between two logarithmico-exponential functions; the functions of <xref ref="ch5-art-5"/> were constructed expressly to fill certain gaps in the logarithmico-exponential scales. No function has yet presented itself in analysis the laws of whose increase, in so far as they can be stated at all, cannot be stated, so to say, in logarithmico-exponential terms.
         </p>
         <p>
             It would be natural to expect that the arithmetical functions which occur in the theory of the distribution of primes might give rise to genuinely new modes of increase. But, so far as analysis has gone, the evidence is the other way.

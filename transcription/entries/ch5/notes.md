@@ -109,3 +109,12 @@ This entry was written before the book conventions reached `main`. Checked again
 - All small surds written `\surd` instead of `\sqrt{...}` (10: √(log₁₀n), √(2πi), √(2π), √x, √e); the large radical over a fraction on p. 32 stays `\sqrt{\left(...\right)}`.
 - The raised decimal point in ·53… written as an ordinary point (.53…), not `{\cdot}53` (2).
 - Cross-references, by the reviewer's rule (`conventions.md`): every reference to another chapter's article is now an `xref` to its `xml:id`, and PreTeXt prints its own number for it. Changed here: I. § 2, II. §§ 1, 3, 4, 6, III. § 2, IV. § 1 (2), VII. § 3; and "the footnote to p. 10" now links footnote † on p. 10 of chapter II (the Lindelöf/Le Roy note on the same formula). They resolve once those entries are merged; the full trial merge resolves every one.
+
+## After the AI review (19 December)
+
+Claude and Codex reviewed the entry as first transcribed; these are the fixes from their findings that I checked on the scan.
+
+- PDF 46, footnote ‡: "θ = 0 or I" is now "θ = 0 or 1". The book prints the numeral one as I.
+- PDF 46–47: damaged e's corrected: considcrations → considerations, wc → we, becn → been.
+- PDF 44, footnote: "tban" really prints a closed b (compared at 1000 dpi with "than" on the same page). It is kept as printed, with a misprint comment.
+- PDF 44, 47, 49: the references to this chapter's own §§ 1, 2, 5 are plain xrefs now, not custom "§ n" text, under the renumbering rule.
