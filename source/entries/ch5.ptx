@@ -2,7 +2,432 @@
 <!-- Original: V. Functions which do not conform to any logarithmico-exponential scale -->
 <chapter xml:id="ch5" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Functions which do not conform to any logarithmico-exponential scale</title>
-    <p>
-        Not yet transcribed (printed pages 26-36).
-    </p>
+
+    <!-- page 26 (PDF 40); the chapter begins below the end of chapter IV -->
+
+    <!-- Original: § 1 -->
+    <section xml:id="ch5-art-1">
+        <title/>
+        <p>
+            We saw in I. (§ 2)<!-- XREF: chapter I, § 2 --> that, given two increasing functions <m>\phi</m> and <m>\psi</m> (<m>\phi \succ \psi</m>), we can always construct an increasing function <m>f</m> which is, for an infinity of values of <m>x</m> increasing beyond all limit, of the order of <m>\phi</m>, and for another infinity of values of <m>x</m> of the order of <m>\psi</m>. The actual construction of such functions by means of explicit formulae we left till later. We shall now consider the matter more in detail, with special reference to the case in which <m>\phi</m> and <m>\psi</m> are <m>L</m>-functions.
+        </p>
+        <p>
+            We shall say that <m>f</m> is an <em>irregularly increasing</em> function (<foreign xml:lang="fr">fonction à croissance irrégulière</foreign>) if we can find two <m>L</m>-functions <m>\phi</m> and <m>\psi</m> (<m>\phi \succ \psi</m>) such that
+            <md>
+                <mrow>f \geqslant \phi \quad (x = x_1,\ x_2,\ \ldots), \qquad f \leqslant \psi \quad (x = x_1',\ x_2',\ \ldots),</mrow>
+            </md>
+            <m>x_1, x_2, \ldots</m> and <m>x_1', x_2', \ldots</m> being any two indefinitely increasing sequences of values of <m>x</m>. We shall also say that <q>the increase of <m>f</m> is irregular</q> and that <q>the logarithmico-exponential scales are <em>inapplicable</em> to <m>f</m>.</q>
+        </p>
+        <!-- The next two paragraphs are in smaller type in the original. -->
+        <p>
+            The phrase <q><foreign xml:lang="fr">fonction à croissance irrégulière</foreign></q> has been defined by various writers in various senses. Borel<fn><pubtitle>Leçons sur les fonctions entières</pubtitle>, p. 107.</fn> originally defined <m>f</m> to be <foreign xml:lang="fr">à croissance régulière</foreign> if
+            <md>
+                <mrow>e^{x^{\alpha-\delta}} \lt f \lt e^{x^{\alpha+\delta}}, \qquad (x \gt x_0),</mrow>
+            </md>
+            or in other words if <m>llf \sim \alpha l x</m> or <m>llf \asympbar l x</m>.
+        </p>
+        <p>
+            This definition was of course designed to meet the particular needs of the
+            <!-- page 27 (PDF 41) -->
+            theory of integral functions: and has been made more precise by Boutroux and Lindelöf<fn>Boutroux, <pubtitle>Acta Mathematica</pubtitle>, t. 28, p. 97; Lindelöf, <pubtitle>Acta Societatis Fennicae</pubtitle>, t. 31, p. 1. See also Blumenthal, <pubtitle>Principes de la théorie des fonctions entières d'ordre infini</pubtitle>.</fn>, who use inequalities of the form
+            <md>
+                <mrow>e^{x^{\alpha}(lx)^{\alpha_1} \ldots (l_k x)^{\alpha_k - \delta}} \lt f \lt e^{x^{\alpha}(lx)^{\alpha_1} \ldots (l_k x)^{\alpha_k + \delta}}.</mrow>
+            </md>
+        </p>
+        <p>
+            All functions which are not <foreign xml:lang="fr">à croissance régulière</foreign> for these writers are included in our class of irregularly increasing functions.
+        </p>
+    </section>
+
+    <!-- Original: § 2 -->
+    <section xml:id="ch5-art-2">
+        <title/>
+        <p>
+            The logarithmico-exponential scales may fail to give a complete account of the increase of a function in two different ways. The function may be of irregular increase, as explained above, and the scales <em>inapplicable</em>: on the other hand they may be, not inapplicable, but <em>insufficient</em> (<foreign xml:lang="fr">en défaut</foreign>). That is to say, although the increase of the function does not oscillate from that of one <m>L</m>-function to that of another, there may be no <m>L</m>-function capable of measuring it. That such functions exist follows at once from the general theorems of <xref ref="ch2"/>. Thus we can define a function which tends to infinity more rapidly than any <m>e_r x</m>, or more slowly than any <m>l_r x</m>: and the increase of such a function is more rapid or slower than that of any <m>L</m>-function (III. § 2<!-- XREF: chapter III, § 2 -->). Or again, we can (II. § 6<!-- XREF: chapter II, § 6 -->) define a function whose increase is greater than that of <m>e_r(l_r x)^{1+\delta}</m> (any <m>r</m>) and less than that of <m>e_{r+1}(l_r x)^{1-\delta}</m> (any <m>r</m>); and the increase of such a function (IV. § 1<!-- XREF: chapter IV, § 1 -->) cannot be equal to that of any <m>L</m>-function.
+        </p>
+        <p>
+            We shall now discuss some actual examples of functions for which the logarithmico-exponential scales are inapplicable or insufficient.
+        </p>
+    </section>
+
+    <!-- Original: § 3 -->
+    <section xml:id="ch5-art-3">
+        <title>Irregularly increasing functions</title>
+        <p>
+            Functions whose increase is irregular may be constructed in a variety of ways.
+        </p>
+        <!-- Case (i) is in smaller type in the original. -->
+        <p>
+            (i) Pringsheim<fn>See <pubtitle>Math. Annalen</pubtitle>, Bd. 35, S. 347 <foreign xml:lang="la">et seq.</foreign> and <pubtitle>Münchener Sitzungsberichte</pubtitle>, Bd. 26, S. 605 <foreign xml:lang="la">et seq.</foreign></fn> has used, in connection with the theory of the convergence of series, functions of an integral variable <m>n</m> whose increase is irregular. A simple example of such a function is
+            <md>
+                <mrow>f(n) = 10^{[(\log_{10} n)^{1/\tau}]^{\tau}}, \qquad (\tau \gt 1),</mrow>
+            </md>
+            where <m>[x]</m> denotes the integral part of <m>x</m>. It is easily proved, for instance, when <m>\tau = 2</m>, that the increase of <m>f(n)</m> varies between that of <m>n</m> and that of <m>n \mathbin{.} 10^{1 - 2\sqrt{(\log_{10} n)}}</m>. We shall not do more than mention functions of this type. They are defined, most naturally, as functions of an integral variable <m>n</m>: if we extend the definition to the continuous variable, the resulting function is discontinuous. The definition can of course be modified so as to give a
+            <!-- page 28 (PDF 42) -->
+            continuous function of <m>x</m> with substantially the same properties; but it is not easy to effect this by a simple, natural, and explicit formula.
+        </p>
+        <p>
+            (ii) A more natural type of function is given by
+            <md>
+                <mrow>f = \phi \cos^2 \theta + \psi \sin^2 \theta,</mrow>
+            </md>
+            where <m>\phi</m>, <m>\psi</m>, <m>\theta</m> are increasing <m>L</m>-functions. We have to consider what conditions <m>\phi</m>, <m>\psi</m>, <m>\theta</m> must satisfy in order that <m>f</m> may increase steadily with <m>x</m>. That its increase oscillates between that of <m>\phi</m> and that of <m>\psi</m> is obvious.
+        </p>
+        <p>
+            Differentiating,
+            <md>
+                <mrow>f' = \phi' \cos^2 \theta + \psi' \sin^2 \theta + 2(\psi - \phi)\theta' \cos\theta \sin\theta.</mrow>
+            </md>
+            Suppose <m>\phi \succ \psi</m>: and let us assume that (as will be proved in the next chapter) relations between <m>L</m>-functions involving the symbols <m>\succ</m>, etc. may be differentiated and integrated. The condition that <m>f'</m> should always be positive is <m>\phi'\psi' \succ (\phi - \psi)^2 \theta'^2</m> or <m>\phi'\psi' \succ \phi^2 \theta'^2</m>. <foreign xml:lang="la">A fortiori</foreign>, since <m>\phi' \succ \psi'</m>, we must have <m>\phi' \succ \phi\theta'</m>, or <m>\log\phi \succ \theta</m>. Thus <m>f</m> is certainly monotonic if
+            <md>
+                <mrow>\phi \succ \psi,\quad \log\phi \succ \theta,\quad \psi' \succ \phi^2\theta'^2/\phi'.</mrow>
+            </md>
+            If, <foreign xml:lang="la">e.g.</foreign>, <m>\theta = x</m>, we require <m>\log\phi \succ x</m>, which is satisfied, for example, if <m>\phi = x^{\alpha} e^{x^{\rho}}</m> (<m>\rho \gt 1</m>). It is convenient to write <m>a + \rho - 1</m> for <m>\alpha</m>. Then, since <m>\phi' \sim \rho x^{\alpha+\rho-1} e^{x^{\rho}}</m>, we must have <m>\psi' \succ x^a e^{x^{\rho}}</m>; and so
+            <md>
+                <mrow>\psi \succ \int^x t^a e^{t^{\rho}}\, dt = \frac{1}{\rho}\int^x t^{a-\rho+1} \frac{d}{dt}(e^{t^{\rho}})\, dt \sim \frac{1}{\rho} x^{a-\rho+1} e^{x^{\rho}},</mrow>
+            </md>
+            as is easily seen on integrating by parts. Thus we may take <m>\psi = x^{\beta} e^{x^{\rho}}</m>, where <m>a - 2\rho + 2 \lt \beta \lt \alpha</m>. Changing our notation a little we see that
+            <md>
+                <mrow>f = (x^{\gamma+\delta}\cos^2 x + x^{\gamma-\delta}\sin^2 x)\, e^{x^{\rho}}</mrow>
+            </md>
+            is monotonic if <m>0 \lt \delta \lt \rho - 1</m>; and the increase of <m>f</m> obviously oscillates between that of <m>x^{\gamma+\delta} e^{x^{\rho}}</m> and that of <m>x^{\gamma-\delta} e^{x^{\rho}}</m>. Similarly it may be shown that
+            <md>
+                <mrow>f = (e^{\mu x}\cos^2 x + e^{\nu x}\sin^2 x)\, e^{e^x}</mrow>
+            </md>
+            is monotonic if <m>\nu \lt \mu \lt \nu + 2</m><fn>Cf. <pubtitle>Messenger of Mathematics</pubtitle>, vol. 31, p. 1.</fn>; and again the increase of <m>f</m> is irregular.
+        </p>
+    </section>
+
+    <!-- Original: § 4 -->
+    <section xml:id="ch5-art-4">
+        <title>Irregularly increasing functions (<em>continued</em>)</title>
+        <p>
+            We shall now consider two more general and more important methods for the construction of irregularly increasing functions.
+        </p>
+        <p>
+            (iii) Borel<fn>See Borel, <pubtitle>Leçons sur les fonctions entières</pubtitle>, pp. 120 <foreign xml:lang="la">et seq.</foreign>; <pubtitle>Leçons sur les séries à termes positifs</pubtitle>, pp. 32 <foreign xml:lang="la">et seq.</foreign> Borel considers the cases only in which <m>\psi = e^x</m>, <m>\phi = e^{x^2}</m> or <m>e^{e^x}</m>; but his method is obviously of general application. The proof here given is however more general and much simpler.</fn> has shown how, by means of power series, we may define functions which increase steadily with <m>x</m>, while their increase oscillates to an arbitrary extent.
+        </p>
+        <!-- page 29 (PDF 43) -->
+        <p>
+            Let
+            <md>
+                <mrow>\phi(x) = \sum a_n x^n, \qquad \psi(x) = \sum b_n x^n</mrow>
+            </md>
+            be two integral functions of <m>x</m> with positive coefficients; suppose also <m>\phi \succ \psi</m>. The increase of <m>\phi</m> and <m>\psi</m> may be as large as we like (II. § 4<!-- XREF: chapter II, § 4 -->); but in each case it must be greater than that of any power of <m>x</m>.
+        </p>
+        <p>
+            Then we can define a function
+            <md>
+                <mrow>f(x) = \sum c_n x^n,</mrow>
+            </md>
+            where every <m>c_n</m> is equal either to <m>a_n</m> or to <m>b_n</m>, in such a way that, for an infinity of values <m>x_{\nu}</m> whose limit is infinity, we have <m>f \sim \phi</m>, and for a similar infinity of values <m>x_{\nu}'</m> we have <m>f \sim \psi</m><fn>By <q><m>f \sim \phi</m> for an infinity of values <m>x_{\nu}</m></q> we mean of course that <m>f/\phi \to 1</m> as <m>x \to \infty</m> through this particular sequence of values.</fn>.
+        </p>
+        <p>
+            Let <m>(\eta_{\nu})</m> be a sequence of decreasing positive numbers whose limit is zero. Take a positive number <m>x_0</m> such that <m>\phi(x_0) \gt 1</m>, <m>\psi(x_0) \gt 1</m>, and a number <m>x_1</m> greater than <m>x_0</m>. When <m>x_1</m> is fixed we can choose <m>n_1</m> so that
+            <md>
+                <mrow>\sum_{n_1}^{\infty} a_n x_1^n \lt \tfrac{1}{3}\eta_1, \qquad \sum_{n_1}^{\infty} b_n x_1^n \lt \tfrac{1}{3}\eta_1,</mrow>
+            </md>
+            and so, if <m>c_n</m> is either of <m>a_n</m>, <m>b_n</m> (however the selection may be made for different values of <m>n</m>),
+            <md>
+                <mrow>\sum_{n_1}^{\infty} c_n x_1^n \lt \sum_{n_1}^{\infty} (a_n + b_n) x_1^n \lt \tfrac{2}{3}\eta_1.</mrow>
+            </md>
+        </p>
+        <p>
+            For <m>0 \leqslant n \lt n_1</m> we take <m>c_n = a_n</m>. Then
+            <md>
+                <mrow>|f(x_1) - \phi(x_1)| \lt \sum_{n_1}^{\infty} (a_n + c_n) x_1^n \lt \eta_1,</mrow>
+            </md>
+            and so, since <m>\phi(x_1) \gt 1</m>,
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch5-eq-4-1" number="yes">\left| \frac{f(x_1)}{\phi(x_1)} - 1 \right| \lt \eta_1.</mrow>
+            </md>
+        </p>
+        <p>
+            Now let <m>x_2</m> be a number greater than <m>x_1</m>; we can suppose <m>x_2</m> chosen so that
+            <md>
+                <mrow>\left(\sum_0^{n_1-1} a_n x_2^n\right) \bigg/ \psi(x_2) \lt \tfrac{1}{5}\eta_2, \qquad \left(\sum_0^{n_1-1} b_n x_2^n\right) \bigg/ \psi(x_2) \lt \tfrac{1}{5}\eta_2.</mrow>
+            </md>
+            When <m>x_2</m> is fixed we can choose <m>n_2</m> (<m>n_2 \gt n_1</m>) so that
+            <md>
+                <mrow>\sum_{n_2}^{\infty} a_n x_2^n \lt \tfrac{1}{5}\eta_2, \qquad \sum_{n_2}^{\infty} b_n x_2^n \lt \tfrac{1}{5}\eta_2.</mrow>
+            </md>
+        </p>
+        <p>
+            For <m>n_1 \leqq n \lt n_2</m> we take <m>c_n = b_n</m>. And, however <m>c_n</m> be chosen for <m>n \geqq n_2</m>, we have
+            <md>
+                <mrow>\sum_{n_2}^{\infty} c_n x_2^n \lt \sum_{n_2}^{\infty} (a_n + b_n) x_2^n \lt \tfrac{2}{5}\eta_2.</mrow>
+            </md>
+            <!-- page 30 (PDF 44) -->
+            Also
+            <md>
+                <mrow>|f(x_2) - \psi(x_2)| \amp \lt \sum_0^{n_1-1} a_n x_2^n + \sum_0^{n_1-1} b_n x_2^n + \sum_{n_2}^{\infty} c_n x_2^n + \sum_{n_2}^{\infty} b_n x_2^n</mrow>
+                <mrow>\amp \lt \tfrac{2}{5}\eta_2 \psi(x_2) + \tfrac{3}{5}\eta_2 \lt \eta_2 \psi(x_2),</mrow>
+            </md>
+            and so
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch5-eq-4-2" number="yes">\left| \frac{f(x_2)}{\psi(x_2)} - 1 \right| \lt \eta_2.</mrow>
+            </md>
+        </p>
+        <p>
+            It is plain that, by a repetition of this process, we can find a sequence <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, <m>\ldots</m> whose limit is infinity, so that
+            <md>
+                <!-- Original: (3) and (4), printed side by side on one line -->
+                <mrow xml:id="ch5-eq-4-3" number="yes">\left| \frac{f(x_3)}{\phi(x_3)} - 1 \right| \lt \eta_3,</mrow>
+                <mrow xml:id="ch5-eq-4-4" number="yes">\left| \frac{f(x_4)}{\psi(x_4)} - 1 \right| \lt \eta_4, \qquad \ldots;</mrow>
+            </md>
+            and our conclusion is thus established. Incidentally we may remark that not only <m>f</m> itself, but all its derivatives also, are increasing and continuous.
+        </p>
+        <p>
+            It is clear that, if we were given any number of integral functions <m>\phi_1</m>, <m>\phi_2</m>, <m>\ldots</m>, <m>\phi_k</m>, with positive coefficients, we could define <m>f</m> so that <m>f/\phi_s \to 1</m>, as <m>x \to \infty</m> through a suitably chosen sequence of values, for each of the functions <m>\phi_s</m>.
+        </p>
+
+        <!-- Case (iv), to the top of p. 33, is in smaller type in the original. -->
+        <paragraphs xml:id="ch5-power-series-gaps">
+            <title>(iv) Power series with gaps</title>
+            <p>
+                There is another method of constructing irregularly increasing functions by means of power series which, though less general theoretically than that explained above, is in some ways more interesting, inasmuch as the functions to which it leads us are of a far simpler and more natural type. We shall confine ourselves here to explaining in general terms the general principle of the method and indicating a few simple examples<fn>For fuller details see Hardy, <pubtitle>Proc. Lond. Math. Soc.</pubtitle>, vol. 2, pp. 332 <foreign xml:lang="la">et seq.</foreign>; <pubtitle>Messenger of Mathematics</pubtitle>, vol. 39, p. 28: Borel, <pubtitle>Rendiconti del Circolo Matematico di Palermo</pubtitle>, t. 23, p. 320; <pubtitle>Leçons sur la théorie de la croissance</pubtitle>, pp. 111 <foreign xml:lang="la">et seq.</foreign>: Blumenthal, <pubtitle>Principes de la théorie des fonctions entières d'ordre infini</pubtitle>, pp. 5 <foreign xml:lang="la">et seq.</foreign></fn>.
+            </p>
+            <p>
+                Let
+                <md>
+                    <!-- Original: (1) -->
+                    <mrow xml:id="ch5-eq-4-iv-1" number="yes">\phi(x) = \sum a_n x^n</mrow>
+                </md>
+                be an integral function with positive coefficients: suppose, to fix our ideas, that the coefficients decrease steadily as <m>n</m> increases. Suppose also that, for a particular value of <m>x</m>,
+                <md>
+                    <mrow>\varpi(x) = a_{\nu} x^{\nu}</mrow>
+                </md>
+                is the greatest term of the series. In general one term will be the greatest, but for certain particular values of <m>x</m>, say <m>\xi_1</m>, <m>\xi_2</m>, <m>\ldots</m>, two consecutive terms will be equal<fn>We leave aside the possibility, which obviously applies only to particular cases, of more tban two terms being equal.</fn>.
+            </p>
+            <!-- page 31 (PDF 45) -->
+            <p>
+                As <m>x</m> increases, the index <m>\nu</m> of <m>\varpi(x)</m> increases, and tends to <m>\infty</m> with <m>n</m>: it thus defines a function <m>\nu(x)</m> such that
+                <md>
+                    <mrow>\nu(x) = i, \quad (\xi_i \lt x \lt \xi_{i+1}).</mrow>
+                </md>
+                At the point of discontinuity <m>\xi_i</m>, where <m>\nu(x)</m> jumps from <m>i - 1</m> to <m>i</m>, we may assign to it the value <m>i</m>. When <m>\nu</m> is thus defined for all values of <m>x</m>, <m>\varpi(x)</m> defines a function of <m>x</m> which tends continuously and steadily to <m>\infty</m> with <m>x</m>.
+            </p>
+            <p>
+                The increase of <m>\phi</m> is obviously at least as great as that of <m>\varpi</m>; it may be expected to be greater: but it is, in ordinary cases, not so very much greater<mdash/>the increase of <m>\varpi</m> gives a very fair approximation to that of <m>\phi</m>. Thus, if <m>\phi(x) = e^x</m>, <m>a_n = 1/n!</m>, and <m>\xi_i = i</m>. And for <m>i \lt x \lt i + 1</m> we have
+                <md>
+                    <mrow>e^i \lt \phi \lt e^{i+1}, \quad (1 - \epsilon_i)\frac{e^i}{\sqrt{(2\pi i)}} \lt \varpi \lt (1 + \epsilon_i)\frac{e^{i+1}}{\sqrt{(2\pi i)}}.</mrow>
+                </md>
+                <fn>The second pair of inequalities are an immediate consequence of Stirling's theorem, that <m>i! \sim i^{i+\frac{1}{2}} e^{-i} \sqrt{(2\pi)}</m>.</fn>Thus <m>\phi \succ \varpi</m>, but <m>\log\phi \sim \log\varpi</m>: the difference between the increases of <m>\phi</m> and <m>\varpi</m> is small compared with the increases themselves.
+            </p>
+            <p>
+                Now let
+                <md>
+                    <!-- Original: (2) -->
+                    <mrow xml:id="ch5-eq-4-iv-2" number="yes">f(x) = \sum a_{\chi(n)} x^{\chi(n)},</mrow>
+                </md>
+                where <m>\chi(n) \succ n</m>: and let <m>p(x)</m> be the function related to <m>f</m> as <m>\varpi(x)</m> is to <m>\phi</m>. The laws of increase of <m>\varpi(x)</m> and of <m>p(x)</m> may be expected to be very much the same, for <m>p(x)</m> is defined by a selection from <em>some</em> of the terms from <em>all</em> of which <m>\varpi(x)</m> was selected. The increase of <m>f(x)</m> clearly cannot be greater, and may be expected to be less, than that of <m>\phi(x)</m>: but it cannot be less than that of <m>p(x)</m>. Hence we may expect relations of the type
+                <md>
+                    <mrow>p \asymp \varpi \prec f \prec \phi.</mrow>
+                </md>
+                <fn>We <em>must</em> have <m>p \preccurlyeq \varpi</m>, <m>p \preccurlyeq f</m>, <m>\varpi \preccurlyeq \phi</m>, <m>f \preccurlyeq \phi</m>.</fn>Also it is clear that, the more rapidly we suppose <m>\chi(n)</m> to increase, the lower in the gap between <m>\varpi</m> and <m>\phi</m> will <m>f</m> sink, and that, if we suppose <m>\chi</m> to increase with sufficient rapidity, we may expect to find <m>\varpi \asymp f</m>, so that the increase of <m>f</m> is completely dominated by that of one (variable) term.
+            </p>
+            <p>
+                We then shall have
+                <md>
+                    <mrow>f(x) \asymp a_{N(x)} x^{N(x)},</mrow>
+                </md>
+                where <m>N(x)</m> is a function of <m>x</m> which assumes successively each of a series of integral values <m>N_i</m>, so that
+                <md>
+                    <mrow>N(x) = N_i, \qquad (x_i \leqq x \lt x_{i+1}).</mrow>
+                </md>
+                <fn><m>N_i</m>, <m>x_i</m> are, of course, not the same as <m>\nu_i</m>, <m>\xi_i</m> above.</fn>But, as <m>x</m> increases from <m>x_i</m> to <m>x_{i+1}</m>, the order of <m>a_{N_i} x^{N_i}</m>, considered as a function of <m>x</m>, may vary considerably, since <m>N_i</m>, though depending on the interval <m>(x_i, x_{i+1})</m>, does not depend on the particular position of <m>x</m> in that interval. And so it is clear that we are in this way likely to be led to functions whose increase is irregular in the sense explained in <xref ref="ch5-art-1" text="custom">§ 1</xref>.
+            </p>
+            <!-- page 32 (PDF 46) -->
+            <p>
+                Suppose, for example, that <m>a_n = n^{-n}</m>, so that
+                <md>
+                    <mrow>\phi(x) = \sum \left(\frac{x}{n}\right)^n \sim \sqrt{\left(\frac{2\pi x}{e}\right)}\, e^{x/e}.</mrow>
+                </md>
+                <fn>See II. § 3<!-- XREF: chapter II, § 3 -->, and the references given in the footnote to p. 10<!-- XREF: footnote on printed p. 10, chapter II -->. We might have taken <m>\phi(x) = e^x</m>, but our choice of <m>\phi(x)</m> leads to the simplest examples.</fn>Here
+                <md>
+                    <mrow>\xi_i = i\left(1 + \frac{1}{i}\right)^{i+1} \sim ei,</mrow>
+                </md>
+                and it is easily shown that <m>\varpi(x) \asymp e^{x/e}</m>.
+            </p>
+            <p>
+                Now let <m>\chi(n) = 2^n</m>, so that
+                <md>
+                    <mrow>f(x) = \sum \frac{x^{2^n}}{2^{n2^n}} = \sum v_n</mrow>
+                </md>
+                say. Then <m>v_{i-1} = v_i</m> if <m>x = 2^{i+1}</m>, so that <m>x_i = 2^{i+1}</m> and <m>N_i = 2^i</m> for
+                <md>
+                    <mrow>2^{i+1} \leqq x \lt 2^{i+2}.</mrow>
+                </md>
+                For this range of values of <m>x</m>, <m>v_i</m> is the greatest term; when <m>x = 2^{i+2}</m>, <m>v_i = v_{i+1}</m>. Further, it is not difficult to show that <m>f(x) \asymp p(x) = v_i</m>, the behaviour of <m>f(x)</m> being dominated by that of its greatest term<fn>We may say roughly that <em>in general</em> <m>f \sim p</m><mdash/>that is to say, <m>f/p \to 1</m> as <m>x \to \infty</m> through any sequence of values not falling inside any of certain intervals surrounding the values <m>\xi_i</m>. At a point <m>\xi_i</m>, <m>f/p</m> is nearly equal to 2.</fn>.
+            </p>
+            <p>
+                If we put <m>x = 2^{i+1+\theta}</m>, where <m>0 \lt \theta \lt 1</m>, we find
+                <md>
+                    <mrow>f(x) \asymp v_i = 2^{(1+\theta)2^i} = 2^{\alpha x},</mrow>
+                </md>
+                where <m>\alpha = (1 + \theta)2^{-1-\theta}</m>. This is a maximum when <m>1 + \theta = 1/(\log 2)</m>, when it is equal to <m>1/(e\log 2) = {\cdot}53\ldots</m>. Hence the increase of <m>f(x)</m> oscillates (roughly) between that of <m>2^{{\cdot}53\ldots x}</m> and <m>2^{\frac{1}{2}x+1}</m><fn>The latter function is multiplied by 2, as there are two equal terms when <m>\theta = 0</m> or I.</fn>.
+            </p>
+            <p>
+                Similar considcrations may be applied to the more general series
+                <md>
+                    <mrow>\sum \frac{x^{a^n}}{b^{na^n}},</mrow>
+                </md>
+                where <m>a</m> is an integer greater than unity. This series is derived from <m>\sum (x/n^{\alpha})^n</m>, where <m>\alpha = (\log b)/(\log a)</m>, by taking <m>\chi(n) = a^n</m>. Another example of an irregularly increasing function defined in a similar manner is
+                <md>
+                    <mrow>f(x) = \sum \frac{x^{n^3}}{(n^3)!},</mrow>
+                </md>
+                the increase of which oscillates between the increases of <m>e^x/\sqrt{x}</m> and
+                <md>
+                    <mrow>x^{-\frac{1}{2}} e^{x - \frac{9}{8}x^{1/3}}.</mrow>
+                </md>
+                <fn><pubtitle>Messenger of Mathematics</pubtitle>, vol. 39, p. 28.</fn>These examples are of course typical of a large class of functions.
+            </p>
+            <p>
+                Before we leave this subject let us call attention to a point of considerable
+                <!-- page 33 (PDF 47) -->
+                interest suggested by the foregoing examples. In forming the logarithmico-exponential scales we started from the scale <m>x</m>, <m>x^2</m>, <m>\ldots</m> and then formed the function <m>\sum \dfrac{x^n}{n!}</m>. If we had started, as wc equally well might have done, from the scale <m>x^2</m>, <m>x^4</m>, <m>x^8</m>, <m>\ldots</m> (cf. II. § 1<!-- XREF: chapter II, § 1 -->), we should have becn led to choose, as a function transcending this scale, not <m>e^x</m> but some such function as
+                <md>
+                    <mrow>\sum \frac{x^{2^n}}{(2^n)!}.</mrow>
+                </md>
+                <em>This is one of the irregularly increasing functions of the type just considered.</em> Had we proceeded thus, and completed the construction of our fundamental scales on similar lines, our fundamental functions would for the most part have been among those which do not conform to the logarithmico-exponential scale, and it would have been the functions of that scale that would have appeared as irregularly increasing functions.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: § 5 -->
+    <section xml:id="ch5-art-5">
+        <title>Functions which transcend the logarithmico-exponential scales</title>
+        <p>
+            We turn our attention now to functions for which the logarithmico-exponential scales are not inapplicable but <em>insufficient</em> (<xref ref="ch5-art-2" text="custom">§ 2</xref>). Of the existence of such functions we are already assured. Thus a function which assumes the values <m>e_1(1)</m>, <m>e_2(2)</m>, <m>\ldots</m>, <m>e_{\nu}(\nu)</m>, <m>\ldots</m> for <m>x = 1</m>, <m>2</m>, <m>\ldots</m>, <m>\nu</m>, <m>\ldots</m> certainly has an increase greater than that of any logarithmico-exponential function. No such function, however, has as yet made its appearance naturally in analysis; it will be sufficient, therefore, to mention two examples of such functions which transcend the logarithmico-exponential scales in quite different manners.
+        </p>
+        <p>
+            (i) The series
+            <md>
+                <mrow>\sum \frac{e_{\nu}(x)}{e_{\nu}(\nu)}</mrow>
+            </md>
+            has obviously, if it converges, an increase greater than that of any <m>e_{\nu}(x)</m>. Suppose <m>k - 1 \leqq x \lt k</m>. Then
+            <md>
+                <mrow>\frac{e_k(x)}{e_k(k)} \lt 1, \quad \frac{e_{k+\nu}(x)}{e_{k+\nu}(k+\nu)} \lt \frac{e_{k+\nu}(k)}{e_{k+\nu}(k+\nu)} \lt \frac{e_{k+\nu}(k)}{e_{k+\nu}(k+1)}.</mrow>
+            </md>
+            But, by the Mean Value Theorem,
+            <md>
+                <mrow>e_{k+\nu}(k+1) = e_{k+\nu}(k) + e_{k+\nu}(y)\, e_{k+\nu-1}(y) \ldots e_2(y)\, e_1(y),</mrow>
+            </md>
+            where <m>y</m> is some number between <m>k</m> and <m>k + 1</m>; and so
+            <md>
+                <mrow>e_{k+\nu}(k+1) \gt e_{k+\nu}(k)\, e_{k+\nu-1}(k) \ldots e_1(k).</mrow>
+            </md>
+            It follows that the terms of the series
+            <md>
+                <mrow>\sum_{\nu=k}^{\infty} \frac{e_{\nu}(x)}{e_{\nu}(\nu)}</mrow>
+            </md>
+            are less than those of the series
+            <md>
+                <mrow>1 + \sum_{\nu=1}^{\infty} \frac{1}{e_1(k)\, e_2(k) \ldots e_{k+\nu-1}(k)},</mrow>
+            </md>
+            <!-- page 34 (PDF 48) -->
+            which is plainly convergent, and therefore that the original series is convergent; and it is obviously only one of a large class of series possessing similar properties.
+        </p>
+        <!-- Case (ii), to the end of the article, is in smaller type in the original. -->
+        <p>
+            (ii) Let <m>\phi(x)</m> be an increasing function such that <m>\phi(0) \gt 0</m>, <m>\phi \succ x</m>. We can define an increasing function <m>f</m>, which satisfies the equation
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch5-eq-5-1" number="yes">ff(x) = \phi(x)</mrow>
+            </md>
+            as follows.
+        </p>
+        <p>
+            Draw the curves <m>y = x</m>, <m>y = \phi(x)</m> (<xref ref="ch5-figure-5"/>). Take <m>Q_0</m> arbitrarily on <m>OP_0</m> (see the figure); draw <m>Q_0R_1</m> parallel to <m>OX</m> and complete the rectangle <m>Q_0Q_1</m>. Join <m>Q_0</m>, <m>Q_1</m> by any continuous arc everywhere inclined at an acute angle to the axes. On this arc take any point <m>Q</m>; draw <m>QP</m>, <m>QR</m> parallel to the axes, and complete the rectangle <m>QQ'</m>. As <m>Q</m> moves from <m>Q_0</m> to <m>Q_1</m>, <m>Q'</m> moves from <m>Q_1</m> to <m>Q_2</m>, say. As we constructed <m>Q'</m> from <m>Q</m>, so we can construct <m>Q''</m> from <m>Q'</m>: proceeding thus we define a continuous curve <m>Q_0Q_1Q_2Q_3\ldots</m> corresponding to a continuous and increasing function <m>f(x)</m>. Then <m>f(x)</m> satisfies <xref ref="ch5-eq-5-1"/>. For if <m>y = f(x)</m> is the ordinate of <m>Q</m>, it is clear that <m>ff(x)</m> is the ordinate of <m>Q'</m>, which is equal to <m>\phi(x)</m>, the ordinate of <m>P</m>.
+        </p>
+        <!-- Original: Fig. 5 -->
+        <figure xml:id="ch5-figure-5">
+            <caption/>
+            <image source="ch5-figure-5" width="49%">
+                <description>
+                    <p>
+                        Axes <m>OX</m> (horizontal) and <m>OY</m> (vertical) meeting at <m>O</m>. Two rising straight lines: <m>y = x</m> through <m>O</m>, and above it a steeper line marked <m>y = \phi(x)</m>, which meets the <m>y</m>-axis at <m>P_0</m>, at the height marked <m>\phi(0)</m>. Below <m>P_0</m> on the <m>y</m>-axis is <m>Q_0</m>, at the height marked <m>f(0)</m>.
+                    </p>
+                    <p>
+                        From <m>Q_0</m> a horizontal segment runs to <m>R_1</m> on <m>y = x</m>, and from <m>P_0</m> a horizontal segment runs to <m>R_2</m> on <m>y = x</m>; the vertical through <m>R_1</m> closes the rectangle <m>Q_0Q_1</m>, whose upper right corner is <m>Q_1</m>. A thick broken curve rises from <m>Q_0</m> through <m>Q_1</m>, <m>Q_2</m> and on to <m>Q_3</m> at the upper right. Points <m>P_1</m>, <m>P'</m>, <m>P_2</m> lie on <m>y = \phi(x)</m> above <m>P_0</m>, joined by horizontal and vertical lines to the points of the thick curve, so that a chain of rectangles is formed between the two lines.
+                    </p>
+                    <p>
+                        A general point <m>Q</m> on the arc <m>Q_0Q_1</m>, with <m>P</m> on <m>y = \phi(x)</m> above it and <m>R</m> on <m>y = x</m> to its right, gives the rectangle with opposite corner <m>Q'</m> on the arc <m>Q_1Q_2</m>; in the same way <m>Q'</m>, with <m>P'</m>, gives <m>Q''</m> on the arc <m>Q_2Q_3</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Let us write
+            <md>
+                <mrow>f(x) = f_1(x), \quad \phi(x) = f_1f_1(x) = f_2(x), \quad f\phi(x) = \phi f(x) = f_3(x),</mrow>
+            </md>
+            and so on, so that <m>Q_n</m> is the point <m>f_n(0)</m>, <m>f_{n+1}(0)</m>. Also let <m>\psi</m> be the function inverse to <m>\phi</m>, and write <m>\psi_2</m> for <m>\psi\psi</m>, and so on. Finally, let the equation of <m>Q_0Q_1</m> be <m>\theta(x, y) = 0</m>. Then it is easy to see that the equations of <m>Q_{2n}Q_{2n+1}</m> and of <m>Q_{2n+1}Q_{2n+2}</m> are respectively
+            <md>
+                <mrow>\theta\{\psi_n(x), \psi_n(y)\} = 0, \quad \theta\{\psi_{n+1}(y), \psi_n(x)\} = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Suppose for example that <m>\phi(x) = e^x</m>, <m>OQ_0 = a \lt 1</m>, and that <m>Q_0Q_1</m> is the straight line <m>y = a + \alpha x</m>, where <m>\alpha = (1 - a)/a</m>. Then the equations of <m>Q_{2n}Q_{2n+1}</m> and of <m>Q_{2n+1}Q_{2n+2}</m> are
+            <md>
+                <mrow>l_n y = a + \alpha l_n x, \quad l_n x = a + \alpha l_{n+1} y,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>y = e_{n-1}\{e^a (l_{n-1}x)^{\alpha}\}, \quad y = e_n\{e^{-a/\alpha}(l_{n-1}x)^{1/\alpha}\}.</mrow>
+            </md>
+        </p>
+        <!-- page 35 (PDF 49) -->
+        <p>
+            For simplicity let us take <m>a = \frac{1}{2}</m>, <m>\alpha = 1</m>. Then the equations of <m>Q_{2n}Q_{2n+1}</m> and of <m>Q_{2n+1}Q_{2n+2}</m> are respectively
+            <md>
+                <mrow>y \amp = e_{n-1}\{\sqrt{e}\,(l_{n-1}x)\} = e_{n-2}\{(l_{n-2}x)^{\sqrt{e}}\} = \lambda_n(x),</mrow>
+                <mrow>y \amp = e_n\{(l_{n-1}x)/\sqrt{e}\} = e_{n-1}\{(l_{n-2}x)^{1/\sqrt{e}}\} = \mu_n(x),</mrow>
+            </md>
+            say. Now (IV. § 1<!-- XREF: chapter IV, § 1 -->)
+            <md>
+                <mrow>x^{\gamma} \prec \lambda_3 \prec \ldots \prec \lambda_n \prec \ldots \prec \mu_n \prec \ldots \prec \mu_3 \prec e^{x^{\gamma}}</mrow>
+            </md>
+            and a function <m>f</m>, such that <m>\lambda_n \prec f \prec \mu_n</m> for all values of <m>n</m>, transcends the logarithmico-exponential scales. But <m>f</m> clearly satisfies these relations, and so its increase is incapable of exact measurement by these scales.
+        </p>
+        <p>
+            It is easily verified that <m>\lambda_n\lambda_n x \prec e^x</m> and <m>\mu_n\mu_n x \succ e^x</m> for all values of <m>n</m>. Hence it is clear <foreign xml:lang="la">a priori</foreign> that any increasing solution of <xref ref="ch5-eq-5-1"/> must satisfy <m>\lambda_n \prec f \prec \mu_n</m>.
+        </p>
+        <p>
+            This kind of <q>graphical</q> method may also be employed to define functions whose increase, like that of the function considered under (i) above, is slower than that of any logarithm or more rapid than that of any exponential. It can be employed, for example, to solve the equation
+            <md>
+                <mrow>\phi(2^x) = 2\phi(x);</mrow>
+            </md>
+            and it can be proved that the increase of a function such that <m>\phi(2^x) \asymp \phi(x)</m> is slower than that of any logarithm (VII. § 3<!-- XREF: chapter VII, § 3 -->).
+        </p>
+    </section>
+
+    <!-- Original: § 6 -->
+    <section xml:id="ch5-art-6">
+        <title>The importance of the logarithmico-exponential scales</title>
+        <p>
+            As we have seen in the earlier paragraphs of this section, it is possible, in a variety of ways, to construct functions whose increase cannot be measured by any <m>L</m>-function. It is none the less true that no one yet has succeeded in defining a mode of increase genuinely independent of all logarithmico-exponential modes. Our irregularly increasing functions oscillate, according to a logarithmico-exponential law of oscillation, between two logarithmico-exponential functions; the functions of <xref ref="ch5-art-5" text="custom">§ 5</xref> were constructed expressly to fill certain gaps in the logarithmico-exponential scales. No function has yet presented itself in analysis the laws of whose increase, in so far as they can be stated at all, cannot be stated, so to say, in logarithmico-exponential terms.
+        </p>
+        <p>
+            It would be natural to expect that the arithmetical functions which occur in the theory of the distribution of primes might give rise to genuinely new modes of increase. But, so far as analysis has gone, the evidence is the other way.
+        </p>
+        <!-- The next two paragraphs are in smaller type in the original. -->
+        <p>
+            Thus if we denote by <m>\varpi(x)</m> the number of prime numbers less than <m>x</m>, it is known that
+            <md>
+                <mrow>\varpi(x) \sim \frac{x}{\log x}.</mrow>
+            </md>
+        </p>
+        <!-- page 36 (PDF 50) -->
+        <p>
+            More precisely
+            <md>
+                <mrow>\varpi(x) = \int_2^x \frac{dt}{\log t} + \rho(x) = \mathit{Li}(x) + \rho(x),</mrow>
+            </md>
+            where <m>|\rho(x)| \prec x(\log x)^{-\Delta}</m>. The precise order of <m>\rho(x)</m> has not yet been determined, but there is reason to anticipate that <m>\rho(x) \preccurlyeq \sqrt{x}/(\log x)</m>.
+        </p>
+    </section>
+    <!-- Chapter VI begins below, on the same page 36 (PDF 50). -->
 </chapter>
