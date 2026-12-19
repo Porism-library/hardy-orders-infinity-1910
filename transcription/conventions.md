@@ -21,7 +21,7 @@ is raised in its notes for the reviewer rather than changed silently.
 | inline surd without a vinculum: √φ, √(φψ), √x | `\surd\phi`, `\surd(\phi\psi)`, `\surd x` | also in exponents, fractions and displays (e^{√x}, 1/√2, √(2π)); this book prints the small surd without a vinculum everywhere, so never `\sqrt{…}` for it |
 | ∛x, ⁿ√x | `{}^3\!\surd x`, `{}^n\!\surd x` | |
 | large radical over a fraction | `\sqrt{\left(...\right)}` | adds a vinculum the original lacks; accepted |
-| Latin italic a and α | `a`, `\alpha` | Latin italic a = round bowl with a stem (as in the italic word 'rates', p. 23); α = heavier, hooked at the top left; p. 23 (PDF 37) prints both side by side in '(a, A, α > 0)'. Transcribe by the glyph. |
+| Latin italic a and α | `a`, `\alpha` | Decided by the reviewer: **a = the glyph with the longer tail that looks more italic; α = the other** (rounder, more upright, a short foot). Reference: p. 42 (PDF 56), "f(x+a)/f(x) = e^{lf(x+a)−lf(x)} = e{a f′(x+α)/f(x+α)}, where 0 < α < a"; p. 23 (PDF 37) prints both in "(a, A, α > 0)". Transcribe by the glyph, even where the context seems to want the other letter. A small superscript that cannot be told apart follows the full-size letter for the same quantity nearby (p. 25, PDF 39: f = x^α(lx)^{α₁}… with Of = α + α₁l₁ + …). |
 
 ## Markup
 
