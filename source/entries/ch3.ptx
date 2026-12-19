@@ -95,8 +95,8 @@
     <section xml:id="ch3-art-2">
         <title/>
         <p>
-            We define a <em>logarithmico-exponential function</em> (shortly, an
-            <em><m>L</m>-function</em>) as a real one-valued function defined, for all values of
+            We define a <term>logarithmico-exponential function</term> (shortly, an
+            <term><m>L</m>-function</term>) as a real one-valued function defined, for all values of
             <m>x</m> greater than some definite value, by a finite combination of the
             ordinary algebraical symbols (viz. <m>+</m>, <m>-</m>, <m>\times</m>, <m>\div</m>, <m>{}^{n}\!\surd</m>) and the functional
             symbols <m>\log(\dots)</m> and <m>e^{(\dots)}</m>, operating on the variable <m>x</m> and on real
@@ -204,7 +204,7 @@
             <md>
                 <mrow>\kappa_1 + \kappa_2 + \dots + \kappa_h</mrow>
             </md>
-            the <em>degree</em> of a term of <m>M</m>, and let us suppose that the greatest degree
+            the <term>degree</term> of a term of <m>M</m>, and let us suppose that the greatest degree
             of a term of <m>M</m> is <m>\lambda</m>, and that there are <m>\mu</m> terms of degree <m>\lambda</m>, and that
             the term printed in the expression of <m>M</m> above is one of them.
         </p>
@@ -272,18 +272,26 @@
             seems to be the only one of any interest.
         </p>
         <p>
-            Another interesting theorem is: <em>if <m>f</m> is any <m>L</m>-function, we can find
-            an integer <m>k</m> such that</em>
-            <md>
-                <mrow>f \prec e_kx;</mrow>
-            </md>
-            <em>and, if <m>f \succ 1</m>, we can find <m>k</m> so that</em>
-            <md>
-                <mrow>f \succ l_kx:</mrow>
-            </md>
-            <em>that is to say, an <m>L</m>-function cannot increase more rapidly than any
-            exponential, or more slowly than any logarithm.</em>
+            Another interesting theorem is:
         </p>
+        <!-- Original: unheaded italic statement, introduced as a theorem -->
+        <theorem xml:id="ch3-theorem-exponential-logarithm-bounds">
+            <statement>
+                <p>
+                    if <m>f</m> is any <m>L</m>-function, we can find
+                    an integer <m>k</m> such that
+                    <md>
+                        <mrow>f \prec e_kx;</mrow>
+                    </md>
+                    and, if <m>f \succ 1</m>, we can find <m>k</m> so that
+                    <md>
+                        <mrow>f \succ l_kx:</mrow>
+                    </md>
+                    that is to say, an <m>L</m>-function cannot increase more rapidly than any
+                    exponential, or more slowly than any logarithm.
+                </p>
+            </statement>
+        </theorem>
         <p>
             More precisely, an <m>L</m>-function of order <m>n</m> cannot satisfy <m>f \succ e_n(x^{\Delta})</m>
             or <m>1 \prec f \prec (l_nx)^{\delta}</m>.

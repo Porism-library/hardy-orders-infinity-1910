@@ -83,3 +83,10 @@ This entry was written before the book conventions reached `main`. Checked again
 - √(−x²), √(ly) written `\surd(...)` instead of `\sqrt{(...)}` (3): the book prints the small surd without a vinculum.
 - `foreign` for e.g., i.e., et seq. now carries `xml:lang="la"` (4).
 - Cross-references, by the reviewer's rule (`conventions.md`): every reference to another chapter's article is now an `xref` to its `xml:id`, and PreTeXt prints its own number for it. Changed here: II. §§ 1, 3, 5. They resolve once those entries are merged; the full trial merge resolves every one.
+
+## After the AI review (19 December)
+
+Claude and Codex reviewed the entry as first transcribed; these are the fixes from their findings that I checked on the scan.
+
+- PDF 31, PDF 33: the defined terms *logarithmico-exponential function*, *L-function* and *degree* are now `term`.
+- PDF 34: "Another interesting theorem is: *if f is any L-function …*" is now an unheaded `theorem` (`ch3-theorem-exponential-logarithm-bounds`), as the standing rule asks. The words "Another interesting theorem is:" stay as a paragraph before it. This reverses judgment 9 above.

@@ -26,7 +26,7 @@ Title stored as `Logarithmico-exponential scales` (no period). No other front ma
 | original | page (PDF) | class | id |
 |---|---|---|---|
 | unnumbered "Theorem." (bold run-in head, italic statement) | 18 (32) | `theorem` | `ch3-theorem-l-functions` |
-| "Another interesting theorem is: *if f is any L-function ...*" (italic, inside running text, no head) | 20 (34) | kept as a paragraph with `em` | none |
+| "Another interesting theorem is: *if f is any L-function ...*" (italic, inside running text, no head) | 20 (34) | `theorem` (changed after review; see notes) | `ch3-theorem-exponential-logarithm-bounds` |
 | footnote * (Course of pure mathematics) | 16 (30) | `fn` | none |
 | footnote * (Liouville, tract No. 2) | 18 (32) | `fn` | none |
 | footnote * (implicit function theorem, W. H. Young) | 19 (33) | `fn` | none |
