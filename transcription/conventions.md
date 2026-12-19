@@ -21,7 +21,7 @@ is raised in its notes for the reviewer rather than changed silently.
 | inline surd without a vinculum: √φ, √(φψ), √x | `\surd\phi`, `\surd(\phi\psi)`, `\surd x` | also in exponents, fractions and displays (e^{√x}, 1/√2, √(2π)); this book prints the small surd without a vinculum everywhere, so never `\sqrt{…}` for it |
 | ∛x, ⁿ√x | `{}^3\!\surd x`, `{}^n\!\surd x` | |
 | large radical over a fraction | `\sqrt{\left(...\right)}` | adds a vinculum the original lacks; accepted |
-| Latin italic a and α | `a`, `\alpha` | Latin italic a = round bowl with a stem (as in the italic word 'rates', p. 23); α = heavier, hooked at the top left; p. 23 (PDF 37) prints both side by side in '(a, A, α > 0)'. Transcribe by the glyph. |
+| Latin italic a and α | `a`, `\alpha` | Decided by the reviewer: **a = the glyph with the longer tail that looks more italic; α = the other** (rounder, more upright, a short foot). Reference: p. 42 (PDF 56), "f(x+a)/f(x) = e^{lf(x+a)−lf(x)} = e{a f′(x+α)/f(x+α)}, where 0 < α < a"; p. 23 (PDF 37) prints both in "(a, A, α > 0)". Transcribe by the glyph, even where the context seems to want the other letter. A small superscript that cannot be told apart follows the full-size letter for the same quantity nearby (p. 25, PDF 39: f = x^α(lx)^{α₁}… with Of = α + α₁l₁ + …). |
 
 ## Markup
 
@@ -41,9 +41,30 @@ is raised in its notes for the reviewer rather than changed silently.
 - **Latin abbreviations** printed in italic (e.g., i.e., et seq., l.c., ibid.) are
   `<foreign xml:lang="la">`; other foreign phrases are `foreign` with their own language
   (`fr`, `de`).  Titles of books and journals are `pubtitle`; defined terms are `term`.
-- **Cross-references.**  Within an entry, "§ 3" is an `xref`.  To another chapter, it is
-  written as printed ("III. § 2", the small-capital numeral as ordinary capitals) with an
-  `<!-- XREF: … -->` comment until cross-entry references are settled.
+- **Cross-references (reviewer's rule).**  PreTeXt numbers divisions its own way, so a
+  reference must never keep the printed number of a division PreTeXt renumbers.  Every
+  reference to a division, anywhere in the book, is an `xref` to its `xml:id`, and PreTeXt
+  prints the number it gave it ("II. § 3" → `<xref ref="ch2-art-3"/>`, printed "Section
+  2.3"; "IV. §§ 3–4" → `<xref first="ch4-art-3" last="ch4-art-4"/>`; "IV. §§ 2, 5" →
+  `<xref ref="ch4-art-2, ch4-art-5"/>`).  Only if the target is not transcribed yet does
+  the printed text stay, with `<!-- XREF: … -->` naming the target's `xml:id`.  An xref to
+  another entry resolves once that entry is merged.
+  Hardy's renumbered divisions:
+
+  | Printed | PreTeXt | `xml:id` |
+  | --- | --- | --- |
+  | Chapters I–VII | Chapters 1–7 | `ch1` … `ch7` |
+  | Chapter k, § n | Section k.n | `chk-art-n` (chapter VII: `ch7-section-n`) |
+  | Chapter VII, § 2 (i)–(vi) | Theorems 7.2.x, titled "(i)"–"(vi)" | `ch7-theorem-2-i` … `ch7-theorem-2-vi` |
+  | Appendices I, II, III | Appendices A, B, C | `appendix-1`, `appendix-2`, `appendix-3` |
+  | Appendix II, A–E | Sections B.1–B.5 | `appendix-2-section-convergence-divergence`, `-asymptotic-formulae`, `-prime-numbers`, `-integral-functions`, `-power-series` |
+
+  No entry refers to Appendix II's lettered parts.
+- **Page references to the original** ("see p. 13 above") keep the printed words as the
+  text of an `xref` to what they mean, with `text="custom"` so PreTeXt adds nothing:
+  `<xref ref="ch2-fn-p13" text="custom">p. 13</xref>`.  The target gets an `xml:id` with
+  its entry's prefix if it has none.  If the target is in an entry not yet transcribed,
+  the printed words stay with `<!-- XREF: page N (PDF M), what it points to -->`.
 - **Iterated logarithms and exponentials** are plain math italics: `lx`, `llx`, `l_2 f`,
   `l_k x`, `e_2 x`, `e_k x`.
 - **Numbers.**  The raised decimal point (2·718, ·9) is written as an ordinary point (2.718,

@@ -25,7 +25,7 @@
             </md>
             <!-- page 8 (PDF 22) -->
             and so <m>\phi_2(x) = \phi\phi(x) \succ \phi(x)</m>; similarly
-            <m>\phi_3(x) = \phi\phi_2(x) \succ \phi_2(x)</m>, and so on<!-- Original: footnote * on page 8 --><fn>For some results as to the increase of such iterated functions see VII. §&#xa0;2 (vi).<!-- XREF: chapter VII (ch7), § 2 (vi) --></fn>.
+            <m>\phi_3(x) = \phi\phi_2(x) \succ \phi_2(x)</m>, and so on<!-- Original: footnote * on page 8 --><fn>For some results as to the increase of such iterated functions see <xref ref="ch7-theorem-2-vi"/>.</fn>.
         </p>
         <p>
             Thus the first method, with <m>\phi = x</m>, gives the scale <m>x</m>, <m>x^2</m>,
@@ -230,7 +230,7 @@
             <md>
                 f(x) = \sum \left(\frac{x}{n}\right)^n \sim \sqrt{\left(\frac{2\pi x}{e}\right)}\, e^{x/e}.
             </md>
-            <!-- Original: footnote † on page 10, its mark at the end of the display above, before the period --><fn>Lindelöf, <pubtitle>Acta Societatis Fennicae</pubtitle>, t. 31, p. 41; Le Roy, <pubtitle>Bulletin des Sciences Mathématiques</pubtitle>, t. 24, p. 245.</fn>
+            <!-- Original: footnote † on page 10, its mark at the end of the display above, before the period --><fn xml:id="ch2-fn-p10">Lindelöf, <pubtitle>Acta Societatis Fennicae</pubtitle>, t. 31, p. 41; Le Roy, <pubtitle>Bulletin des Sciences Mathématiques</pubtitle>, t. 24, p. 245.</fn>
         </p>
         <p>
             But the simplest choice here is <m>1/a_n = n!</m>, when
@@ -520,7 +520,7 @@
         <title/>
         <p>
             Some very interesting considerations relating to scales of infinity have been
-            developed by Pincherle<!-- Original: footnote † on page 13 --><fn><pubtitle>Memorie della Accademia delle Scienze di Bologna</pubtitle> (ser. 4, t. 5, p. 739).</fn>.
+            developed by Pincherle<!-- Original: footnote † on page 13 --><fn xml:id="ch2-fn-p13"><pubtitle>Memorie della Accademia delle Scienze di Bologna</pubtitle> (ser. 4, t. 5, p. 739).</fn>.
         </p>
         <p>
             We have defined <m>f \succ \phi</m> to mean <m>f/\phi \rightarrow \infty</m>, or,
