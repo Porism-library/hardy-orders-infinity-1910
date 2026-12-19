@@ -9,7 +9,7 @@
     <section xml:id="ch5-art-1">
         <title/>
         <p>
-            We saw in I. (§ 2)<!-- XREF: chapter I, § 2 --> that, given two increasing functions <m>\phi</m> and <m>\psi</m> (<m>\phi \succ \psi</m>), we can always construct an increasing function <m>f</m> which is, for an infinity of values of <m>x</m> increasing beyond all limit, of the order of <m>\phi</m>, and for another infinity of values of <m>x</m> of the order of <m>\psi</m>. The actual construction of such functions by means of explicit formulae we left till later. We shall now consider the matter more in detail, with special reference to the case in which <m>\phi</m> and <m>\psi</m> are <m>L</m>-functions.
+            We saw in <xref ref="ch1-art-2"/> that, given two increasing functions <m>\phi</m> and <m>\psi</m> (<m>\phi \succ \psi</m>), we can always construct an increasing function <m>f</m> which is, for an infinity of values of <m>x</m> increasing beyond all limit, of the order of <m>\phi</m>, and for another infinity of values of <m>x</m> of the order of <m>\psi</m>. The actual construction of such functions by means of explicit formulae we left till later. We shall now consider the matter more in detail, with special reference to the case in which <m>\phi</m> and <m>\psi</m> are <m>L</m>-functions.
         </p>
         <p>
             We shall say that <m>f</m> is an <em>irregularly increasing</em> function (<foreign xml:lang="fr">fonction à croissance irrégulière</foreign>) if we can find two <m>L</m>-functions <m>\phi</m> and <m>\psi</m> (<m>\phi \succ \psi</m>) such that
@@ -43,7 +43,7 @@
     <section xml:id="ch5-art-2">
         <title/>
         <p>
-            The logarithmico-exponential scales may fail to give a complete account of the increase of a function in two different ways. The function may be of irregular increase, as explained above, and the scales <em>inapplicable</em>: on the other hand they may be, not inapplicable, but <em>insufficient</em> (<foreign xml:lang="fr">en défaut</foreign>). That is to say, although the increase of the function does not oscillate from that of one <m>L</m>-function to that of another, there may be no <m>L</m>-function capable of measuring it. That such functions exist follows at once from the general theorems of <xref ref="ch2"/>. Thus we can define a function which tends to infinity more rapidly than any <m>e_r x</m>, or more slowly than any <m>l_r x</m>: and the increase of such a function is more rapid or slower than that of any <m>L</m>-function (III. § 2<!-- XREF: chapter III, § 2 -->). Or again, we can (II. § 6<!-- XREF: chapter II, § 6 -->) define a function whose increase is greater than that of <m>e_r(l_r x)^{1+\delta}</m> (any <m>r</m>) and less than that of <m>e_{r+1}(l_r x)^{1-\delta}</m> (any <m>r</m>); and the increase of such a function (IV. § 1<!-- XREF: chapter IV, § 1 -->) cannot be equal to that of any <m>L</m>-function.
+            The logarithmico-exponential scales may fail to give a complete account of the increase of a function in two different ways. The function may be of irregular increase, as explained above, and the scales <em>inapplicable</em>: on the other hand they may be, not inapplicable, but <em>insufficient</em> (<foreign xml:lang="fr">en défaut</foreign>). That is to say, although the increase of the function does not oscillate from that of one <m>L</m>-function to that of another, there may be no <m>L</m>-function capable of measuring it. That such functions exist follows at once from the general theorems of <xref ref="ch2"/>. Thus we can define a function which tends to infinity more rapidly than any <m>e_r x</m>, or more slowly than any <m>l_r x</m>: and the increase of such a function is more rapid or slower than that of any <m>L</m>-function (<xref ref="ch3-art-2"/>). Or again, we can (<xref ref="ch2-art-6"/>) define a function whose increase is greater than that of <m>e_r(l_r x)^{1+\delta}</m> (any <m>r</m>) and less than that of <m>e_{r+1}(l_r x)^{1-\delta}</m> (any <m>r</m>); and the increase of such a function (<xref ref="ch4-art-1"/>) cannot be equal to that of any <m>L</m>-function.
         </p>
         <p>
             We shall now discuss some actual examples of functions for which the logarithmico-exponential scales are inapplicable or insufficient.
@@ -113,7 +113,7 @@
             <md>
                 <mrow>\phi(x) = \sum a_n x^n, \qquad \psi(x) = \sum b_n x^n</mrow>
             </md>
-            be two integral functions of <m>x</m> with positive coefficients; suppose also <m>\phi \succ \psi</m>. The increase of <m>\phi</m> and <m>\psi</m> may be as large as we like (II. § 4<!-- XREF: chapter II, § 4 -->); but in each case it must be greater than that of any power of <m>x</m>.
+            be two integral functions of <m>x</m> with positive coefficients; suppose also <m>\phi \succ \psi</m>. The increase of <m>\phi</m> and <m>\psi</m> may be as large as we like (<xref ref="ch2-art-4"/>); but in each case it must be greater than that of any power of <m>x</m>.
         </p>
         <p>
             Then we can define a function
@@ -245,7 +245,7 @@
                 <md>
                     <mrow>\phi(x) = \sum \left(\frac{x}{n}\right)^n \sim \sqrt{\left(\frac{2\pi x}{e}\right)}\, e^{x/e}.</mrow>
                 </md>
-                <fn>See II. § 3<!-- XREF: chapter II, § 3 -->, and the references given in the footnote to p. 10<!-- XREF: footnote on printed p. 10, chapter II -->. We might have taken <m>\phi(x) = e^x</m>, but our choice of <m>\phi(x)</m> leads to the simplest examples.</fn>Here
+                <fn>See <xref ref="ch2-art-3"/>, and the references given in the footnote to <xref ref="ch2-fn-p10" text="custom">p. 10</xref>. We might have taken <m>\phi(x) = e^x</m>, but our choice of <m>\phi(x)</m> leads to the simplest examples.</fn>Here
                 <md>
                     <mrow>\xi_i = i\left(1 + \frac{1}{i}\right)^{i+1} \sim ei,</mrow>
                 </md>
@@ -287,7 +287,7 @@
             <p>
                 Before we leave this subject let us call attention to a point of considerable
                 <!-- page 33 (PDF 47) -->
-                interest suggested by the foregoing examples. In forming the logarithmico-exponential scales we started from the scale <m>x</m>, <m>x^2</m>, <m>\ldots</m> and then formed the function <m>\sum \dfrac{x^n}{n!}</m>. If we had started, as wc equally well might have done, from the scale <m>x^2</m>, <m>x^4</m>, <m>x^8</m>, <m>\ldots</m> (cf. II. § 1<!-- XREF: chapter II, § 1 -->), we should have becn led to choose, as a function transcending this scale, not <m>e^x</m> but some such function as
+                interest suggested by the foregoing examples. In forming the logarithmico-exponential scales we started from the scale <m>x</m>, <m>x^2</m>, <m>\ldots</m> and then formed the function <m>\sum \dfrac{x^n}{n!}</m>. If we had started, as wc equally well might have done, from the scale <m>x^2</m>, <m>x^4</m>, <m>x^8</m>, <m>\ldots</m> (cf. <xref ref="ch2-art-1"/>), we should have becn led to choose, as a function transcending this scale, not <m>e^x</m> but some such function as
                 <md>
                     <mrow>\sum \frac{x^{2^n}}{(2^n)!}.</mrow>
                 </md>
@@ -386,7 +386,7 @@
                 <mrow>y \amp = e_{n-1}\{\surd e\,(l_{n-1}x)\} = e_{n-2}\{(l_{n-2}x)^{\surd e}\} = \lambda_n(x),</mrow>
                 <mrow>y \amp = e_n\{(l_{n-1}x)/\surd e\} = e_{n-1}\{(l_{n-2}x)^{1/\surd e}\} = \mu_n(x),</mrow>
             </md>
-            say. Now (IV. § 1<!-- XREF: chapter IV, § 1 -->)
+            say. Now (<xref ref="ch4-art-1"/>)
             <md>
                 <mrow>x^{\gamma} \prec \lambda_3 \prec \ldots \prec \lambda_n \prec \ldots \prec \mu_n \prec \ldots \prec \mu_3 \prec e^{x^{\gamma}}</mrow>
             </md>
@@ -400,7 +400,7 @@
             <md>
                 <mrow>\phi(2^x) = 2\phi(x);</mrow>
             </md>
-            and it can be proved that the increase of a function such that <m>\phi(2^x) \asymp \phi(x)</m> is slower than that of any logarithm (VII. § 3<!-- XREF: chapter VII, § 3 -->).
+            and it can be proved that the increase of a function such that <m>\phi(2^x) \asymp \phi(x)</m> is slower than that of any logarithm (<xref ref="ch7-section-3"/>).
         </p>
     </section>
 
