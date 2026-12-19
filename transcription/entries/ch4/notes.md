@@ -107,3 +107,9 @@ This entry was written before the book conventions reached `main`. Checked again
 - The a/α readings below were already by glyph and stay. The glyph description in judgment 1 is reversed against the book convention: α is the heavier letter hooked at the top left, a the round bowl with a stem. The readings on p. 23 were checked at 900–1200 dpi; see the next point for p. 25.
 - a/α by Zach's rule (now in `transcription/conventions.md`): a = the glyph with the longer tail that looks more italic, α = the other; checked at 600–1000 dpi against p. 42 (PDF 56) and p. 23 (PDF 37). Changed on p. 25 (PDF 39): Thomae's f = x^a(lx)^{a₁}(l₂x)^{a₂}… → x^α(lx)^{α₁}(l₂x)^{α₂}…, and Of = a + a₁l₁ + a₂l₂ + … → Of = α + α₁l₁ + α₂l₂ + … (the full-size letters are the round, upright α; the superscripts follow them). Every other a/α in the chapter already agreed.
 - Cross-references, by the reviewer's rule (`conventions.md`): every reference to another chapter's article is now an `xref` to its `xml:id`, and PreTeXt prints its own number for it. Changed here: I. § 5 (2), II. § 8, III. §§ 2, 3, VII. § 3; and "see p. 13 above" now links Pincherle's footnote † on p. 13 of chapter II. They resolve once those entries are merged; the full trial merge resolves every one.
+
+## After the AI review (19 December)
+
+Claude and Codex reviewed the entry as first transcribed; these are the fixes from their findings that I checked on the scan.
+
+- PDF 37, § 1: "(every r)" is printed in italic (twice). It was upright and is now `\textit{(every }r\textit{)}`.

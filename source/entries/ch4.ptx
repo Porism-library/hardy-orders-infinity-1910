@@ -94,8 +94,8 @@
             <!-- page 23 (PDF 37) -->
             another interesting property. The two scales written above <em>cover up</em> (to put it roughly) <em>the whole interval between <m>x^\gamma</m> and <m>ex^\gamma</m>, so far as <m>L</m>-functions</em> (<xref ref="ch3-art-2"/>) <em>are concerned</em>: that is to say, it is impossible that an <m>L</m>-function <m>f</m> should satisfy
             <md>
-                <mrow>f \amp \succ e_r(l_r x)^{1+\delta}, \amp \amp \text{(every } r\text{)},</mrow>
-                <mrow>f \amp \prec e_{r+1}(l_r x)^{1-\delta}, \amp \amp \text{(every } r\text{)};</mrow>
+                <mrow>f \amp \succ e_r(l_r x)^{1+\delta}, \amp \amp \textit{(every }r\textit{)},</mrow>
+                <mrow>f \amp \prec e_{r+1}(l_r x)^{1-\delta}, \amp \amp \textit{(every }r\textit{)};</mrow>
             </md>
             and the corresponding pairs of scales lying between <m>(l_{k+1} x)^\gamma</m> and <m>(l_k x)^\gamma</m>, or between <m>e_k x^\gamma</m> and <m>e_{k+1} x^\gamma</m>, possess a similar property. This property is analogous to that possessed (<xref ref="ch3-art-3"/>) by the scales <m>(l_r x)</m>, <m>(e_r x)</m>; viz. that no <m>L</m>-function <m>f</m> can satisfy <m>f \succ e_r x</m>, or <m>1 \prec f \prec l_r x</m>, for all values of <m>r</m>. A little consideration is all that is needed to render this theorem plausible: to attempt to carry out the details of a formal proof would occupy more space than we can afford.
         </p>
