@@ -67,7 +67,7 @@ Printed pp. 48-57, PDF 62-71. Skill pdf-to-pretext c704db4. File:
 - Low dots in formulas are `\ldots`. The multiplication dots in α . β / 1 . γ (PDF 65)
   are a period with spaces.
 
-## Conventions to add (there is no conventions.md yet)
+## Conventions to add
 
 - ≼ ≽ for the curly sign with a bar: `\preccurlyeq`, `\succcurlyeq`.
 - ⩾ is `\geqslant`. ≧ ≦ are `\geqq`, `\leqq`.
@@ -101,3 +101,9 @@ Printed pp. 48-57, PDF 62-71. Skill pdf-to-pretext c704db4. File:
 ## Unreadable
 
 Nothing.
+
+## Checked against `transcription/conventions.md` (19 December)
+
+This entry was written before the book conventions reached `main`. Checked against them afterwards:
+
+- Small surds written `\surd` instead of `\sqrt{...}` (10: √(2π), √(ln), √n, √x, √α), and ⁿ√γₙ, ⁿ√|cₙ| as `{}^{n}\!\surd`; the large radicals over fractions stay `\sqrt{\left(...\right)}`.

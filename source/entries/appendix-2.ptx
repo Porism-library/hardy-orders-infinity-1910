@@ -186,7 +186,7 @@
             </md>
             which, in the form
             <md>
-                n\,! \sim n^{n+\frac{1}{2}} e^{-n} \sqrt{(2\pi)},
+                n\,! \sim n^{n+\frac{1}{2}} e^{-n} \surd(2\pi),
             </md>
             constitutes <em>Stirling's Theorem</em>. The literature connected with Stirling's Theorem and its extensions to the Gamma-function of a non-integral
             <!-- page 52 (PDF 66) -->
@@ -248,11 +248,11 @@
             </md>
             or, still more accurately,
             <md>
-                \Pi(n) = \int_2^n \frac{dx}{\log x} + O\, \{ne^{-\alpha\sqrt{(ln)}}\},
+                \Pi(n) = \int_2^n \frac{dx}{\log x} + O\, \{ne^{-\alpha\surd(ln)}\},
             </md>
-            where <m>\alpha</m> is a positive constant; but it still remains to be settled whether (as there is some reason to suppose) the last term can be replaced by <m>O(\sqrt{n})</m> or even by
+            where <m>\alpha</m> is a positive constant; but it still remains to be settled whether (as there is some reason to suppose) the last term can be replaced by <m>O(\surd n)</m> or even by
             <md>
-                O\left(\frac{\sqrt{n}}{ln}\right).
+                O\left(\frac{\surd n}{ln}\right).
             </md>
         </p>
         <p>
@@ -268,7 +268,7 @@
         <paragraphs xml:id="appendix-2-paragraphs-integral-function-definition">
             <title>1</title>
             <p>
-                The series <m>\Sigma c_n x^n</m> will converge for all values of <m>x</m> (real or complex), and so define an <term>integral function</term> <m>f(x)</m>, if and only if <m>\sqrt[n]{|c_n|} \to 0</m>, <foreign xml:lang="la">i.e.</foreign> if <m>|c_n| \prec e^{-\Delta n}</m>.
+                The series <m>\Sigma c_n x^n</m> will converge for all values of <m>x</m> (real or complex), and so define an <term>integral function</term> <m>f(x)</m>, if and only if <m>{}^{n}\!\surd{|c_n|} \to 0</m>, <foreign xml:lang="la">i.e.</foreign> if <m>|c_n| \prec e^{-\Delta n}</m>.
             </p>
         </paragraphs>
 
@@ -296,7 +296,7 @@
             <p>
                 If
                 <md>
-                    n^{-\mu-\delta} \prec \sqrt[n]{\gamma_n} \prec n^{-\mu+\delta},
+                    n^{-\mu-\delta} \prec {}^{n}\!\surd{\gamma_n} \prec n^{-\mu+\delta},
                 </md>
                 <foreign xml:lang="la">i.e.</foreign> if
                 <md>
@@ -324,7 +324,7 @@
             <p>
                 Thus for the function
                 <md>
-                    \frac{\sin(\sqrt{x})}{\sqrt{x}} = 1 - \frac{x}{3\,!} + \frac{x^2}{5\,!} - \ldots
+                    \frac{\sin(\surd x)}{\surd x} = 1 - \frac{x}{3\,!} + \frac{x^2}{5\,!} - \ldots
                 </md>
                 we have <m>\lambda = \nu = \frac{1}{2}</m> and <m>\mu = 2</m>, as the reader will easily verify (using Stirling's Theorem to determine <m>\mu</m>).
             </p>
@@ -336,7 +336,7 @@
             <p>
                 More precise results than these have been obtained in many cases. Thus if
                 <md>
-                    \{n\, (ln)^{-\alpha_1} \ldots (l_\nu n)^{-\alpha_\nu+\delta}\}^{-1/\rho} \prec \sqrt[n]{\gamma_n} \prec \{n\, (ln)^{-\alpha_1} \ldots (l_\nu n)^{-\alpha_\nu-\delta}\}^{-1/\rho},
+                    \{n\, (ln)^{-\alpha_1} \ldots (l_\nu n)^{-\alpha_\nu+\delta}\}^{-1/\rho} \prec {}^{n}\!\surd{\gamma_n} \prec \{n\, (ln)^{-\alpha_1} \ldots (l_\nu n)^{-\alpha_\nu-\delta}\}^{-1/\rho},
                 </md>
                 then
                 <md>
@@ -349,7 +349,7 @@
                 As examples of still more accurate, but more special results, we may quote the following:
                 <md>
                     <mrow>\Sigma \frac{x^n}{n^{\alpha n}} \amp\sim \sqrt{\left(\frac{2\pi}{e\alpha}\right)}\, x^{1/2\alpha}\, e^{(\alpha/e) x^{1/\alpha}},</mrow>
-                    <mrow>\Sigma \frac{x^n}{(n\,!)^\alpha} \amp\sim \frac{1}{\sqrt{\alpha}}\, (2\pi)^{(1-\alpha)/2}\, x^{(1-\alpha)/2\alpha}\, e^{\alpha x^{1/\alpha}},</mrow>
+                    <mrow>\Sigma \frac{x^n}{(n\,!)^\alpha} \amp\sim \frac{1}{\surd\alpha}\, (2\pi)^{(1-\alpha)/2}\, x^{(1-\alpha)/2\alpha}\, e^{\alpha x^{1/\alpha}},</mrow>
                     <mrow>\Sigma \frac{x^n}{\Gamma(\alpha n + 1)} \amp\sim (1/\alpha)\, e^{x^{1/\alpha}},</mrow>
                     <mrow>\Sigma e^{-n^p} x^n \amp\sim \sqrt{\left\{\frac{2\pi}{p\, (p-1)}\right\}}\, \left(\frac{\log x}{p}\right)^{\frac{2-p}{2p-2}} e^{(p-1) \left(\frac{\log x}{p}\right)^{p/(p-1)}},</mrow>
                 </md>
