@@ -74,3 +74,10 @@ Nothing.
 13. The chapter's end: I stopped after the integrals on p. 7, immediately before the
     heading "II. Scales of infinity in general." The running head of p. 7 already reads
     SCALES OF INFINITY IN GENERAL. It was left out, as all running heads were.
+
+## Checked against `transcription/conventions.md` (19 December)
+
+This entry was written before the book conventions reached `main`. Checked against them afterwards:
+
+- `\asymplim` renamed to the book macro `\asympbar` (`\mathrel{{\asymp}\mkern-14mu{-}}`, ≍ with a bar laid over it; checked in a xelatex build), used in all 12 places; the macro line in `source/main.ptx` is the book's.
+- Italic e.g., i.e., et seq. changed from `em` to `<foreign xml:lang="la">` (8).

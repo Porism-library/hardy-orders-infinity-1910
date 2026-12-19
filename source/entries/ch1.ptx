@@ -12,10 +12,10 @@
             of a function <m>f(n)</m> of a positive integral variable <m>n</m>, when <m>n</m> is <q>large,</q>
             or of a function <m>f(x)</m> of a continuous variable <m>x</m>, when <m>x</m> is <q>large</q> or
             <q>small</q> or <q>nearly equal to <m>a</m>,</q> are of the greatest importance even in
-            the most elementary stages of mathematical analysis<!-- Original: footnote * on page 1 --><fn>See, for instance, my <pubtitle>Course of pure mathematics</pubtitle>, pp. 168 <em>et seq.</em>, 183 <em>et seq.</em>, 344 <em>et seq.</em>, 350.</fn>.
+            the most elementary stages of mathematical analysis<!-- Original: footnote * on page 1 --><fn>See, for instance, my <pubtitle>Course of pure mathematics</pubtitle>, pp. 168 <foreign xml:lang="la">et seq.</foreign>, 183 <foreign xml:lang="la">et seq.</foreign>, 344 <foreign xml:lang="la">et seq.</foreign>, 350.</fn>.
             The student
             soon learns that as <m>x</m> tends to infinity (<m>x \to \infty</m>) then also <m>x^2 \to \infty</m>, and
-            moreover that <m>x^2</m> tends to infinity <em>more rapidly than <m>x</m></em>, <em>i.e.</em> that the
+            moreover that <m>x^2</m> tends to infinity <em>more rapidly than <m>x</m></em>, <foreign xml:lang="la">i.e.</foreign> that the
             ratio <m>x^2/x</m> tends to infinity as well; and that <m>x^3</m> tends to infinity more
             rapidly than <m>x^2</m>, and so on indefinitely: and it is not long before he
             begins to appreciate the idea of a <q>scale of infinity</q> <m>(x^n)</m> formed by the
@@ -86,7 +86,7 @@
             It may happen, in this case, that <m>f/\phi</m> actually tends to a definite
             limit. If this is so, we shall write
             <md>
-                <mrow>f \asymplim \phi.</mrow>
+                <mrow>f \asympbar \phi.</mrow>
             </md>
         </p>
         <p>
@@ -102,12 +102,12 @@
             the increase of <m>2x^2 + x + 3</m> is <m>x^2</m>.
         </p>
         <p>
-            It usually happens in applications that <m>f/\phi</m> is monotonic (<em>i.e.</em>
+            It usually happens in applications that <m>f/\phi</m> is monotonic (<foreign xml:lang="la">i.e.</foreign>
             steadily increasing or steadily decreasing) as well as <m>f</m> and <m>\phi</m> themselves.
             It is clear that in this case <m>f/\phi</m> must tend to infinity, or zero,
             or to a positive limit: so that one of the three cases indicated above
             <!-- page 3 (PDF 17) -->
-            must occur, and we must have <m>f \succ \phi</m> or <m>f \prec \phi</m> or <m>f \asymplim \phi</m> (not merely
+            must occur, and we must have <m>f \succ \phi</m> or <m>f \prec \phi</m> or <m>f \asympbar \phi</m> (not merely
             <m>f \asymp \phi</m>). We shall see in a moment that this is not true in general.
         </p>
         <p>
@@ -133,7 +133,7 @@
             for <m>x = x_2, x_4, \dots</m>, but assumes for <m>x = x_1, x_3, \dots</m>
             values which increase beyond all limit; and <m>f/\phi</m>,
             where <m>\phi</m> is a function such that <m>\phi_1 \succ \phi \succ \phi_2</m>,
-            as <em>e.g.</em> <m>\phi = \surd(\phi_1\phi_2)</m>, assumes both values which
+            as <foreign xml:lang="la">e.g.</foreign> <m>\phi = \surd(\phi_1\phi_2)</m>, assumes both values which
             increase beyond all limit and values which
             decrease beyond all limit.
         </p>
@@ -207,7 +207,7 @@
             Many other obvious results of the same character might be stated,
             but these seem the most important. The reader will find it instructive
             to state for himself a series of similar theorems involving also the
-            symbols <m>\asymplim</m> and <m>\sim</m>.
+            symbols <m>\asympbar</m> and <m>\sim</m>.
         </p>
     </section>
 
@@ -227,7 +227,7 @@
             It is also convenient to extend our definitions so as to apply to
             <em>negative</em> functions which tend steadily to <m>-\infty</m> or to <m>0</m> or to some other
             limit. In such cases we make no distinction, when using the symbols
-            <m>\succ</m>, <m>\prec</m>, <m>\asymp</m>, <m>\asymplim</m>, between the function and its modulus: thus we write
+            <m>\succ</m>, <m>\prec</m>, <m>\asymp</m>, <m>\asympbar</m>, between the function and its modulus: thus we write
             <m>-x \prec -x^2</m> or <m>-1/x \prec 1</m>, meaning thereby exactly the same as by
             <m>x \prec x^2</m> or <m>1/x \prec 1</m>. But <m>f \sim \phi</m> is of course to be interpreted as a
             statement about the actual functions and not about their moduli.
@@ -245,7 +245,7 @@
             </md>
             meaning by the first formula simply that <m>|1 + \sin x|/x \to 0</m>. This
             kind of use may clearly be extended even to complex functions
-            (<em>e.g.</em> <m>e^{ix} \prec x</m>).
+            (<foreign xml:lang="la">e.g.</foreign> <m>e^{ix} \prec x</m>).
         </p>
         <p>
             Again, we have so far confined our attention to functions of a
@@ -345,7 +345,7 @@
                 <mrow>f \lt \delta\phi\quad (x \gt x_0)</mrow>
             </md>
             means <q>however small <m>\delta</m>, we can find <m>x_0</m> so that <m>f \lt \delta\phi</m> for <m>x \gt x_0</m>,</q>
-            <em>i.e.</em> means the same as <m>f \prec \phi</m>; and <m>\phi \gt \Delta f\ (x \gt x_0)</m> means the same:
+            <foreign xml:lang="la">i.e.</foreign> means the same as <m>f \prec \phi</m>; and <m>\phi \gt \Delta f\ (x \gt x_0)</m> means the same:
             and
             <md>
                 <mrow>(\log x)^\Delta \prec x^\delta</mrow>
@@ -371,17 +371,17 @@
             them <m>P_m(x)</m>, <m>Q_n(x)</m> denote polynomials whose degrees are <m>m</m> and <m>n</m> and whose
             leading coefficients are positive:
             <md>
-                <mrow>P_m(x) \succ Q_n(x)\ (m \gt n),\quad P_m(x) \asymplim Q_n(x)\ (m = n),</mrow>
-                <mrow>P_m(x) \asymplim x^m,\quad P_m(x)/Q_n(x) \asymplim x^{m-n},</mrow>
-                <mrow>\surd(ax^2 + 2bx + c) \asymplim x\ (a \gt 0),\quad \surd(x + a) \sim \surd x,</mrow>
+                <mrow>P_m(x) \succ Q_n(x)\ (m \gt n),\quad P_m(x) \asympbar Q_n(x)\ (m = n),</mrow>
+                <mrow>P_m(x) \asympbar x^m,\quad P_m(x)/Q_n(x) \asympbar x^{m-n},</mrow>
+                <mrow>\surd(ax^2 + 2bx + c) \asympbar x\ (a \gt 0),\quad \surd(x + a) \sim \surd x,</mrow>
                 <mrow>\surd(x + a) - \surd x \sim a/2\surd x,\quad \surd(x + a) - \surd(x) = O(1/\surd x),</mrow>
                 <mrow>e^x \succ x^\Delta,\quad e^{x^2} \succ e^{\Delta x},\quad e^{e^x} \succ e^{x^\Delta},</mrow>
-                <mrow>\log x \prec x^\delta,\quad \log P_m(x) \asymplim \log Q_n(x),\quad \log\log P_m(x) \sim \log\log Q_n(x),</mrow>
+                <mrow>\log x \prec x^\delta,\quad \log P_m(x) \asympbar \log Q_n(x),\quad \log\log P_m(x) \sim \log\log Q_n(x),</mrow>
                 <mrow>x + a\sin x \sim x,\quad x(a + \sin x) \asymp x\ \ (a \gt 1),</mrow>
-                <mrow>e^{a + \sin x} \asymp 1,\quad \cosh x \sim \sinh x \asymplim e^x,</mrow>
+                <mrow>e^{a + \sin x} \asymp 1,\quad \cosh x \sim \sinh x \asympbar e^x,</mrow>
                 <mrow>x^m = O(e^{\delta x}),\quad (\log x)/x = O(x^{\delta - 1}),</mrow>
-                <mrow>1 + \frac{1}{2} + \dots + \frac{1}{n} \succ 1,\quad 1 + \frac{1}{2^2} + \dots + \frac{1}{n^2} \asymplim 1,</mrow>
-                <mrow>1 + \frac{1}{2} + \dots + \frac{1}{n} \sim \log n,\quad 1 + \frac{1}{2} + \dots + \frac{1}{n} - \log n \asymplim 1,</mrow>
+                <mrow>1 + \frac{1}{2} + \dots + \frac{1}{n} \succ 1,\quad 1 + \frac{1}{2^2} + \dots + \frac{1}{n^2} \asympbar 1,</mrow>
+                <mrow>1 + \frac{1}{2} + \dots + \frac{1}{n} \sim \log n,\quad 1 + \frac{1}{2} + \dots + \frac{1}{n} - \log n \asympbar 1,</mrow>
                 <mrow>n! \prec n^n,\quad n! \succ e^{\Delta n},\quad n! = n^{n^{1 + \epsilon}} = n^{n(1 + \epsilon)},</mrow>
                 <mrow>n! \sim n^{n + \frac{1}{2}} e^{-n} \surd(2\pi),\quad n!\,(e/n)^n = (1 + \epsilon)\surd(2\pi n),</mrow>
                 <mrow>\int_1^x \frac{dt}{t} \succ 1,\quad \int_1^x \frac{dt}{t} \sim \log x,\quad \int_2^x \frac{dt}{\log t} \sim \frac{x}{\log x}.</mrow>
