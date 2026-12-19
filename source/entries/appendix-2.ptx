@@ -2,7 +2,464 @@
 <!-- Original: II. A sketch of some applications, with references -->
 <appendix xml:id="appendix-2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>A sketch of some applications, with references</title>
-    <p>
-        Not yet transcribed (printed pages 48-57).
-    </p>
+    <!-- page 48 (PDF 62): the appendix begins below the end of Appendix I -->
+
+    <!-- Original: A. -->
+    <section xml:id="appendix-2-section-convergence-divergence">
+        <title>Convergence and divergence of series and integrals</title>
+
+        <!-- Original: (i) -->
+        <paragraphs xml:id="appendix-2-paragraphs-logarithmic-tests">
+            <title>(i) The logarithmic tests</title>
+            <!-- The footnote below is on the appendix's title in the original ("APPLICATIONS*"); PreTeXt allows none in a title, so it hangs on the first words. -->
+            <p>
+                The series<!-- Original: footnote * on the title --><fn>That is to say of certain regions of mathematical theory in which the notation and the ideas of the <foreign xml:lang="de">Infinitärcalcül</foreign> may be used systematically with a great gain in clearness and simplicity.</fn> <m>\Sigma u_n\, (u_n \geqslant 0)</m> is convergent if
+                <md>
+                    <mrow>\amp u_n \preccurlyeq n^{-1-\alpha}</mrow>
+                    <mrow>\textit{or}\qquad \amp u_n \preccurlyeq (n\,ln \ldots l_{k-1}n)^{-1}\, (l_k n)^{-1-\alpha},</mrow>
+                </md>
+                where <m>\alpha \gt 0</m>, and divergent if
+                <md>
+                    <mrow>\amp u_n \succcurlyeq n^{-1}</mrow>
+                    <mrow>\textit{or}\qquad \amp u_n \succcurlyeq (n\,ln \ldots l_k n)^{-1}.</mrow>
+                </md>
+            </p>
+            <p>
+                The integral <m>\int^\infty f(x)\, dx\ \ (f \geqq 0)</m> is convergent if
+                <md>
+                    <mrow>\amp f \preccurlyeq x^{-1-\alpha}</mrow>
+                    <mrow>\textit{or}\qquad \amp f \preccurlyeq (x\,lx \ldots l_{k-1}x)^{-1}\, (l_k x)^{-1-\alpha},</mrow>
+                </md>
+                where <m>\alpha \gt 0</m>, and divergent if
+                <md>
+                    <mrow>\amp f \preccurlyeq x^{-1}</mrow>
+                    <mrow>\textit{or}\qquad \amp f \succcurlyeq (x\,lx \ldots l_k x)^{-1}.</mrow>
+                </md>
+            </p>
+            <p>
+                The integral <m>\int_0 f(x)\, dx\ (f \geqq 0)</m> is convergent if
+                <md>
+                    <mrow>\amp f \preccurlyeq (1/x)^{1-\alpha}</mrow>
+                    <mrow>\textit{or}\qquad \amp f \preccurlyeq (1/x)\, \{l\, (1/x) \ldots l_{k-1}\, (1/x)\}^{-1}\, \{l_k\, (1/x)\}^{-1-\alpha},</mrow>
+                </md>
+                where <m>\alpha \gt 0</m>, and divergent if
+                <md>
+                    <mrow>\amp f \succcurlyeq 1/x</mrow>
+                    <mrow>\textit{or}\qquad \amp f \succcurlyeq (1/x)\, \{l\, (1/x) \ldots l_k\, (1/x)\}^{-1}.</mrow>
+                </md>
+            </p>
+            <!-- page 49 (PDF 63) -->
+            <p>
+                [The first general statement of the <sq>logarithmic criteria,</sq> so far as series are concerned, appears to have been made by De Morgan: see his <pubtitle>Differential and Integral Calculus</pubtitle>, 1839, p. 326. The essentials of the matter, however, appear in a posthumous memoir of Abel (<pubtitle>Œuvres complètes</pubtitle>, t. 2, p. 200; see also t. 1, p. 399). This memoir appears also to have been first published in 1839. The case of <m>k = 1</m> had been dealt with by Cauchy (<pubtitle>Exercices de Mathématiques</pubtitle>, t. 2, 1827, pp. 221 <foreign xml:lang="la">et seq.</foreign>). Bertrand appears to have arrived at some or all of De Morgan's results independently (see <pubtitle>Liouville's Journal</pubtitle>, t. 7, 1842, p. 37) and the criteria are very commonly attributed to him. The criteria for integrals do not appear to have been stated generally before Riemann, <pubtitle>Inaugural-Dissertation</pubtitle> of 1854 (<pubtitle>Werke</pubtitle>, S. 229).
+            </p>
+            <p>
+                The following references may also be useful:
+            </p>
+            <p>
+                Bonnet, <pubtitle>Liouville's Journal</pubtitle>, t. 8, p. 78.
+            </p>
+            <p>
+                Dini, <pubtitle>Sulle serie a termini positivi</pubtitle> (Pisa, 1867); also in the <pubtitle>Annali dell' Univ. Tosc.</pubtitle>, t. 9, p. 41.
+            </p>
+            <p>
+                Du Bois-Reymond, <pubtitle>Crelle's Journal</pubtitle>, Bd. 76, S. 619.
+            </p>
+            <p>
+                Pringsheim, <pubtitle>Math. Annalen</pubtitle>, Bd. 35, S. 347 and Bd. 37, S. 591; also in the <pubtitle>Encyklopädie der Math. Wiss.</pubtitle>, Bd. 1, Th. 1, S. 77 <foreign xml:lang="la">et seq.</foreign>
+            </p>
+            <p>
+                Hobson, <pubtitle>Theory of functions of a real variable</pubtitle>, p. 406.
+            </p>
+            <p>
+                Bromwich, <pubtitle>Infinite series</pubtitle>, pp. 29, 37.
+            </p>
+            <p>
+                Hardy, <pubtitle>Course of pure mathematics</pubtitle>, pp. 357 <foreign xml:lang="la">et seq.</foreign>
+            </p>
+            <p>
+                Chrystal, <pubtitle>Algebra</pubtitle>, vol. 2, pp. 109 <foreign xml:lang="la">et seq.</foreign>]
+            </p>
+        </paragraphs>
+
+        <!-- Original: (ii) -->
+        <paragraphs xml:id="appendix-2-paragraphs-general-theorems">
+            <title>(ii) General theorems analogous to Du Bois-Reymond's Theorem (II. § 1)<!-- XREF: Chapter II, § 1 (Theorem of Paul du Bois-Reymond) --></title>
+            <p>
+                Given any divergent series <m>\Sigma u_n</m> of positive terms, we can find a function <m>v_n</m> such that <m>v_n \prec u_n</m> and <m>\Sigma v_n</m> is divergent; <foreign xml:lang="la">i.e.</foreign> given any divergent series we can find one more slowly divergent.
+            </p>
+            <p>
+                Given any convergent series <m>\Sigma u_n</m> of positive terms we can find <m>v_n</m> so that <m>v_n \succ u_n</m> and <m>\Sigma v_n</m> is convergent; <foreign xml:lang="la">i.e.</foreign> given any convergent series we can find one more slowly convergent.
+            </p>
+            <p>
+                Given any function <m>\phi(n)</m> tending to infinity, however slowly, we can find a convergent series <m>\Sigma u_n</m> and a divergent series <m>\Sigma v_n</m> such that <m>v_n/u_n = \phi(n)</m>.
+            </p>
+            <p>
+                Given an infinite sequence of series, each converging (diverging) more slowly than its predecessor, we can find a series which converges (diverges) more slowly than any of them.
+            </p>
+            <p>
+                [See Abel and Dini, <foreign xml:lang="la">l.c. supra</foreign>; Hadamard, <pubtitle>Acta Mathematica</pubtitle>, t. 18, p. 319 and t. 27, p. 177; Bromwich, <pubtitle>Infinite series</pubtitle>, p. 40; Littlewood, <pubtitle>Messenger of Mathematics</pubtitle>, vol. 39, p. 191.]
+            </p>
+            <!-- page 50 (PDF 64) -->
+            <p>
+                There is no function <m>\phi(n)</m> such that <m>u_n\phi(n) \succcurlyeq 1</m> is a necessary condition for the divergence of <m>\Sigma u_n</m>, and no function <m>\phi(n)</m> such that <m>\phi(n) \succ 1</m> and <m>u_n\phi(n) \preccurlyeq 1</m> is a necessary condition for the convergence of <m>\Sigma u_n</m>.
+            </p>
+            <p>
+                If <m>u_n</m> is a <em>steadily decreasing</em> function of <m>n</m>, then <m>nu_n \prec 1</m> <em>is</em> a necessary condition for convergence; but there is no function <m>\phi(n)</m> such that <m>\phi(n) \succ 1</m> and <m>n\phi(n)\, u_n \prec 1</m> is a necessary condition.
+            </p>
+            <p>
+                [Pringsheim, <pubtitle>Math. Annalen</pubtitle>, Bd. 35, S. 343 <foreign xml:lang="la">et seq.</foreign>; <foreign xml:lang="la">ibid.</foreign>, Bd. 37, S. 591 <foreign xml:lang="la">et seq.</foreign>]
+            </p>
+            <p>
+                If however <m>nu_n</m> decreases steadily, then <m>n \log nu_n \to 0</m> is a necessary condition; and if <m>n\psi(n)\, u_n</m>, where <m>n\psi(n) \succ 1</m> and <m>\int \dfrac{dn}{n\psi(n)} \succ 1</m>, decreases steadily, then
+                <md>
+                    \left(n\psi(n) \int \frac{dn}{n\psi(n)}\right) u_n \to 0
+                </md>
+                is a necessary condition.
+            </p>
+        </paragraphs>
+
+        <!-- Original: (iii) -->
+        <paragraphs xml:id="appendix-2-paragraphs-special-series">
+            <title>(iii) Special series and integrals possessing peculiarities in respect to the mode of their convergence or divergence</title>
+            <p>
+                For examples of series and integrals which converge or diverge so slowly as not to answer to any of the logarithmic criteria see Du Bois-Reymond, Pringsheim, Borel (<foreign xml:lang="la">l.c. supra</foreign>), and Blumenthal, <pubtitle>Principes de la théorie des fonctions entières d'ordre infini</pubtitle>, ch. 1.
+            </p>
+            <p>
+                In these cases the logarithmic tests are insufficient (<foreign xml:lang="fr">en défaut</foreign>, IV. §§ 2, 5<!-- XREF: Chapter IV, §§ 2 and 5 -->). For examples of series and integrals to which the logarithmic tests are <em>inapplicable</em> (V. §§ 3, 4<!-- XREF: Chapter V, §§ 3 and 4 -->) see the writings just mentioned and also
+            </p>
+            <p>
+                Thomae: <pubtitle>Zeitschrift für Mathematik</pubtitle>, Bd. 23, S. 68.
+            </p>
+            <p>
+                Gilbert: <pubtitle>Bulletin des Sciences Mathématiques</pubtitle>, t. 12, p. 66.
+            </p>
+            <p>
+                Goursat: <pubtitle>Cours d'Analyse</pubtitle>, t. 1, p. 205.
+            </p>
+            <p>
+                Hardy: <pubtitle>Messenger of Mathematics</pubtitle>, vol. 31, p. 1; <foreign xml:lang="la">ibid.</foreign>, vol. 31, p. 177; <foreign xml:lang="la">ibid.</foreign>, vol. 39, p. 28.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: B. -->
+    <section xml:id="appendix-2-section-asymptotic-formulae">
+        <title>Asymptotic formulae for finite series and integrals</title>
+        <p>
+            A closely connected problem is that of the determination of asymptotic formulae for
+            <md>
+                A_n = a_1 + a_2 + \ldots + a_n
+            </md>
+            or for
+            <md>
+                \Phi(x) = \int_a^x \phi(t)\, dt,
+            </md>
+            when the behaviour of <m>a_n</m> or <m>\phi(x)</m> for large values of <m>n</m> or <m>x</m> is known. A good deal can be accomplished in this direction by means of
+            <!-- page 51 (PDF 65) -->
+            (i) the theorem of Cauchy and Stolz, that, if <m>a_n</m> and <m>b_n</m> are positive and <m>a_n \sim Cb_n</m>, then <m>A_n \sim CB_n</m>, (ii) the theorems of <xref ref="ch6"/><!-- Original: "VI." (small capitals) --> and (iii) the theorem of Maclaurin and Cauchy, that
+            <md>
+                \phi(1) + \phi(2) + \ldots + \phi(n) - \int_1^n \phi(x)\, dx,
+            </md>
+            where <m>\phi(x)</m> is a positive and decreasing function of <m>x</m>, tends to a limit as <m>n \to \infty</m>.
+        </p>
+        <p>
+            [For (i) see Cauchy, <pubtitle>Analyse algébrique</pubtitle>, p. 52; Stolz, <pubtitle>Math. Annalen</pubtitle>, Bd. 14, S. 232, or <pubtitle>Allgemeine Arithmetik</pubtitle>, Bd. 1, S. 173; Jensen, <pubtitle>Tidskrift for Mathematik</pubtitle> (5), Bd. 2, S. 81; Bromwich, <pubtitle>Infinite series</pubtitle>, p. 378, and <pubtitle>Proc. Lond. Math. Soc.</pubtitle>, ser. 2, vol. 7, p. 101. Proofs of (iii) will be found in almost any modern treatise on analysis: <foreign xml:lang="la">e.g.</foreign>, Bromwich, <pubtitle>Infinite series</pubtitle>, p. 29; Hardy, <pubtitle>Course of pure mathematics</pubtitle>, p. 305. An important extension to <em>slowly oscillating</em> series has been given recently by Bromwich (<pubtitle>Proc. Lond. Math. Soc.</pubtitle>, ser. 2, vol. 7, p. 327).]
+        </p>
+        <p>
+            Among the most important results which follow from these theorems are
+            <md>
+                <mrow>1^s + 2^s + \ldots + n^s \amp\sim \frac{n^{s+1}}{s+1} \qquad (s \gt -1),</mrow>
+                <mrow>1^s + 2^s + \ldots + n^s - \frac{n^{s+1}}{s+1} \amp\sim \zeta(-s) \qquad (-1 \lt s \lt 0),</mrow>
+                <mrow>1 + \frac{1}{2} + \ldots + \frac{1}{n} - \log n \amp\sim \gamma,</mrow>
+                <mrow>1 + \frac{\alpha . \beta}{1 . \gamma} + \frac{\alpha(\alpha+1)\, \beta(\beta+1)}{1 . 2 . \gamma(\gamma+1)} + \ldots \amp\text{ to } n \text{ terms,}</mrow>
+                <mrow>\amp\sim \frac{\Gamma(\gamma)}{\Gamma(\alpha)\, \Gamma(\beta)}\, \frac{n^{\alpha+\beta-\gamma}}{\alpha+\beta-\gamma} \qquad (\alpha+\beta \gt \gamma),</mrow>
+                <mrow>\textit{or}\qquad \amp\sim \frac{\Gamma(\alpha+\beta)}{\Gamma(\alpha)\, \Gamma(\beta)} \log n \qquad (\alpha+\beta = \gamma).</mrow>
+            </md>
+        </p>
+        <p>
+            In connection with the last result see Bromwich, <pubtitle>Proc. Lond. Math. Soc.</pubtitle>, ser. 2, vol. 7, p. 101; in the earlier formulae <m>\gamma</m> is Euler's constant and <m>\zeta</m> denotes the <sq>Riemann <m>\zeta</m>-function.</sq>
+        </p>
+        <p>
+            The most important of all formulae of this kind is beyond question
+            <md>
+                \log 1 + \log 2 + \ldots + \log n - (n + \tfrac{1}{2}) \log n + n \sim \tfrac{1}{2} \log (2\pi),
+            </md>
+            which, in the form
+            <md>
+                n\,! \sim n^{n+\frac{1}{2}} e^{-n} \sqrt{(2\pi)},
+            </md>
+            constitutes <em>Stirling's Theorem</em>. The literature connected with Stirling's Theorem and its extensions to the Gamma-function of a non-integral
+            <!-- page 52 (PDF 66) -->
+            or complex variable is far too extensive to be summarized here. See <pubtitle>Encykl. der Math. Wiss.</pubtitle>, Bd. II. (2), S. 165 <foreign xml:lang="la">et seq.</foreign>; Bromwich, <pubtitle>Infinite series</pubtitle>, pp. 461 <foreign xml:lang="la">et seq.</foreign>
+        </p>
+        <p>
+            Another formula of the same kind is
+            <md>
+                1^1 2^2 3^3 \ldots n^n \sim A n^{\frac{1}{2}n^2 + \frac{1}{2}n + \frac{1}{12}} e^{-\frac{1}{4}n^2},
+            </md>
+            where <m>A</m> is a constant defined by the equation
+            <md>
+                \log A = \tfrac{1}{12} \log 2\pi + \tfrac{1}{12} \gamma + \frac{1}{2\pi^2} \sum_1^\infty \frac{\log \nu}{\nu^2}.
+            </md>
+        </p>
+        <p>
+            The properties of this constant have been investigated by Kinkelin and Glaisher (Kinkelin, <pubtitle>Crelle's Journal</pubtitle>, Bd. 57, S. 122: Glaisher, <pubtitle>Messenger of Mathematics</pubtitle>, vol. 6, p. 71; vol. 7, p. 43; vol. 23, p. 145; vol. 24, p. 1; <pubtitle>Quarterly Journal of Mathematics</pubtitle>, vol. 26, p. 1: see also Barnes, <foreign xml:lang="la">ibid.</foreign>, vol. 31, pp. 264 <foreign xml:lang="la">et seq.</foreign>).
+        </p>
+        <p>
+            All these results are intimately bound up with the theory of the general <sq>Euler-Maclaurin Sum Formula</sq>
+            <md>
+                \sum_1^n f(n) = \int^n f(x)\, dx + C + \tfrac{1}{2} f(n) + \frac{B_1}{2\,!} f'(n) - \frac{B_2}{4\,!} f'''(n) + \ldots
+            </md>
+            which also possesses an extensive literature (see Schlömilch, <pubtitle>Theorie der Differenzen und Summen</pubtitle>; Boole, <pubtitle>Finite differences</pubtitle>; Markoff, <pubtitle>Differenzenrechnung</pubtitle>; Seliwanoff, <pubtitle>Differenzenrechnung</pubtitle>; <pubtitle>Encykl. der Math. Wiss.</pubtitle>, Bd. I. S. 929 <foreign xml:lang="la">et seq.</foreign>; Bromwich, <pubtitle>Infinite series</pubtitle>, p. 238 and p. 324; Barnes, <pubtitle>Proc. Lond. Math. Soc.</pubtitle>, ser. 2, vol. 3, pp. 253 <foreign xml:lang="la">et seq.</foreign>; where many further references are given).
+        </p>
+        <p>
+            A simple example of the use of the general formula is afforded by the relation
+            <md>
+                \sum_1^n \nu^s - \frac{n^{s+1}}{s+1} - \tfrac{1}{2} n^s - \sum_1 (-1)^{i-1} \binom{s}{2i-1} \frac{B_i}{2i}\, n^{s-2i+1} \sim \zeta(-s).
+            </md>
+        </p>
+        <p>
+            Here <m>s</m> is positive and not integral, and the summation with respect to <m>i</m> is continued until we come to a negative power of <m>n</m>.
+        </p>
+    </section>
+
+    <!-- Original: C. -->
+    <section xml:id="appendix-2-section-prime-numbers">
+        <title>Formulae involving prime numbers only</title>
+        <p>
+            Asymptotic formulae involving functions defined arithmetically, and particularly functions defined by sums of functions of prime numbers only, play a most important part in the analytical theory of numbers. Of these the most important is the formula
+            <md>
+                \Pi(n) \sim \frac{n}{ln},
+            </md>
+            where <m>\Pi(n)</m> denotes the number of prime numbers less than <m>n</m>.
+        </p>
+        <!-- page 53 (PDF 67) -->
+        <p>
+            Similarly it is known that
+            <md>
+                \Sigma\, lp \sim n,\quad \Sigma \frac{lp}{p} \sim ln,\quad \Sigma \frac{1}{p} \sim lln
+            </md>
+            (the summation in each case applying to all primes less than <m>n</m>) while <m>\displaystyle\sum^\infty \frac{1}{p\,lp}</m> is convergent.
+        </p>
+        <p>
+            Many more accurate results have been established by recent writers, particularly Mertens, Hadamard, Von Mangoldt, De la Vallée-Poussin, and Landau; and the theory has to a considerable extent been freed from Riemann's still unproved assumption that all the roots of his Zeta-function have their real part equal to <m>\frac{1}{2}</m>. Thus it has been shown that
+            <md>
+                \Pi(n) = \int_2^n \frac{dx}{\log x} + O\left\{\frac{n}{(ln)^\Delta}\right\},
+            </md>
+            or, still more accurately,
+            <md>
+                \Pi(n) = \int_2^n \frac{dx}{\log x} + O\, \{ne^{-\alpha\sqrt{(ln)}}\},
+            </md>
+            where <m>\alpha</m> is a positive constant; but it still remains to be settled whether (as there is some reason to suppose) the last term can be replaced by <m>O(\sqrt{n})</m> or even by
+            <md>
+                O\left(\frac{\sqrt{n}}{ln}\right).
+            </md>
+        </p>
+        <p>
+            [It would carry us too far to give detailed references to the literature of this exceedingly difficult and fascinating subject. The reader should consult Landau's exhaustive <pubtitle>Handbuch der Lehre von der Verteilung der Primzahlen</pubtitle> (Teubner, 1909).]
+        </p>
+    </section>
+
+    <!-- Original: D. -->
+    <section xml:id="appendix-2-section-integral-functions">
+        <title>The theory of integral functions</title>
+
+        <!-- Original: 1. -->
+        <paragraphs xml:id="appendix-2-paragraphs-integral-function-definition">
+            <title>1</title>
+            <p>
+                The series <m>\Sigma c_n x^n</m> will converge for all values of <m>x</m> (real or complex), and so define an <term>integral function</term> <m>f(x)</m>, if and only if <m>\sqrt[n]{|c_n|} \to 0</m>, <foreign xml:lang="la">i.e.</foreign> if <m>|c_n| \prec e^{-\Delta n}</m>.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 2. -->
+        <paragraphs xml:id="appendix-2-paragraphs-three-indices">
+            <title>2. The three indices of a function of finite order</title>
+            <p>
+                The three most important characters of an integral function <m>f(x)</m> are:
+                <ol marker="(i)">
+                    <li><p><m>\gamma_n = |c_n|</m>, the modulus of the <m>n</m>th coefficient;</p></li>
+                    <li><p><m>\alpha_n = |a_n|</m>, the modulus of the <m>n</m>th (in order of absolute magnitude) zero of <m>f(x)</m>;</p></li>
+                    <li><p><m>M(r)</m>, the maximum of <m>|f(x)|</m> on the circle <m>|x| = r</m>. <m>M(r)</m> is known to be an increasing function of <m>r</m>, and in all cases <m>M(r) \succ r^\Delta</m>.</p></li>
+                </ol>
+            </p>
+            <!-- page 54 (PDF 68) -->
+            <p>
+                A function such that <m>M(r) \prec e^{r^\Delta}</m> is called a <term>function of finite order</term>. We shall confine our remarks to such functions.
+            </p>
+            <p>
+                The principal problem of the theory of integral functions is the determination of the relations between the increases of <m>\alpha_n</m>, <m>1/\gamma_n</m>, and <m>M(r)</m>. Those which subsist between the two latter functions are the simplest: when <m>\alpha_n</m> is taken into account the theory is complicated by the <sq>Picard case of exception</sq><mdash/>the case of functions which (like <m>e^x</m>) have no zeroes, or whose zeroes are scattered abnormally widely over the plane.
+            </p>
+            <p>
+                The nature of the results of the general theory may be gathered from a statement of a few of the simplest of them.
+            </p>
+            <p>
+                If
+                <md>
+                    n^{-\mu-\delta} \prec \sqrt[n]{\gamma_n} \prec n^{-\mu+\delta},
+                </md>
+                <foreign xml:lang="la">i.e.</foreign> if
+                <md>
+                    l(1/\gamma_n) \sim \mu n\, ln,
+                </md>
+                we call <m>\mu</m> the <m>\mu</m>-<term>index</term>. The index may be defined in <em>all</em> cases without any assumption as to the existence of a limit for <m>\{l(1/\gamma_n)/(n\,ln)\}</m>; we confine ourselves to the simplest case.
+            </p>
+            <p>
+                If
+                <md>
+                    n^{(1/\lambda)-\delta} \prec \alpha_n \prec n^{(1/\lambda)+\delta},
+                </md>
+                we call <m>\lambda</m> the <m>\lambda</m>-<term>index</term>; and if
+                <md>
+                    e^{r^{\nu-\delta}} \prec M(r) \prec e^{r^{\nu+\delta}},
+                </md>
+                we call <m>\nu</m> the <m>\nu</m>-<term>index</term>: thus
+                <md>
+                    l\alpha_n \sim (ln)/\lambda,\quad ll\, M(r) \sim \nu\, lr.
+                </md>
+            </p>
+            <p>
+                Then <m>\mu = 1/\nu</m>: and <em>in general</em> <m>\lambda = \nu</m>.
+            </p>
+            <p>
+                Thus for the function
+                <md>
+                    \frac{\sin(\sqrt{x})}{\sqrt{x}} = 1 - \frac{x}{3\,!} + \frac{x^2}{5\,!} - \ldots
+                </md>
+                we have <m>\lambda = \nu = \frac{1}{2}</m> and <m>\mu = 2</m>, as the reader will easily verify (using Stirling's Theorem to determine <m>\mu</m>).
+            </p>
+        </paragraphs>
+
+        <!-- Original: 3. -->
+        <paragraphs xml:id="appendix-2-paragraphs-special-results">
+            <title>3. Special results</title>
+            <p>
+                More precise results than these have been obtained in many cases. Thus if
+                <md>
+                    \{n\, (ln)^{-\alpha_1} \ldots (l_\nu n)^{-\alpha_\nu+\delta}\}^{-1/\rho} \prec \sqrt[n]{\gamma_n} \prec \{n\, (ln)^{-\alpha_1} \ldots (l_\nu n)^{-\alpha_\nu-\delta}\}^{-1/\rho},
+                </md>
+                then
+                <md>
+                    e\, \{r^\rho\, (lr)^{\alpha_1} \ldots (l_\nu r)^{\alpha_\nu-\delta}\} \prec M(r) \prec e\, \{r^\rho\, (lr)^{\alpha_1} \ldots (l_\nu r)^{\alpha_\nu+\delta}\},
+                </md>
+                and conversely.
+            </p>
+            <!-- page 55 (PDF 69) -->
+            <p>
+                As examples of still more accurate, but more special results, we may quote the following:
+                <md>
+                    <mrow>\Sigma \frac{x^n}{n^{\alpha n}} \amp\sim \sqrt{\left(\frac{2\pi}{e\alpha}\right)}\, x^{1/2\alpha}\, e^{(\alpha/e) x^{1/\alpha}},</mrow>
+                    <mrow>\Sigma \frac{x^n}{(n\,!)^\alpha} \amp\sim \frac{1}{\sqrt{\alpha}}\, (2\pi)^{(1-\alpha)/2}\, x^{(1-\alpha)/2\alpha}\, e^{\alpha x^{1/\alpha}},</mrow>
+                    <mrow>\Sigma \frac{x^n}{\Gamma(\alpha n + 1)} \amp\sim (1/\alpha)\, e^{x^{1/\alpha}},</mrow>
+                    <mrow>\Sigma e^{-n^p} x^n \amp\sim \sqrt{\left\{\frac{2\pi}{p\, (p-1)}\right\}}\, \left(\frac{\log x}{p}\right)^{\frac{2-p}{2p-2}} e^{(p-1) \left(\frac{\log x}{p}\right)^{p/(p-1)}},</mrow>
+                </md>
+                where <m>\alpha \gt 0</m> and in the last formula <m>1 \lt p \lt 2</m>, and throughout <m>x \to \infty</m> by positive values.
+            </p>
+            <p>
+                These results may of course be used to give an upper limit for the modulus of the particular function considered when <m>x</m> is not necessarily real, and so for <m>M(r)</m>. Thus in the first case
+                <md>
+                    M(r) \preccurlyeq r^{1/2\alpha}\, e^{(\alpha/e) x^{1/\alpha}}.
+                </md>
+            </p>
+            <p>
+                [The reader who wishes to become familiar with the theory of integral functions should begin by reading Borel's <pubtitle>Leçons sur les fonctions entières</pubtitle>. Some additions will be found in the notes at the end of the same writer's <pubtitle>Leçons sur les fonctions méromorphes</pubtitle>. He should then read two memoirs by E. Lindelöf; a short one in the <pubtitle>Bulletin des Sciences Mathématiques</pubtitle>, t. 27, p. 1, and a long one in the <pubtitle>Acta Societatis Fennicae</pubtitle>, t. 31, p. 1. Some of the results of this last paper were proved independently by Boutroux (<pubtitle>Acta Mathematica</pubtitle>, t. 28, pp. 97 <foreign xml:lang="la">et seq.</foreign>); but M. Boutroux's important memoir is largely occupied by a discussion of some of the most difficult points in the theory.
+            </p>
+            <p>
+                Much of the theory has been developed in a very simple and elementary way by Pringsheim (<pubtitle>Math. Annalen</pubtitle>, Bd. 58, S. 257); and the reader should certainly consult a short note by Le Roy (<pubtitle>Bulletin des Sciences Mathématiques</pubtitle>, t. 24, p. 245). But, after reading the works of Borel and Lindelöf mentioned above, he will be wise to turn to Vivanti's <pubtitle>Teoria delle funzioni analitiche</pubtitle> (German translation by Gutzmer), which contains by far the fullest treatment of the subject yet published, and an exhaustive list of original memoirs.]
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- page 56 (PDF 70) -->
+    <!-- Original: E. -->
+    <section xml:id="appendix-2-section-power-series">
+        <title>Power series with a finite radius of convergence</title>
+        <p>
+            Suppose that <m>a_1 + a_2 + \ldots</m> is a divergent series: for simplicity suppose that <m>a_n</m> is always positive and steadily increases or decreases as <m>n</m> increases. Further suppose <m>e^{-\delta n} \prec a_n \prec e^{\delta n}</m>, so that <m>\Sigma a_n x^n</m> is convergent if <m>0 \leqq x \lt 1</m>. Then a large number of interesting results have been established connecting the increase of <m>a_n</m>, as <m>n \to \infty</m>, and that of <m>f(x) = \Sigma a_n x^n</m> as <m>x \to 1</m>. The fundamental result is:
+        </p>
+        <!-- Original: unnumbered statement in italics, run into the paragraph, PDF 70; called "this theorem" below -->
+        <theorem xml:id="appendix-2-theorem-abelian-power-series">
+            <statement>
+                <p>
+                    if <m>a_n \sim Cb_n</m>, or, more generally, if <m>(a_1 + a_2 + \ldots + a_n) \sim C\, (b_1 + b_2 + \ldots + b_n)</m>, and <m>f(x) = \Sigma a_n x^n</m>, <m>g(x) = \Sigma b_n x^n</m>, then
+                    <md>
+                        f(x) \sim Cg(x).
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            From this theorem it may be deduced that
+            <md>
+                <mrow>\Sigma \frac{x^n}{n^p} \amp\sim \frac{\Gamma(1-p)}{(1-x)^{1-p}} \qquad (p \lt 1),</mrow>
+                <mrow>F(\alpha, \beta, \gamma, x) \amp\sim \frac{\Gamma(\gamma)\, \Gamma(\alpha+\beta-\gamma)}{\Gamma(\alpha)\, \Gamma(\beta)}\, \frac{1}{(1-x)^{\alpha+\beta-\gamma}} \qquad (\alpha+\beta \gt \gamma)</mrow>
+                <mrow>F(\alpha, \beta, \alpha+\beta, x) \amp\sim \frac{\Gamma(\alpha+\beta)}{\Gamma(\alpha)\, \Gamma(\beta)}\, l\left(\frac{1}{1-x}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            Of further results the following is typical: if
+            <md>
+                a_n \sim n^p/n\,ln \ldots l_{m-1}n\, (l_m n)^q \ldots (l_{m+k}n)^{q_k},
+            </md>
+            then
+            <md>
+                <mrow>F(x) \sim \Gamma(p) \bigg/ \bigg\{(1-x)^{p+1}</mrow>
+                <mrow>\qquad \times \frac{1}{1-x}\, l\frac{1}{1-x} \ldots l_{m-1} \frac{1}{1-x} \left(l_m \frac{1}{1-x}\right)^q \ldots \left(l_{m+k} \frac{1}{1-x}\right)^{q_k}\bigg\}</mrow>
+            </md>
+            if <m>p \gt 0</m>, <m>q \neq 1</m>: but
+            <md>
+                F(x) \sim 1 \bigg/ \left\{(1-q) \left(l_m \frac{1}{1-x}\right)^{q-1} \left(l_{m+1} \frac{1}{1-x}\right)^{q_1} \ldots \left(l_{m+k} \frac{1}{1-x}\right)^{q_k}\right\}
+            </md>
+            if <m>p = 0</m>, <m>q \lt 1</m> (if <m>p \lt 0</m> or <m>p = 0</m>, <m>q \gt 1</m>, then <m>\Sigma a_n</m> is convergent).
+        </p>
+        <p>
+            Thus, <foreign xml:lang="la">e.g.</foreign>
+            <md>
+                \Sigma \frac{n^p x^n}{(lx)^q} \sim \Gamma(p+1) \bigg/ \left\{(1-x)^{p+1} \left(l \frac{1}{1-x}\right)^q\right\}.
+            </md>
+        </p>
+        <!-- page 57 (PDF 71) -->
+        <p>
+            As specimens of further results of this character we may quote
+            <md>
+                <mrow>x + x^4 + x^9 + \ldots \amp\sim \tfrac{1}{2} \sqrt{\left(\frac{\pi}{1-x}\right)},</mrow>
+                <mrow>x + x^a + x^{a^2} + \ldots \amp\sim \frac{1}{la}\, l\left(\frac{1}{1-x}\right) \qquad (a \gt 1),</mrow>
+                <mrow>\Sigma a^n x^{n^2} \amp\sim e\left\{\tfrac{1}{4} \frac{(la)^2}{l(1/x)}\right\} \qquad (a \gt 1),</mrow>
+                <mrow>\Sigma e^{n/ln} x^n \amp= e_2\, \{u/(1-x)\} \qquad (u \sim 1).</mrow>
+            </md>
+            Many similar results have been established about series other than power series: thus
+            <md>
+                <mrow>\Sigma \frac{x^n}{n\, (1+x^n)} \amp\sim \tfrac{1}{2}\, l\left(\frac{1}{1-x}\right),</mrow>
+                <mrow>\Sigma \frac{x^n}{1-x^n} \amp\sim \frac{1}{1-x}\, l\left(\frac{1}{1-x}\right).</mrow>
+            </md>
+            As an example of a more precise result we may quote the formula
+            <md>
+                \Sigma \frac{x^n}{1+x^{2n}} = \tfrac{1}{4} \left\{\frac{\pi}{l(1/x)} - 1\right\} + O\, \{(1-x)^\Delta\}.
+            </md>
+        </p>
+        <p>
+            [See
+        </p>
+        <p>
+            Bromwich, <pubtitle>Infinite series</pubtitle>, pp. 131 <foreign xml:lang="la">et seq.</foreign>, 171 <foreign xml:lang="la">et seq.</foreign>;
+        </p>
+        <p>
+            Le Roy, <pubtitle>Bulletin des Sciences Mathématiques</pubtitle>, t. 24, pp. 245 <foreign xml:lang="la">et seq.</foreign>;
+        </p>
+        <p>
+            Lasker, <pubtitle>Phil. Trans. Roy. Soc.</pubtitle>, (A), vol. 196, p. 433;
+        </p>
+        <p>
+            Pringsheim, <pubtitle>Acta Mathematica</pubtitle>, t. 28, p. 1;
+        </p>
+        <p>
+            Barnes, <pubtitle>Proc. Lond. Math. Soc.</pubtitle>, vol. 4, p. 284; <pubtitle>Quarterly Journal</pubtitle>, vol. 37, p. 289;
+        </p>
+        <p>
+            Hardy, <pubtitle>Proc. Lond. Math. Soc.</pubtitle>, vol. 3, p. 381; <foreign xml:lang="la">ibid.</foreign>, vol. 5, p. 197; <foreign xml:lang="la">ibid.</foreign>, vol. 5, p. 342;
+        </p>
+        <p>
+            where further references will be found. These writers also consider the extensions of such results to the field of the complex variable.]
+        </p>
+    </section>
 </appendix>
