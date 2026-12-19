@@ -2,7 +2,333 @@
 <!-- Original: III. Logarithmico-exponential scales -->
 <chapter xml:id="ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Logarithmico-exponential scales</title>
-    <p>
-        Not yet transcribed (printed pages 16-21).
-    </p>
+
+    <!-- page 16 (PDF 30) -->
+    <!-- Original: § 1 -->
+    <section xml:id="ch3-art-1">
+        <title/>
+        <p>
+            The only scales of infinity that are of any practical importance
+            in analysis are those which may be constructed by means of the
+            logarithmic and exponential functions.
+        </p>
+        <p>
+            We have already seen (II. § 3<!-- XREF: chapter II, § 3 -->) that
+            <md>
+                <mrow>e^x \succ x^n</mrow>
+            </md>
+            for any value of <m>n</m> however great.
+            From this it follows that
+            <md>
+                <mrow>\log x \prec x^{1/n}</mrow>
+            </md>
+            for any value of <m>n</m><!-- Original: footnote * on p. 16 --><fn>It was pointed out above (II. § 5<!-- XREF: chapter II, § 5 -->) that <m>\phi \succ \bar{\phi}</m> does not necessarily involve <m>\psi \prec \bar{\psi}</m> (<m>\psi</m>, <m>\bar{\psi}</m> being the functions inverse to <m>\phi</m>, <m>\bar{\phi}</m>). But it does involve <m>\psi \lt \bar{\psi}</m> for sufficiently large values of <m>x</m>, and therefore <m>\psi \preccurlyeq \bar{\psi}</m>. Hence <m>\phi \succ \phi_n</m> (for any <m>n</m>) involves <m>\psi \preccurlyeq \psi_n</m> (for any <m>n</m>) and therefore, if <m>(\psi_n)</m> is a descending scale, as is in this case obvious, <m>\psi \prec \psi_n</m> for any <m>n</m>. For proofs of the relations <m>e^x \succ x^n</m>, <m>\log x \prec x^{1/n}</m>, proceeding on different lines, see my <pubtitle>Course of pure mathematics</pubtitle>, pp. 345, 350.</fn>.
+        </p>
+        <p>
+            It is easy to deduce that
+            <md>
+                <mrow>e^{e^x} \succ e^{x^n},\ e^{e^{e^x}} \succ e^{e^{x^n}},\ \dots,</mrow>
+                <mrow>\log\log x \prec (\log x)^{1/n},\ \log\log\log x \prec (\log\log x)^{1/n},\ \dots .</mrow>
+            </md>
+        </p>
+
+        <!-- page 17 (PDF 31) -->
+        <p>
+            The repeated logarithmic and exponential functions are so
+            important in this subject that it is worth while to adopt a notation for
+            them of a less cumbrous character.
+            We shall write
+            <md>
+                <mrow>l_1x \equiv lx \equiv \log x,\ l_2x \equiv llx,\ l_3x \equiv ll_2x,\ \dots,</mrow>
+                <mrow>e_1x \equiv ex \equiv e^x,\ e_2x \equiv eex,\ e_3x \equiv ee_2x,\ \dots .</mrow>
+            </md>
+        </p>
+        <p>
+            It is easy, with the aid of these functions, to write down any
+            number of ascending scales, each containing only functions whose
+            increase is greater than that of any function in any preceding scale;
+            for example
+            <md>
+                <mrow>x,\ x^2,\ \dots,\ x^n,\ \dots;\quad e^x,\ e^{2x},\ \dots,\ e^{nx},\ \dots;</mrow>
+                <mrow>e^{x^2},\ e^{x^3},\ \dots,\ e^{x^n},\ \dots;\quad e_2x,\ e_3x,\ \dots,\ e_nx,\ \dots .</mrow>
+            </md>
+        </p>
+        <p>
+            In among the functions of these scales we can of course interpolate
+            new functions as freely as we like, using, for instance, such functions as
+            <md>
+                <mrow>x^{\alpha} e^{\beta x^{\gamma} e^{\delta x^{\epsilon}}},</mrow>
+            </md>
+            where <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m>, <m>\epsilon</m>
+            are any positive numbers; and we can of course
+            construct non-enumerable (II. § 1<!-- XREF: chapter II, § 1 -->) as well as enumerable scales.
+            Similarly we can construct any number of descending scales, each
+            composed of functions whose increase is less than that of any functions
+            in any preceding scale: for example
+            <md>
+                <mrow>lx,\ (lx)^{1/2},\ \dots,\ (lx)^{1/n},\ \dots;\quad l_2x,\ l_3x,\ \dots,\ l_nx,\ \dots .</mrow>
+            </md>
+        </p>
+        <p>
+            Two special scales are of particularly fundamental importance; the
+            ascending scale
+            <md>
+                <mrow>(E) \qquad x,\ ex,\ e_2x,\ e_3x,\ \dots,</mrow>
+            </md>
+            and the descending scale
+            <md>
+                <mrow>(L) \qquad x,\ lx,\ l_2x,\ l_3x,\ \dots .</mrow>
+            </md>
+        </p>
+        <p>
+            These scales mark the <em>limits</em> of all logarithmic and exponential
+            scales: it is of course, in virtue of the general theorems of <xref ref="ch2"/>, possible
+            to define functions whose increase is more rapid than that of any <m>e_nx</m>
+            or slower than that of any <m>l_nx</m>; but, as we shall see in a moment,
+            this is <em>not</em> possible if we confine ourselves to functions defined by
+            a finite and explicit formula involving only the ordinary functional
+            symbols of elementary analysis.
+        </p>
+    </section>
+
+    <!-- Original: § 2 -->
+    <section xml:id="ch3-art-2">
+        <title/>
+        <p>
+            We define a <em>logarithmico-exponential function</em> (shortly, an
+            <em><m>L</m>-function</em>) as a real one-valued function defined, for all values of
+            <m>x</m> greater than some definite value, by a finite combination of the
+            ordinary algebraical symbols (viz. <m>+</m>, <m>-</m>, <m>\times</m>, <m>\div</m>, <m>{}^{n}\!\surd</m>) and the functional
+            symbols <m>\log(\dots)</m> and <m>e^{(\dots)}</m>, operating on the variable <m>x</m> and on real
+            constants.
+        </p>
+
+        <!-- page 18 (PDF 32) -->
+        <p>
+            It is to be observed that the result of working out the value of the
+            function, by substituting <m>x</m> in the formula defining it, is to be real at all
+            stages of the work.
+            It is important to exclude such a function
+            <md>
+                <mrow>\tfrac{1}{2}\{e^{\sqrt{(-x^2)}} + e^{-\sqrt{(-x^2)}}\},</mrow>
+            </md>
+            which, with a suitable interpretation of the roots, is equal to <m>\cos x</m>.
+        </p>
+
+        <!-- Original: unnumbered Theorem, p. 18 -->
+        <theorem xml:id="ch3-theorem-l-functions">
+            <statement>
+                <p>
+                    Any <m>L</m>-function is ultimately continuous, of constant
+                    sign, and monotonic, and, as <m>x \to \infty</m>, tends to <m>\infty</m>, or to zero or to some
+                    other definite limit.
+                    Further, if <m>f</m> and <m>\phi</m> are <m>L</m>-functions, one or other
+                    of the relations
+                    <md>
+                        <mrow>f \succ \phi,\ f \asympbar \phi,\ f \prec \phi</mrow>
+                    </md>
+                    holds between them.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            We may classify <m>L</m>-functions as follows, by a method due to
+            Liouville<!-- Original: footnote * on p. 18 --><fn>See my tract <pubtitle>The integration of functions of a single variable</pubtitle> (No. 2 of this series), pp. 5 <foreign>et seq.</foreign>, where references to Liouville's original memoirs are given.</fn>.
+            An <m>L</m>-function is of order zero if it is purely algebraical;
+            of order 1 if the functional symbols <m>l(\dots)</m> and <m>e(\dots)</m> which occur
+            in it bear only on algebraical functions; of order 2 if they bear only
+            on algebraical functions or <m>L</m>-functions of order 1; and so on.
+            Thus
+            <md>
+                <mrow>x^{x^x} = e^{\log x\, e^{x \log x}}</mrow>
+            </md>
+            is of order 3.
+            As the results stated in the theorem are true of
+            algebraical functions, it is sufficient to prove that, if true of
+            <m>L</m>-functions of order <m>n - 1</m>, they are true of <m>L</m>-functions of order <m>n</m>.
+        </p>
+        <p>
+            Let us observe first that if <m>f</m> and <m>\phi</m> are <m>L</m>-functions, so is <m>f/\phi</m>.
+            Hence the last part of the theorem is a mere corollary of the first
+            part.
+            Again, the derivative of an <m>L</m>-function of order <m>n</m> is an
+            <m>L</m>-function of order <m>n</m> (or less).
+            Hence it is enough to prove that, if
+            the results stated are true of <m>L</m>-functions of order <m>n - 1</m>, then an
+            <m>L</m>-function of order <m>n</m> is ultimately continuous and of constant sign,
+            <foreign>i.e.</foreign> that it is continuous and cannot vanish for a series of values of <m>x</m>
+            increasing beyond limit.
+            For, if this is true of any <m>L</m>-function of
+            order <m>n</m>, it is true of the derivative of any such function; and
+            therefore the function itself is ultimately continuous and monotonic.
+        </p>
+        <p>
+            Now any <m>L</m>-function of order <m>n</m> can be expressed in the form
+            <md>
+                <mrow>f_n = A\{e\phi^{(1)}_{n-1},\ e\phi^{(2)}_{n-1},\ \dots,\ e\phi^{(r)}_{n-1},\ l\psi^{(1)}_{n-1},\ \dots\ l\psi^{(s)}_{n-1},\ \chi^{(1)}_{n-1},\ \dots\ \chi^{(t)}_{n-1}\}</mrow>
+                <mrow>\phantom{f_n} = A\{z_1,\ z_2,\ \dots,\ z_q\},</mrow>
+            </md>
+            say, where <m>q = r + s + t</m>, the functions with suffix <m>n - 1</m> are <m>L</m>-functions
+            of order <m>n - 1</m>, and <m>A</m> denotes an algebraical function: and there is
+            therefore an identical relation
+            <md>
+                <mrow>F \equiv M_0 f_n^p + M_1 f_n^{p-1} + \dots + M_p = 0,</mrow>
+            </md>
+            <!-- page 19 (PDF 33) -->
+            where the coefficients are polynomials in <m>z_1</m>, <m>z_2</m>, <m>\dots</m>, <m>z_q</m>.
+            These polynomials are comprised in the class of functions
+            <md>
+                <mrow>M = \Sigma \rho_{n-1} e\sigma_{n-1} (l\tau^{(1)}_{n-1})^{\kappa_1} (l\tau^{(2)}_{n-1})^{\kappa_2} \dots (l\tau^{(h)}_{n-1})^{\kappa_h},</mrow>
+            </md>
+            in which the <m>\kappa</m>'s are positive integers, the number of terms in the
+            summation is finite, and the functions with suffix <m>n - 1</m> are again
+            <m>L</m>-functions of order <m>n - 1</m>.
+            So also are
+            <md>
+                <mrow>\frac{dM_0}{dx},\ \frac{dM_1}{dx},\ \dots,\ \frac{dM_p}{dx},</mrow>
+            </md>
+            and the discriminant of <m>F</m> <foreign>qua</foreign> function of <m>f_n</m>.
+        </p>
+        <p>
+            Let us suppose our conclusions established in so far as relates to
+            functions of the type <m>M</m>.
+            Then it follows by a well known theorem<!-- Original: footnote * on p. 19 --><fn>If <m>F(x, y)</m> is a function of <m>x</m> and <m>y</m> which vanishes for <m>x = a</m>, <m>y = b</m>, and has derivatives <m>\dfrac{\partial F}{\partial x}</m>, <m>\dfrac{\partial F}{\partial y}</m> continuous about <m>(a, b)</m>, and if <m>\dfrac{\partial F}{\partial y}</m> does not vanish for <m>x = a</m>, <m>y = b</m>, then there is a unique continuous function <m>y</m> which is equal to <m>b</m> when <m>x = a</m>, and satisfies the equation <m>F(x, y) = 0</m> identically. See, <foreign>e.g.</foreign>, W. H. Young, <pubtitle>Proc. Lond. Math. Soc.</pubtitle>, vol. 7, pp. 397 <foreign>et seq.</foreign></fn>
+            that <m>f_n</m> is continuous, and, since <m>f_n = 0</m> involves <m>M_p = 0</m>, that <m>f_n</m> also is
+            ultimately of constant sign.
+        </p>
+        <p>
+            Hence it is enough to establish our conclusions for functions of the
+            type <m>M</m>.
+            Let us call
+            <md>
+                <mrow>\kappa_1 + \kappa_2 + \dots + \kappa_h</mrow>
+            </md>
+            the <em>degree</em> of a term of <m>M</m>, and let us suppose that the greatest degree
+            of a term of <m>M</m> is <m>\lambda</m>, and that there are <m>\mu</m> terms of degree <m>\lambda</m>, and that
+            the term printed in the expression of <m>M</m> above is one of them.
+        </p>
+        <p>
+            In the first place it is obvious, from the form of <m>M</m> and the fact
+            that <m>ey</m> and <m>ly</m> are ultimately continuous when <m>y</m> is ultimately
+            continuous and monotonic, that <m>M</m> is ultimately continuous.
+            Again, if <m>M</m> vanishes for values of <m>x</m> surpassing all limit, the same is true of
+            <md>
+                <mrow>M/(\rho_{n-1}\, e\sigma_{n-1}),</mrow>
+            </md>
+            and therefore, by Rolle's theorem<!-- Original: footnote † on p. 19 --><fn>If a function possesses a derivative for all values of its argument, the derivative must have at least one root between any two roots of the function itself.</fn>, of the derivative of the latter
+            function.
+            But the reader will easily verify that when we differentiate,
+            and arrange the terms of the derivative in the same manner as those
+            of <m>M</m>, we obtain a function of the same form as <m>M</m> but containing at
+            most <m>\mu - 1</m> terms of order <m>\lambda</m>.
+            And by repeating this process we clearly
+            arrive ultimately at a function of the form
+            <md>
+                <mrow>N = \Sigma\, \rho_{n-1}\, e\sigma_{n-1},</mrow>
+            </md>
+            <!-- page 20 (PDF 34) -->
+            in which there are no factors of the form <m>l\tau_{n-1}</m>, and which must vanish
+            for a sequence of values of <m>x</m> surpassing all limit.
+            Hence it is
+            sufficient for our purpose to prove that this is impossible.
+        </p>
+        <p>
+            Let the number of terms in <m>N</m> be <m>\varpi</m>.
+            Then
+            <md>
+                <mrow>\frac{d}{dx}\{N/(\rho_{n-1}\, e\sigma_{n-1})\}</mrow>
+            </md>
+            must (for reasons similar to those advanced above) vanish for values
+            of <m>x</m> surpassing all limit.
+            But when we differentiate, and arrange
+            the terms of the derivative in the same manner as those of <m>N</m>, we
+            are left with a function of the same form as <m>N</m>, but containing only
+            <m>\varpi - 1</m> terms.
+            And it is clear that a repetition of this process leads to
+            the conclusion that a function of the type
+            <md>
+                <mrow>\rho_{n-1} e\sigma_{n-1}</mrow>
+            </md>
+            vanishes for values of <m>x</m> surpassing all limit, which is <foreign>ex hypothesi</foreign>
+            untrue.
+            Hence the theorem is established.
+        </p>
+    </section>
+
+    <!-- Original: § 3 -->
+    <section xml:id="ch3-art-3">
+        <title/>
+        <p>
+            The proof just given, it may be observed, does not in any way
+            depend upon the fact that the symbols of algebraical functionality,
+            admitted into the definition of <m>L</m>-functions, are of an <em>explicit</em> character.
+            We might admit such functions as
+            <md>
+                <mrow>e_2 \sqrt{(ly)},</mrow>
+            </md>
+            where <m>y^5 + y - x = 0</m>.
+            But the case contemplated in the definition
+            seems to be the only one of any interest.
+        </p>
+        <p>
+            Another interesting theorem is: <em>if <m>f</m> is any <m>L</m>-function, we can find
+            an integer <m>k</m> such that</em>
+            <md>
+                <mrow>f \prec e_kx;</mrow>
+            </md>
+            <em>and, if <m>f \succ 1</m>, we can find <m>k</m> so that</em>
+            <md>
+                <mrow>f \succ l_kx:</mrow>
+            </md>
+            <em>that is to say, an <m>L</m>-function cannot increase more rapidly than any
+            exponential, or more slowly than any logarithm.</em>
+        </p>
+        <p>
+            More precisely, an <m>L</m>-function of order <m>n</m> cannot satisfy <m>f \succ e_n(x^{\Delta})</m>
+            or <m>1 \prec f \prec (l_nx)^{\delta}</m>.
+            The first part of this result is easily established;
+            the second appears to require a more elaborate proof.
+        </p>
+    </section>
+
+    <!-- Original: § 4 -->
+    <section xml:id="ch3-art-4">
+        <title/>
+        <p>
+            Let <m>f</m> and <m>\phi</m> be any two <m>L</m>-functions which tend to infinity
+            with <m>x</m>, and let <m>\alpha</m> be any positive number.
+            Then one of the three
+            relations
+            <md>
+                <mrow>f \succ \phi^{\alpha},\ f \asympbar \phi^{\alpha},\ f \prec \phi^{\alpha}</mrow>
+            </md>
+            must hold between <m>f</m> and <m>\phi</m>; and the second can hold for at most one
+            <!-- page 21 (PDF 35) -->
+            value of <m>\alpha</m>.
+            If the first holds for any <m>\alpha</m> it holds for any smaller <m>\alpha</m>; and
+            if the last holds for any <m>\alpha</m> it holds for any greater <m>\alpha</m>.
+        </p>
+        <p>
+            Then there are three possibilities.
+            Either the first relation holds
+            for every <m>\alpha</m>; then
+            <md>
+                <mrow>f \succ \phi^{\Delta}.</mrow>
+            </md>
+            Or the third holds for every <m>\alpha</m>; then
+            <md>
+                <mrow>f \prec \phi^{\delta}.</mrow>
+            </md>
+            Or the first holds for some values of <m>\alpha</m> and the third for others; and
+            then there is a value <m>a</m> of <m>\alpha</m> which divides the two classes of values of <m>\alpha</m>,
+            and we may write
+            <md>
+                <mrow>f = \phi^a f_1,</mrow>
+            </md>
+            where <m>\phi^{-\delta} \prec f_1 \prec \phi^{\delta}</m>.
+            We shall find this result very useful in the
+            sequel.
+        </p>
+    </section>
 </chapter>
