@@ -24,12 +24,13 @@ Skill: pdf-to-pretext c704db4. Model: claude-opus-5-5.
 
 Nothing.
 
-## What looks wrong in the original (kept as printed)
+## What looks wrong in the original
 
-- p. 1 (PDF 15), last lines of § 1: "and tbat x/(log x)". The h is broken in the print,
-  so I kept "tbat".
+- p. 1 (PDF 15), last lines of § 1: "and tbat x/(log x)". The h has lost its arch and
+  reads b.  **Decided by the reviewer** (book convention, `transcription/conventions.md`):
+  a damaged letter, not a misprint; corrected to "that".
 - p. 6 (PDF 20), line 5: "in equalities which (like the third above)". There is a clear
-  space between the words, though "inequalities" is meant. Kept.
+  space between the words, though "inequalities" is meant. Kept as printed (reviewer agreed).
 
 ## Judgments for the reviewer
 

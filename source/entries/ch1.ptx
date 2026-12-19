@@ -27,7 +27,7 @@
             possible positive powers of <m>x</m>. He then learns that there are functions
             whose rates of increase cannot be measured by any of the functions of
             this scale: that <m>\log x</m>, for example, tends to infinity more slowly, and <m>e^x</m>
-            more rapidly, than <em>any</em> power of <m>x</m>; and tbat <m>x/(\log x)</m> tends to infinity
+            more rapidly, than <em>any</em> power of <m>x</m>; and that <m>x/(\log x)</m> tends to infinity
             more slowly than <m>x</m>, but more rapidly than any power of <m>x</m> less than
             the first.
         </p>
