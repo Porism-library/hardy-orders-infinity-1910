@@ -83,7 +83,7 @@
 
         <!-- Original: (ii) -->
         <paragraphs xml:id="appendix-2-paragraphs-general-theorems">
-            <title>(ii) General theorems analogous to Du Bois-Reymond's Theorem (II. § 1)<!-- XREF: Chapter II, § 1 (Theorem of Paul du Bois-Reymond) --></title>
+            <title>(ii) General theorems analogous to Du Bois-Reymond's Theorem (<xref ref="ch2-art-1"/>)</title>
             <p>
                 Given any divergent series <m>\Sigma u_n</m> of positive terms, we can find a function <m>v_n</m> such that <m>v_n \prec u_n</m> and <m>\Sigma v_n</m> is divergent; <foreign xml:lang="la">i.e.</foreign> given any divergent series we can find one more slowly divergent.
             </p>
@@ -125,7 +125,7 @@
                 For examples of series and integrals which converge or diverge so slowly as not to answer to any of the logarithmic criteria see Du Bois-Reymond, Pringsheim, Borel (<foreign xml:lang="la">l.c. supra</foreign>), and Blumenthal, <pubtitle>Principes de la théorie des fonctions entières d'ordre infini</pubtitle>, ch. 1.
             </p>
             <p>
-                In these cases the logarithmic tests are insufficient (<foreign xml:lang="fr">en défaut</foreign>, IV. §§ 2, 5<!-- XREF: Chapter IV, §§ 2 and 5 -->). For examples of series and integrals to which the logarithmic tests are <em>inapplicable</em> (V. §§ 3, 4<!-- XREF: Chapter V, §§ 3 and 4 -->) see the writings just mentioned and also
+                In these cases the logarithmic tests are insufficient (<foreign xml:lang="fr">en défaut</foreign>, <xref ref="ch4-art-2, ch4-art-5"/>). For examples of series and integrals to which the logarithmic tests are <em>inapplicable</em> (<xref ref="ch5-art-3, ch5-art-4"/>) see the writings just mentioned and also
             </p>
             <p>
                 Thomae: <pubtitle>Zeitschrift für Mathematik</pubtitle>, Bd. 23, S. 68.
