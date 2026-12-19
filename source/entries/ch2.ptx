@@ -38,7 +38,7 @@
             functions.  We can also, of course, by replacing the integral parameter <m>n</m> by
             a continuous parameter <m>\alpha</m>, define scales containing a non-enumerable
             multiplicity of functions: the simplest is <m>(x^\alpha)</m>, where <m>\alpha</m> is any
-            positive number.  But such scales fill a subordinate <em>rôle</em> in the theory.
+            positive number.  But such scales fill a subordinate <foreign xml:lang="fr">rôle</foreign> in the theory.
         </p>
         <p>
             It is obvious that we can always insert a new term (and therefore, of course, any
@@ -203,7 +203,7 @@
                 f = n^n = e^{n\log n},
             </md>
             or <m>f = (\lambda_n)^n</m>, where <m>\lambda_n</m> is defined as at the end of
-            §&#xa0;<xref ref="ch2-art-2" text="local"/> (i), and each of these functions has an
+            <xref ref="ch2-art-2"/> (i), and each of these functions has an
             increase greater than that of any power of <m>n</m>.  The second method gives
             <md>
                 f(x) = \sum_1^{\infty} \frac{x^n}{1^1 2^2 3^3 \dots n^n}.
@@ -320,7 +320,7 @@
             <m>\phi</m> and <m>\bar{\phi}</m>, then <m>\psi \lt \bar{\psi}</m> for all values of
             <m>x</m> (or all values greater than some definite value).  We have only to remember
             that the graph of <m>\psi</m> may be obtained from that of <m>\phi</m> by looking at
-            the latter from a different point of view (interchanging the <em>rôles</em> of
+            the latter from a different point of view (interchanging the <foreign xml:lang="fr">rôles</foreign> of
             <m>x</m> and <m>y</m>).  But it is not true that <m>\phi \succ \bar{\phi}</m>
             involves <m>\psi \prec \bar{\psi}</m>.  Thus <m>e^x \succ e^x/x</m>.  The function
             inverse to <m>e^x</m> is <m>\log x</m>: the function inverse to <m>e^x/x</m> is
@@ -369,7 +369,7 @@
         </theorem>
         <p>
             The reader will find no difficulty in modifying the argument of
-            §&#xa0;<xref ref="ch2-art-2" text="local"/> (i) so as to establish this proposition.
+            <xref ref="ch2-art-2"/> (i) so as to establish this proposition.
         </p>
     </section>
 
@@ -426,7 +426,7 @@
                 \Phi/\phi_1 \succ \Phi/\phi_2 \succ \dots \succ \Phi/\phi_n \succ \dots \succ 1,
             </md>
             and to construct a function <m>F</m> (as we can in virtue of the theorem of
-            §&#xa0;<xref ref="ch2-art-5" text="local"/>) which tends to infinity more slowly than
+            <xref ref="ch2-art-5"/>) which tends to infinity more slowly than
             any of the functions <m>\Phi/\phi_n</m>.  Then
             <md>
                 f = \Phi/F
@@ -438,7 +438,7 @@
         <p>
             In the first place, we may suppose that <m>\phi_{n+1} > \phi_n</m> for all values of
             <m>x</m> and <m>n</m>: for if this is not so we can modify the definitions of the
-            functions <m>\phi_n</m> as in §&#xa0;<xref ref="ch2-art-2" text="local"/> (i).
+            functions <m>\phi_n</m> as in <xref ref="ch2-art-2"/> (i).
             Similarly we may suppose <m>\psi_{p+1} \lt \psi_p</m> for all values of <m>x</m> and
             <m>p</m>.
         </p>
@@ -580,26 +580,37 @@
             The substance of the following theorems is due in part to Pincherle and in part to
             Du Bois-Reymond<!-- Original: footnote * on page 14 --><fn>Pincherle, <foreign xml:lang="la">l.c.</foreign>; Du Bois-Reymond, <pubtitle>Math. Annalen</pubtitle>, Bd. 8, S. 390 <foreign xml:lang="la">et seq.</foreign></fn>.
         </p>
-        <!-- Original: three numbered italic statements 1.-3., page 14 -->
-        <p>
-            <ol marker="1.">
-                <li>
-                    <em>However rapid the increase of</em> <m>f</m><em>, as compared with that
-                    of</em> <m>\phi</m><em>, we can so choose</em> <m>F</m> <em>that</em>
+        <!-- Original: three numbered italic statements 1.-3., page 14, each a theorem below -->
+        <!-- Original: 1. (italic statement without a heading) -->
+        <theorem xml:id="ch2-theorem-8-1">
+            <statement>
+                <p>
+                    However rapid the increase of <m>f</m>, as compared with that
+                    of <m>\phi</m>, we can so choose <m>F</m> that
                     <m>f \asymp \phi\ \ (F)</m>.
-                </li>
-                <li>
-                    <em>If</em> <m>f - \phi</m> <em>is positive for</em> <m>x > x_0</m><em>, we
-                    can so choose</em> <m>F</m> <em>that</em> <m>f \succ \phi\ \ (F)</m>.
-                </li>
-                <li>
-                    <em>If</em> <m>f - \phi</m> <em>is monotonic and not negative for</em>
-                    <m>x > x_0</m><em>, and</em> <m>f \asymp \phi\ \ (F)</m><em>, however great
-                    be the increase of</em> <m>F</m><em>, then</em> <m>f = \phi</m> <em>from a
-                    certain value of</em> <m>x</m> <em>onwards.</em>
-                </li>
-            </ol>
-        </p>
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: 2. (italic statement without a heading) -->
+        <theorem xml:id="ch2-theorem-8-2">
+            <statement>
+                <p>
+                    If <m>f - \phi</m> is positive for <m>x > x_0</m>, we
+                    can so choose <m>F</m> that <m>f \succ \phi\ \ (F)</m>.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: 3. (italic statement without a heading) -->
+        <theorem xml:id="ch2-theorem-8-3">
+            <statement>
+                <p>
+                    If <m>f - \phi</m> is monotonic and not negative for
+                    <m>x > x_0</m>, and <m>f \asymp \phi\ \ (F)</m>, however great
+                    be the increase of <m>F</m>, then <m>f = \phi</m> from a
+                    certain value of <m>x</m> onwards.
+                </p>
+            </statement>
+        </theorem>
         <p>
             (1) If <m>f \succ \phi</m>, we may regard <m>f</m> as an increasing function of
             <m>\phi</m>, say
@@ -653,7 +664,7 @@
                 <mrow>F = \int^{\phi} \varpi(t)\,dt,</mrow>
                 <mrow>F(f) - F(\phi) = \int_{\phi}^{\phi+\lambda} \varpi\,dt \geqq \int_{\phi}^{\phi+\mu(\phi)} \varpi\,dt > \mu(\phi)\varpi(\phi) \succ 1,</mrow>
             </md>
-            and <m>F(x)</m> fulfils the requirement of theorem 2.  The third theorem is
+            and <m>F(x)</m> fulfils the requirement of <xref ref="ch2-theorem-8-2"/>.  The third theorem is
             obviously a mere corollary of the second.
         </p>
         <!-- Small type in the original: from here to the end of § 8 -->
@@ -661,29 +672,40 @@
             The reader will find it instructive to deduce or prove independently the following
             three theorems, which are closely analogous to those which have just been proved.
         </p>
-        <p>
-            <ol marker="1.">
-                <li>
-                    <em>However great be the increase of</em> <m>f</m> <em>as compared with that
-                    of</em> <m>\phi</m><em>, we can determine an increasing function</em>
-                    <m>F</m> <em>such that</em> <m>F(f) \asymp F(\phi)</m>.
-                </li>
-                <li>
-                    <em>If</em> <m>f - \phi</m> <em>is positive for</em> <m>x > x_0</m><em>, we
-                    can determine an increasing function</em> <m>F</m> <em>such that</em>
+        <!-- Original: 1. (italic statement without a heading) -->
+        <theorem xml:id="ch2-theorem-8-small-1">
+            <statement>
+                <p>
+                    However great be the increase of <m>f</m> as compared with that
+                    of <m>\phi</m>, we can determine an increasing function
+                    <m>F</m> such that <m>F(f) \asymp F(\phi)</m>.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: 2. (italic statement without a heading) -->
+        <theorem xml:id="ch2-theorem-8-small-2">
+            <statement>
+                <p>
+                    If <m>f - \phi</m> is positive for <m>x > x_0</m>, we
+                    can determine an increasing function <m>F</m> such that
                     <m>F(f) \succ F(\phi)</m>.
-                </li>
-                <li>
-                    <em>If</em> <m>f - \phi</m> <em>is monotonic and not negative for</em>
-                    <m>x > x_0</m><em>, and</em> <m>F(f) \asymp F(\phi)</m><em>, however great
-                    the increase of</em> <m>F</m><em>, then</em> <m>f = \phi</m> <em>from a
-                    certain value of</em> <m>x</m> <em>onwards.</em>
-                </li>
-            </ol>
-        </p>
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: 3. (italic statement without a heading) -->
+        <theorem xml:id="ch2-theorem-8-small-3">
+            <statement>
+                <p>
+                    If <m>f - \phi</m> is monotonic and not negative for
+                    <m>x > x_0</m>, and <m>F(f) \asymp F(\phi)</m>, however great
+                    the increase of <m>F</m>, then <m>f = \phi</m> from a
+                    certain value of <m>x</m> onwards.
+                </p>
+            </statement>
+        </theorem>
         <p>
             To these he may add the theorem (analogous to that proved at the end of
-            §&#xa0;<xref ref="ch2-art-7" text="local"/>) that <m>f \succ \phi</m>
+            <xref ref="ch2-art-7"/>) that <m>f \succ \phi</m>
             <em>involves</em> <m>F(f) \succ F(\phi)</m> <em>if</em> <m>\log F(x)/\log x</m>
             <em>is an increasing function</em> (a condition which may for practical purposes be
             replaced by <m>F \succ x</m>).
@@ -699,7 +721,7 @@
         <!-- Small type in the original: (i)-(iii), to the end of § 9 -->
         <p>
             (i) Let <m>f = x^m</m> <m>(m > 1)</m> and <m>\phi = x</m>.  Then, following the
-            argument of §&#xa0;<xref ref="ch2-art-8" text="local"/> (1), we have
+            argument of <xref ref="ch2-art-8"/> (1), we have
             <m>\theta(\phi) = \phi^m</m>.  We may take
             <md>
                 a = e,\quad a_1 = e^m,\quad a_2 = e^{m^2},\quad \dots,\quad a_n = e^{m^n},\quad \dots,
@@ -721,7 +743,7 @@
         <p>
             <!-- page 16 (PDF 30) -->
             (ii) Let <m>f = e^x + e^{-x}</m>, <m>\phi = e^x</m>.  Following the argument of
-            §&#xa0;<xref ref="ch2-art-8" text="local"/> (2), we find
+            <xref ref="ch2-art-8"/> (2), we find
             <md>
                 \lambda = e^{-x} = \bar{\lambda},\quad \mu(\phi) = 1/\phi,
             </md>
@@ -746,7 +768,7 @@
         <title/>
         <p>
             Before leaving this part of our subject, let us observe that all of the substance of
-            §§&#xa0;<xref ref="ch2-art-1" text="local"/><ndash/><xref ref="ch2-art-6" text="local"/>
+            <xref first="ch2-art-1" last="ch2-art-6"/>
             of this section may be extended to the case in which our symbols <m>\succ</m>, etc.,
             are defined by reference to an arbitrary increasing function <m>F</m>.  We leave it
             as an exercise to the reader to effect these extensions.
