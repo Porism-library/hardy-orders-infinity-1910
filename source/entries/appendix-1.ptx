@@ -2,7 +2,97 @@
 <!-- Original: I. General bibliography -->
 <appendix xml:id="appendix-1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>General bibliography</title>
+
+    <!-- page 47 (PDF 61) -->
+    <!-- Author names are set in small capitals in the original (typography). -->
     <p>
-        Not yet transcribed (printed pages 47-48).
+        Du Bois-Reymond's memoirs bearing on the subjects of this tract are:
+        <ul marker="">
+            <li>
+                Sur la grandeur relative des infinis des fonctions
+                (<pubtitle>Annali di Matematica</pubtitle>, Serie 2, t. 4, p. 338).
+            </li>
+            <li>
+                Théorème général concernant la grandeur relative des infinis
+                des fonctions et de leurs derivées
+                (<pubtitle>Crelle's Journal</pubtitle>, Bd. 74, S. 294).
+            </li>
+            <li>
+                Eine neue Theorie der Convergenz und Divergenz von Reihen
+                mit positiven Gliedern. <em>Anhang:</em> Ueber die Tragweite der
+                logarithmischen Kriterien (<pubtitle>Crelle's Journal</pubtitle>, Bd. 76, S. 61).
+            </li>
+            <li>
+                Ueber asymptotische Werthe, infinitäre Approximationen, und
+                infinitäre Auflösung von Gleichungen (<pubtitle>Math. Annalen</pubtitle>, Bd. 8,
+                S. 363). Nachtrag zur vorstehenden Abhandlung
+                (<foreign xml:lang="la">ibid.</foreign>, S. 574).
+            </li>
+            <li>
+                Notiz über infinitäre Gleichheiten (<pubtitle>Math. Annalen</pubtitle>, Bd. 10,
+                S. 576).
+            </li>
+            <li>
+                Ueber die Paradoxen des Infinitärcalcüls (<pubtitle>Math. Annalen</pubtitle>,
+                Bd. 11, S. 149).
+            </li>
+            <li>
+                Notiz über Convergenz von Integralen mit nicht verschwindendem
+                Argument (<pubtitle>Math. Annalen</pubtitle>, Bd. 13, S. 251).
+            </li>
+            <li>
+                Ueber Integration und Differentiation infinitären Relationen
+                (<pubtitle>Math. Annalen</pubtitle>, Bd. 14, S. 498).
+            </li>
+            <li>
+                Ueber den Satz: <m>\lim f'(x) = \lim f(x)/x</m>
+                (<pubtitle>Math. Annalen</pubtitle>, Bd. 16, S. 550).
+            </li>
+        </ul>
+    </p>
+
+    <p>
+        See also
+        <ul marker="">
+            <li>
+                A. Pringsheim: Ueber die sogenannte Grenze und die Grenzgebiete
+                zwischen Convergenz und Divergenz
+                (<pubtitle>Münchener Sitzungsberichte</pubtitle>, Bd. 26, S. 605).
+            </li>
+            <li>
+                <!-- The rule stands for the author's name repeated (A. Pringsheim). -->
+                <mdash/><mdash/> Ueber die Du Bois-Reymond'sche Convergenz-Grenze u.s.w.
+                (<pubtitle>Münchener Sitzungsberichte</pubtitle>, Bd. 27, S. 303).
+            </li>
+            <li>
+                <mdash/><mdash/> Allgemeine Theorie der Convergenz und Divergenz von Reihen
+                mit positiven Gliedern (<pubtitle>Math. Annalen</pubtitle>, Bd. 35, S. 347).
+            </li>
+            <li>
+                <mdash/><mdash/> Zur Theorie der bestimmten Integrale und der unendlichen
+                Reihen (<pubtitle>Math. Annalen</pubtitle>, Bd. 37, S. 591).
+            </li>
+            <li>
+                J. Hadamard: Sur les caractères de convergence des séries à termes
+                positifs et sur les fonctions indéfiniment croissantes
+                (<pubtitle>Acta Mathematica</pubtitle>, t. 18, p. 319 and p. 421).
+            </li>
+            <!-- page 48 (PDF 62) -->
+            <li>
+                S. Pincherle: Alcune osservazioni sugli ordini d' infinito delle funzioni
+                (<pubtitle>Memorie della Accademia delle Scienze di Bologna</pubtitle>, Ser. 4, t. 5,
+                p. 739).
+            </li>
+            <li>
+                E. Borel: <pubtitle>Leçons sur les fonctions entières</pubtitle>, pp. 111<ndash/>122.
+            </li>
+            <li>
+                <!-- The rule stands for the author's name repeated (E. Borel). -->
+                <mdash/><mdash/> <pubtitle>Leçons sur les séries à termes positifs</pubtitle>, pp. 1<ndash/>50.
+            </li>
+            <li>
+                <mdash/><mdash/> <pubtitle>Leçons sur la théorie de la croissance</pubtitle>.
+            </li>
+        </ul>
     </p>
 </appendix>
