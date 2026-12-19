@@ -29,3 +29,9 @@ This entry was written before the book conventions reached `main`. Checked again
 
 - No changes needed.
 - Cross-references, by the reviewer's rule (`conventions.md`): every reference to another chapter's article is now an `xref` to its `xml:id`, and PreTeXt prints its own number for it. Changed here: III. § 2. They resolve once those entries are merged; the full trial merge resolves every one.
+
+## After the AI review (19 December)
+
+Claude and Codex reviewed the entry as first transcribed; these are the fixes from their findings that I checked on the scan.
+
+- PDF 11: "garb iu which" → "garb in which" (broken n).
