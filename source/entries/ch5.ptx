@@ -345,7 +345,8 @@
         <!-- Original: Fig. 5 -->
         <figure xml:id="ch5-figure-5">
             <caption/>
-            <image source="ch5-figure-5" width="49%">
+            <image width="49%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch5-figure-5.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Axes <m>OX</m> (horizontal) and <m>OY</m> (vertical) meeting at <m>O</m>. Two rising straight lines: <m>y = x</m> through <m>O</m>, and above it a steeper line marked <m>y = \phi(x)</m>, which meets the <m>y</m>-axis at <m>P_0</m>, at the height marked <m>\phi(0)</m>. Below <m>P_0</m> on the <m>y</m>-axis is <m>Q_0</m>, at the height marked <m>f(0)</m>.
@@ -357,6 +358,99 @@
                         A general point <m>Q</m> on the arc <m>Q_0Q_1</m>, with <m>P</m> on <m>y = \phi(x)</m> above it and <m>R</m> on <m>y = x</m> to its right, gives the rectangle with opposite corner <m>Q'</m> on the arc <m>Q_1Q_2</m>; in the same way <m>Q'</m>, with <m>P'</m>, gives <m>Q''</m> on the arc <m>Q_2Q_3</m>.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch5-figure-5-diagram">
+                    <diagram dimensions="(792,725)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,792,725)">
+                        <definition>O=(159.5,47.5)</definition>
+                        <definition>P0=(160.5,252.5)</definition>
+                        <definition>Q0=(160,170.2)</definition>
+                        <definition>Pp=(218,331)</definition>
+                        <definition>Qp=(218,207.5)</definition>
+                        <definition>Q1=(297,251.5)</definition>
+                        <definition>R1=(297,170.2)</definition>
+                        <definition>R=(336.5,203.8)</definition>
+                        <definition>R2=(389.5,252)</definition>
+                        <definition>P1=(296.8,445.5)</definition>
+                        <definition>Qd=(336.5,331)</definition>
+                        <definition>Rd=(474.5,327)</definition>
+                        <definition>Pd=(336.5,509)</definition>
+                        <definition>Q2=(390,444.5)</definition>
+                        <definition>Rb=(603.5,443)</definition>
+                        <definition>Qdd=(475.5,507)</definition>
+                        <definition>P2=(389.5,602.5)</definition>
+                        <definition>Q3=(602,600)</definition>
+
+                        <line at="x-axis" endpoints="((157,47.5),(674,46))" thickness="3"/>
+                        <line at="y-axis" endpoints="((159,46),(161.5,713))" thickness="3"/>
+                        <line at="line-y-x" endpoints="(O,(641,474))" thickness="2.5"/>
+                        <spline at="curve-phi" points="(P0,(200,306.8),(250,377.8),(300,451.5),(350,532.2),(400,620.2),(440,694))" stroke="black" thickness="2.5"/>
+                        <polygon at="curve-f" points="((160,172.3),(223,210),(274,240),Q1)" stroke="black" thickness="4"/>
+                        <spline at="curve-f-2" points="(Q1,Qd,Q2)" stroke="black" thickness="3.5"/>
+                        <polygon at="curve-f-3" points="(Q2,Qdd,Q3,(627,644))" stroke="black" thickness="3.5"/>
+
+                        <line at="h-Q0" endpoints="(Q0,R1)" thickness="2.5"/>
+                        <line at="h-Q" endpoints="((209,203.8),R)" thickness="2.5"/>
+                        <line at="h-P0" endpoints="(P0,R2)" thickness="2.5"/>
+                        <line at="h-P" endpoints="(Pp,Rd)" thickness="2.5"/>
+                        <line at="h-P1" endpoints="(P1,Rb)" thickness="2.5"/>
+                        <line at="h-Pd" endpoints="(Pd,Qdd)" thickness="2.5"/>
+                        <line at="h-P2" endpoints="(P2,Q3)" thickness="2.5"/>
+                        <line at="v-Q" endpoints="(Qp,Pp)" thickness="2.5"/>
+                        <line at="v-Q1" endpoints="(R1,P1)" thickness="2.5"/>
+                        <line at="v-R" endpoints="(R,Pd)" thickness="2.5"/>
+                        <line at="v-R2" endpoints="(R2,P2)" thickness="2.5"/>
+                        <line at="v-Qdd" endpoints="(Rd,Qdd)" thickness="2.5"/>
+                        <line at="v-Q3" endpoints="(Rb,Q3)" thickness="2.5"/>
+
+                        <label anchor="(143,703)"><m>\mathrm{Y}</m></label>
+                        <label anchor="(159,30)"><m>\mathrm{O}</m></label>
+                        <label anchor="(664,30)"><m>\mathrm{X}</m></label>
+                        <label anchor="(498,680)"><m>y=\phi(x)</m></label>
+                        <label anchor="(576,365)"><m>y=x</m></label>
+                        <label anchor="(371,615)"><m>\mathrm{P}_2</m></label>
+                        <label anchor="(626,589)"><m>\mathrm{Q}_3</m></label>
+                        <label anchor="(322,520)"><m>\mathrm{P}'</m></label>
+                        <label anchor="(495,495)"><m>\mathrm{Q}''</m></label>
+                        <label anchor="(280,460)"><m>\mathrm{P}_1</m></label>
+                        <label anchor="(413,422)"><m>\mathrm{Q}_2</m></label>
+                        <label anchor="(210,342)"><m>\mathrm{P}</m></label>
+                        <label anchor="(357,312)"><m>\mathrm{Q}'</m></label>
+                        <label anchor="(147,270)"><m>\mathrm{P}_0</m></label>
+                        <label anchor="(97,232)"><m>\phi(0)</m></label>
+                        <label anchor="(316,234)"><m>\mathrm{Q}_1</m></label>
+                        <label anchor="(413,235)"><m>\mathrm{R}_2</m></label>
+                        <label anchor="(97,184)"><m>f(0)</m></label>
+                        <label anchor="(352,188)"><m>\mathrm{R}</m></label>
+                        <label anchor="(226,185)"><m>\mathrm{Q}</m></label>
+                        <label anchor="(140,152)"><m>\mathrm{Q}_0</m></label>
+                        <label anchor="(318,152)"><m>\mathrm{R}_1</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Axes O X and O Y; the lines y equals x and y equals phi of x; and the thick curve Q nought, Q one, Q two, Q three, built from a chain of rectangles between them.">
+                          <annotation ref="x-axis" text="The axis O X."/>
+                          <annotation ref="y-axis" text="The axis O Y, carrying Q nought at height f of nought and P nought at height phi of nought."/>
+                          <annotation ref="line-y-x" text="The line y equals x, through O, R one, R, R two."/>
+                          <annotation ref="curve-phi" text="The curve y equals phi of x, rising from P nought on the y axis through P, P one, P prime and P two."/>
+                          <annotation ref="curve-f" text="The thick arc Q nought Q one, chosen arbitrarily, through the general point Q."/>
+                          <annotation ref="curve-f-2" text="The thick arc Q one Q two, traced by Q prime as Q moves from Q nought to Q one."/>
+                          <annotation ref="curve-f-3" text="The thick arc Q two Q three, traced by Q double prime, continuing beyond Q three."/>
+                          <annotation ref="h-Q0" text="Q nought R one, parallel to O X, from Q nought to R one on y equals x."/>
+                          <annotation ref="h-Q" text="Q R, parallel to O X, from Q to R on y equals x."/>
+                          <annotation ref="h-P0" text="P nought R two, parallel to O X, through Q one to R two on y equals x."/>
+                          <annotation ref="h-P" text="The horizontal from P through Q prime to y equals x."/>
+                          <annotation ref="h-P1" text="The horizontal from P one through Q two to y equals x."/>
+                          <annotation ref="h-Pd" text="The horizontal from P prime to Q double prime."/>
+                          <annotation ref="h-P2" text="The horizontal from P two to Q three."/>
+                          <annotation ref="v-Q" text="Q P, the vertical from Q up to P on y equals phi of x."/>
+                          <annotation ref="v-Q1" text="The vertical through R one, Q one and P one, closing the rectangle Q nought Q one."/>
+                          <annotation ref="v-R" text="The vertical through R, Q prime and P prime, completing the rectangle Q Q prime."/>
+                          <annotation ref="v-R2" text="The vertical through R two, Q two and P two."/>
+                          <annotation ref="v-Qdd" text="The vertical from y equals x up to Q double prime."/>
+                          <annotation ref="v-Q3" text="The vertical from y equals x up to Q three."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <p>

@@ -1,0 +1,15 @@
+figure: ch2-figure-3
+findings:
+  - kind: place
+    severity: minor
+    where: "lower half of psi p, between its crossing with the bottom curve (x ~ 192, y ~ 87) and P_{n,p} (230, 178), most visible near (216, 140)"
+    scan_shows: "psi p rises as one smooth, nearly straight stroke, steepening only very slightly upward, with no bend anywhere."
+    redraw_shows: "a visible kink/wobble: the slope goes 2.26 -> 2.75 -> 2.52 -> 2.93 through the spline points (192.5,87), (216,140), Pnp, Pn1p, so the curve bends at about (216,140) and again at P_{n,p}. Stays inside the scan's line width in the overlay, but the curve looks bent next to the scan's smooth one."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "lower part of psi p+1, near (312, 120) to (329, 160)"
+    scan_shows: "psi p+1 is a smooth, gently curved stroke from its lower end (297, 80) up through P_{n,p+1}."
+    redraw_shows: "a slight S-shaped bend near (312, 120), where the spline's slope changes, so the lower end leans visibly more to the left than the rest of the curve. Within line width in the overlay."
+    confidence: low
+summary: "Every curve, dot, label and crossing in the scan is in the redraw, in the right place, and the annotations are correct (four rising curves; phi_n and phi_{n+1} are the second and third from the bottom). The only differences are small wobbles in the two psi curves, where the scan's strokes are smooth. (Separately, the transcription's own description says 'three roughly parallel curves', but the scan has four.)"
