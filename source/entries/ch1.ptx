@@ -2,7 +2,392 @@
 <!-- Original: I. Introduction -->
 <chapter xml:id="ch1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Introduction</title>
-    <p>
-        Not yet transcribed (printed pages 1-7).
-    </p>
+
+    <!-- page 1 (PDF 15) -->
+    <!-- Original: § 1 -->
+    <section xml:id="ch1-art-1">
+        <title/>
+        <p>
+            The notions of the <sq>order of greatness</sq> or <sq>order of smallness</sq>
+            of a function <m>f(n)</m> of a positive integral variable <m>n</m>, when <m>n</m> is <sq>large,</sq>
+            or of a function <m>f(x)</m> of a continuous variable <m>x</m>, when <m>x</m> is <sq>large</sq> or
+            <sq>small</sq> or <sq>nearly equal to <m>a</m>,</sq> are of the greatest importance even in
+            the most elementary stages of mathematical analysis<!-- Original: footnote * on page 1 --><fn>See, for instance, my <pubtitle>Course of pure mathematics</pubtitle>, pp. 168 <foreign xml:lang="la">et seq.</foreign>, 183 <foreign xml:lang="la">et seq.</foreign>, 344 <foreign xml:lang="la">et seq.</foreign>, 350.</fn>.
+            The student
+            soon learns that as <m>x</m> tends to infinity (<m>x \to \infty</m>) then also <m>x^2 \to \infty</m>, and
+            moreover that <m>x^2</m> tends to infinity <em>more rapidly than <m>x</m></em>, <foreign xml:lang="la">i.e.</foreign> that the
+            ratio <m>x^2/x</m> tends to infinity as well; and that <m>x^3</m> tends to infinity more
+            rapidly than <m>x^2</m>, and so on indefinitely: and it is not long before he
+            begins to appreciate the idea of a <sq>scale of infinity</sq> <m>(x^n)</m> formed by the
+            functions <m>x, x^2, x^3, \dots, x^n, \dots</m>. This scale he may supplement and to
+            some extent complete by the interpolation of fractional powers of <m>x</m>,
+            and, when he is familiar with the elements of the theory of the
+            logarithmic and exponential functions, of irrational powers: and so he
+            obtains a scale <m>(x^\alpha)</m>, where <m>\alpha</m> is any positive number, formed by all
+            possible positive powers of <m>x</m>. He then learns that there are functions
+            whose rates of increase cannot be measured by any of the functions of
+            this scale: that <m>\log x</m>, for example, tends to infinity more slowly, and <m>e^x</m>
+            more rapidly, than <em>any</em> power of <m>x</m>; and that <m>x/(\log x)</m> tends to infinity
+            more slowly than <m>x</m>, but more rapidly than any power of <m>x</m> less than
+            the first.
+        </p>
+        <p>
+            As we proceed further in analysis, and come into contact with its
+            most modern developments, such as the theory of Fourier's series,
+            the theory of integral functions, or the theory of singular points of
+            analytic functions, the importance of these ideas becomes greater and
+            <!-- page 2 (PDF 16) -->
+            greater. It is the systematic study of them, the investigation of
+            general theorems concerning them and ready methods of handling
+            them, that is the subject of Paul du Bois-Reymond's <foreign xml:lang="de">Infinitärcalcül</foreign>
+            or <sq>calculus of infinities.</sq>
+        </p>
+    </section>
+
+    <!-- Original: § 2 -->
+    <section xml:id="ch1-art-2">
+        <title/>
+        <p>
+            The notion of the <sq>order</sq> or the <sq>rate of increase</sq> of a function
+            is essentially a relative one. If we wish to say that <sq>the rate of
+            increase of <m>f(x)</m> is so and so</sq> all we can say is that it is greater than,
+            equal to, or less than that of some other function <m>\phi(x)</m>.
+        </p>
+        <p>
+            Let us suppose that <m>f</m> and <m>\phi</m> are two functions of the continuous
+            variable <m>x</m>, defined for all values of <m>x</m> greater than a given value <m>x_0</m>.
+            Let us suppose further that <m>f</m> and <m>\phi</m> are positive, continuous, and
+            steadily increasing functions which tend to infinity with <m>x</m>; and let us
+            consider the ratio <m>f/\phi</m>. We must distinguish four cases:
+        </p>
+        <p>
+            (i) If <m>f/\phi \to \infty</m> with <m>x</m>, we shall say that the rate of increase, or
+            simply the <term>increase</term>, of <m>f</m> is greater than that of <m>\phi</m>, and shall write
+            <md>
+                <mrow>f \succ \phi.</mrow>
+            </md>
+        </p>
+        <p>
+            (ii) If <m>f/\phi \to 0</m>, we shall say that the increase of <m>f</m> is less than that
+            of <m>\phi</m>, and write
+            <md>
+                <mrow>f \prec \phi.</mrow>
+            </md>
+        </p>
+        <p>
+            (iii) If <m>f/\phi</m> remains, for all values of <m>x</m> however large, between two
+            fixed positive numbers <m>\delta</m>, <m>\Delta</m>, so that <m>0 \lt \delta \lt f/\phi \lt \Delta</m>, we shall say that
+            the increase of <m>f</m> is equal to that of <m>\phi</m>, and write
+            <md>
+                <mrow>f \asymp \phi.</mrow>
+            </md>
+        </p>
+        <p>
+            It may happen, in this case, that <m>f/\phi</m> actually tends to a definite
+            limit. If this is so, we shall write
+            <md>
+                <mrow>f \asympbar \phi.</mrow>
+            </md>
+        </p>
+        <p>
+            Finally, if this limit is <em>unity</em>, we shall write
+            <md>
+                <mrow>f \sim \phi.</mrow>
+            </md>
+        </p>
+        <p>
+            When we can compare the increase of <m>f</m> with that of some standard
+            function <m>\phi</m> by means of a relation of the type <m>f \asymp \phi</m>, we shall say that
+            <m>\phi</m> <em>measures</em>, or simply <em>is</em>, the increase of <m>f</m>. Thus we shall say that
+            the increase of <m>2x^2 + x + 3</m> is <m>x^2</m>.
+        </p>
+        <p>
+            It usually happens in applications that <m>f/\phi</m> is monotonic (<foreign xml:lang="la">i.e.</foreign>
+            steadily increasing or steadily decreasing) as well as <m>f</m> and <m>\phi</m> themselves.
+            It is clear that in this case <m>f/\phi</m> must tend to infinity, or zero,
+            or to a positive limit: so that one of the three cases indicated above
+            <!-- page 3 (PDF 17) -->
+            must occur, and we must have <m>f \succ \phi</m> or <m>f \prec \phi</m> or <m>f \asympbar \phi</m> (not merely
+            <m>f \asymp \phi</m>). We shall see in a moment that this is not true in general.
+        </p>
+        <p>
+            (iv) It may happen that <m>f/\phi</m> neither tends to infinity nor to zero,
+            nor remains between fixed positive limits.
+        </p>
+        <!-- Small type in the original: from "Suppose, for example" to the end of § 2 ("Later on …"), with Fig. 1 beside it -->
+        <p>
+            Suppose, for example, that <m>\phi_1</m>, <m>\phi_2</m> are two continuous and increasing
+            functions such that <m>\phi_1 \succ \phi_2</m>. A glance at the
+            figure (<xref ref="ch1-figure-1"/>) will probably show with sufficient
+            clearness how we can construct, by means of a
+            <sq>staircase</sq> of straight or curved lines, running
+            backwards and forwards between the graphs of
+            <m>\phi_1</m> and <m>\phi_2</m>, the graph of a steadily increasing
+            function <m>f</m> such that <m>f = \phi_1</m> for <m>x = x_1, x_3, \dots</m> and
+            <m>f = \phi_2</m> for <m>x = x_2, x_4, \dots</m>. Then <m>f/\phi_1 = 1</m> for
+            <md>
+                <mrow>x = x_1, x_3, \dots,</mrow>
+            </md>
+            but assumes for <m>x = x_2, x_4, \dots</m> values which
+            decrease beyond all limit; while <m>f/\phi_2 = 1</m>
+            for <m>x = x_2, x_4, \dots</m>, but assumes for <m>x = x_1, x_3, \dots</m>
+            values which increase beyond all limit; and <m>f/\phi</m>,
+            where <m>\phi</m> is a function such that <m>\phi_1 \succ \phi \succ \phi_2</m>,
+            as <foreign xml:lang="la">e.g.</foreign> <m>\phi = \surd(\phi_1\phi_2)</m>, assumes both values which
+            increase beyond all limit and values which
+            decrease beyond all limit.
+        </p>
+        <!-- Original: Fig. 1 -->
+        <figure xml:id="ch1-figure-1">
+            <caption/>
+            <image source="ch1-figure-1" width="35%">
+                <description>
+                    <p>
+                        Axes OX and OY. Two increasing curves rise from left to right, the upper
+                        labelled phi 1 and the lower phi 2, the upper growing faster.
+                        A broken line labelled f climbs between them like a staircase and never
+                        falls: from P1 on phi 1 above x1 it rises gently to P2 on phi 2 above x2,
+                        steeply to P3 on phi 1 above x3, gently to P4 on phi 2 above x4, and
+                        steeply again beyond. Vertical lines join
+                        x1, x2, x3 and x4 on the axis OX to the curves.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Later on (<xref ref="ch5-art-3"/>) we shall meet with cases of this kind in which the
+            functions are defined by explicit analytical formulae.
+        </p>
+        <!-- End of small type -->
+    </section>
+
+    <!-- Original: § 3 -->
+    <section xml:id="ch1-art-3">
+        <title/>
+        <p>
+            If a positive constant <m>\delta</m> can be found such that <m>f \gt \delta\phi</m> for all
+            sufficiently large values of <m>x</m>, we shall write
+            <md>
+                <mrow>f \succcurlyeq \phi;</mrow>
+            </md>
+            and if a positive constant <m>\Delta</m> can be found such that <m>f \lt \Delta\phi</m> for all
+            sufficiently large values of <m>x</m>, we shall write
+            <md>
+                <mrow>f \preccurlyeq \phi.</mrow>
+            </md>
+            If <m>f \succcurlyeq \phi</m> and <m>f \preccurlyeq \phi</m>, then <m>f \asymp \phi</m>.
+        </p>
+        <p>
+            It is however important to observe (i) that <m>f \succcurlyeq \phi</m> is not logically
+            equivalent to the negation of <m>f \prec \phi</m><!-- Original: footnote * on page 3 --><fn>The relations <m>f \succcurlyeq \phi</m>, <m>f \prec \phi</m> are mutually exclusive but not exhaustive: <m>f \succcurlyeq \phi</m>
+            implies the negation of <m>f \prec \phi</m>, but the converse is not true.</fn> and (ii) that it is not logically
+            equivalent to the alternative <sq><m>f \succ \phi</m> <em>or</em> <m>f \asymp \phi</m>.</sq> Thus, in the example
+            discussed at the end of <xref ref="ch1-art-2"/>, <m>\phi_1 \succcurlyeq f \succcurlyeq \phi_2</m>, but no one of the relations
+            <m>\phi_1 \succ f</m>, etc. holds. If however we know that one of the relations
+            <m>f \succ \phi</m>, <m>f \asymp \phi</m>, <m>f \prec \phi</m> <em>must</em> hold, then these various assertions <em>are</em>
+            logically equivalent.
+        </p>
+        <!-- page 4 (PDF 18) -->
+        <p>
+            The reader will be able to prove without difficulty that the symbols
+            <m>\succ</m>, <m>\asymp</m>, <m>\prec</m> satisfy the following theorems.
+            <md>
+                <mrow>\amp \text{If } f \succ \phi,\ \phi \succcurlyeq \psi,\ \text{ then } f \succ \psi.</mrow>
+                <mrow>\amp \text{If } f \succcurlyeq \phi,\ \phi \succ \psi,\ \text{ then } f \succ \psi.</mrow>
+                <mrow>\amp \text{If } f \succcurlyeq \phi,\ \phi \succcurlyeq \psi,\ \text{ then } f \succcurlyeq \psi.</mrow>
+                <mrow>\amp \text{If } f \asymp \phi,\ \phi \asymp \psi,\ \text{ then } f \asymp \psi.</mrow>
+                <mrow>\amp \text{If } f \succcurlyeq \phi,\ \text{ then } f + \phi \asymp f.</mrow>
+                <mrow>\amp \text{If } f \succ \phi,\ \text{ then } f - \phi \asymp f.</mrow>
+                <mrow>\amp \text{If } f \succ \phi,\ f_1 \succ \phi_1,\ \text{ then } f + f_1 \succ \phi + \phi_1.</mrow>
+                <mrow>\amp \text{If } f \succ \phi,\ f_1 \asymp \phi_1,\ \text{ then } f + f_1 \succcurlyeq \phi + \phi_1.</mrow>
+                <mrow>\amp \text{If } f \asymp \phi,\ f_1 \asymp \phi_1,\ \text{ then } f + f_1 \asymp \phi + \phi_1.</mrow>
+                <mrow>\amp \text{If } f \succ \phi,\ f_1 \succcurlyeq \phi_1,\ \text{ then } ff_1 \succ \phi\phi_1.</mrow>
+                <mrow>\amp \text{If } f \asymp \phi,\ f_1 \asymp \phi_1,\ \text{ then } ff_1 \asymp \phi\phi_1.</mrow>
+            </md>
+        </p>
+        <p>
+            Many other obvious results of the same character might be stated,
+            but these seem the most important. The reader will find it instructive
+            to state for himself a series of similar theorems involving also the
+            symbols <m>\asympbar</m> and <m>\sim</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 4 -->
+    <section xml:id="ch1-art-4">
+        <title/>
+        <p>
+            So far we have supposed that the functions considered all tend
+            to infinity with <m>x</m>. There is nothing to prevent us from including also
+            the case in which <m>f</m> or <m>\phi</m> tends steadily to zero, or to a limit other than
+            zero. Thus we may write <m>x \succ 1</m>, or <m>x \succ 1/x</m>, or <m>1/x \succ 1/x^2</m>. Bearing
+            this in mind the reader should frame a series of theorems similar to
+            those of <xref ref="ch1-art-3"/> but having reference to <em>quotients</em> instead of to sums or
+            products.
+        </p>
+        <p>
+            It is also convenient to extend our definitions so as to apply to
+            <em>negative</em> functions which tend steadily to <m>-\infty</m> or to <m>0</m> or to some other
+            limit. In such cases we make no distinction, when using the symbols
+            <m>\succ</m>, <m>\prec</m>, <m>\asymp</m>, <m>\asympbar</m>, between the function and its modulus: thus we write
+            <m>-x \prec -x^2</m> or <m>-1/x \prec 1</m>, meaning thereby exactly the same as by
+            <m>x \prec x^2</m> or <m>1/x \prec 1</m>. But <m>f \sim \phi</m> is of course to be interpreted as a
+            statement about the actual functions and not about their moduli.
+        </p>
+        <p>
+            It will be well to state at this point, once for all, that all functions
+            referred to in this tract, from here onwards, are to be understood,
+            unless the contrary is expressly stated or obviously implied, to be
+            positive, continuous, and monotonic, increasing of course if they tend
+            to <m>\infty</m>, and decreasing if they tend to <m>0</m>. But it is sometimes con<!-- page 5 (PDF 19) -->venient
+            to use our symbols even when this is not true of all the
+            functions concerned; to write, for example,
+            <md>
+                <mrow>1 + \sin x \prec x,\quad x^2 \succ x\sin x,</mrow>
+            </md>
+            meaning by the first formula simply that <m>|1 + \sin x|/x \to 0</m>. This
+            kind of use may clearly be extended even to complex functions
+            (<foreign xml:lang="la">e.g.</foreign> <m>e^{ix} \prec x</m>).
+        </p>
+        <p>
+            Again, we have so far confined our attention to functions of a
+            continuous variable <m>x</m> which tends to <m>+\infty</m>. This case includes that
+            which is perhaps even more important in applications, that of functions
+            of the positive integral variable <m>n</m>: we have only to disregard values of
+            <m>x</m> other than integral values. Thus <m>n! \succ n^2</m>, <m>-1/n \prec n</m>.
+        </p>
+        <p>
+            Finally, by putting <m>x = -y</m>, <m>x = 1/y</m>, or <m>x = 1/(y - a)</m>, we are led to
+            consider functions of a continuous variable <m>y</m> which tends to <m>-\infty</m> or <m>0</m>
+            or <m>a</m>: the reader will find no difficulty in extending the considerations
+            which precede to cases such as these.
+        </p>
+        <p>
+            In what follows we shall generally state and prove our theorems
+            only for the case with which we started, that of indefinitely increasing
+            functions of an indefinitely increasing continuous variable, and shall
+            leave to the reader the task of formulating the corresponding theorems
+            for the other cases. We shall in fact always adopt this course, except
+            on the rare occasions when there is some essential difference between
+            different cases.
+        </p>
+    </section>
+
+    <!-- Original: § 5 -->
+    <section xml:id="ch1-art-5">
+        <title/>
+        <p>
+            There are some other symbols which we shall sometimes find it
+            convenient to use in special senses.
+        </p>
+        <p>
+            By
+            <md>
+                <mrow>O(\phi)</mrow>
+            </md>
+            we shall denote a function <m>f</m>, otherwise unspecified, but such that
+            <md>
+                <mrow>|f| \lt K\phi,</mrow>
+            </md>
+            where <m>K</m> is a positive constant, and <m>\phi</m> a positive function of <m>x</m>: this
+            notation is due to Landau. Thus
+            <md>
+                <mrow>x + 1 = O(x),\quad x = O(x^2),\quad \sin x = O(1).</mrow>
+            </md>
+        </p>
+        <p>
+            We shall follow Borel in using the same letter <m>K</m> in a whole series
+            of inequalities to denote a positive constant, not necessarily the same
+            in all inequalities where it occurs. Thus
+            <md>
+                <mrow>\sin x \lt K,\quad 2x + 1 \lt Kx,\quad x^m \lt Ke^x.</mrow>
+            </md>
+            If we use <m>K</m> thus in any finite number of inequalities which (like the
+            first two above) do not involve any variables other than <m>x</m>, or whatever
+            other variable we are primarily considering, then all the values of <m>K</m> lie
+            <!-- page 6 (PDF 20) -->
+            between certain absolutely fixed limits <m>K_1</m> and <m>K_2</m> (thus <m>K_1</m> might be
+            <m>10^{-10}</m> and <m>K_2</m> be <m>10^{10}</m>). In this case all the <m>K</m>'s satisfy <m>0 \lt K_1 \lt K \lt K_2</m>,
+            and every relation <m>f \lt K\phi</m> might be replaced by <m>f \lt K_2\phi</m>, and every
+            relation <m>f \gt K\phi</m> by <m>f \gt K_1\phi</m>. But we shall also have occasion to use <m>K</m>
+            in equalities which (like the third above) involve a parameter (here <m>m</m>).
+            In this case <m>K</m>, though independent of <m>x</m>, is a function of <m>m</m>. Suppose
+            that <m>\alpha</m>, <m>\beta</m>, <m>\dots</m> are all the parameters which occur in this way in this
+            tract. Then if we give any special system of values to <m>\alpha</m>, <m>\beta</m>, <m>\dots</m>, we
+            can determine <m>K_1</m>, <m>K_2</m> as above. Thus all our <m>K</m>'s satisfy
+            <md>
+                <mrow>0 \lt K_1(\alpha, \beta, \dots) \lt K \lt K_2(\alpha, \beta, \dots),</mrow>
+            </md>
+            where <m>K_1</m>, <m>K_2</m> are positive functions of <m>\alpha</m>, <m>\beta</m>, <m>\dots</m> defined for any permissible
+            set of values of those parameters. But <m>K_1</m> has zero for its
+            lower limit; by choosing <m>\alpha</m>, <m>\beta</m>, <m>\dots</m> appropriately we can make <m>K_1</m> as
+            small as we please<mdash/>and, of course, <m>K_2</m> as large as we please<!-- Original: footnote * on page 6 --><fn>I am indebted to Mr Littlewood for the substance of these remarks.</fn>.
+        </p>
+        <p>
+            It is clear that the three assertions
+            <md>
+                <mrow>f = O(\phi),\quad |f| \lt K\phi,\quad f \preccurlyeq \phi</mrow>
+            </md>
+            are precisely equivalent to one another.
+        </p>
+        <p>
+            When a function <m>f</m> possesses any property for all values of <m>x</m> greater
+            than some definite value (this value of course depending on the nature
+            of the particular property) we shall say that <m>f</m> possesses the property
+            for <m>x \gt x_0</m>. Thus
+            <md>
+                <mrow>x \gt 100\ \ (x \gt x_0),\quad e^x \gt 100x^2\ \ (x \gt x_0).</mrow>
+            </md>
+        </p>
+        <p>
+            We shall use <m>\delta</m> to denote an arbitrarily small but fixed positive
+            number, and <m>\Delta</m> to denote an arbitrarily great but likewise fixed positive
+            number. Thus
+            <md>
+                <mrow>f \lt \delta\phi\quad (x \gt x_0)</mrow>
+            </md>
+            means <sq>however small <m>\delta</m>, we can find <m>x_0</m> so that <m>f \lt \delta\phi</m> for <m>x \gt x_0</m>,</sq>
+            <foreign xml:lang="la">i.e.</foreign> means the same as <m>f \prec \phi</m>; and <m>\phi \gt \Delta f\ (x \gt x_0)</m> means the same:
+            and
+            <md>
+                <mrow>(\log x)^\Delta \prec x^\delta</mrow>
+            </md>
+            means <sq>any power of <m>\log x</m>, however great, tends to infinity more
+            slowly than any positive power of <m>x</m>, however small.</sq>
+        </p>
+        <p>
+            Finally, we denote by <m>\epsilon</m> a function (of a variable or variables
+            indicated by the context or by a suffix) whose limit is zero when the
+            variable or variables are made to tend to infinity or to their limits
+            in the way we happen to be considering. Thus
+            <md>
+                <mrow>f = \phi(1 + \epsilon),\ f \sim \phi</mrow>
+            </md>
+            are equivalent to one another.
+        </p>
+        <!-- page 7 (PDF 21) -->
+        <!-- Small type in the original: from here to the end of the chapter -->
+        <p>
+            In order to become familiar with the use of the symbols defined in the
+            preceding sections the reader is advised to verify the following relations; in
+            them <m>P_m(x)</m>, <m>Q_n(x)</m> denote polynomials whose degrees are <m>m</m> and <m>n</m> and whose
+            leading coefficients are positive:
+            <md>
+                <mrow>P_m(x) \succ Q_n(x)\ (m \gt n),\quad P_m(x) \asympbar Q_n(x)\ (m = n),</mrow>
+                <mrow>P_m(x) \asympbar x^m,\quad P_m(x)/Q_n(x) \asympbar x^{m-n},</mrow>
+                <mrow>\surd(ax^2 + 2bx + c) \asympbar x\ (a \gt 0),\quad \surd(x + a) \sim \surd x,</mrow>
+                <mrow>\surd(x + a) - \surd x \sim a/2\surd x,\quad \surd(x + a) - \surd(x) = O(1/\surd x),</mrow>
+                <mrow>e^x \succ x^\Delta,\quad e^{x^2} \succ e^{\Delta x},\quad e^{e^x} \succ e^{x^\Delta},</mrow>
+                <mrow>\log x \prec x^\delta,\quad \log P_m(x) \asympbar \log Q_n(x),\quad \log\log P_m(x) \sim \log\log Q_n(x),</mrow>
+                <mrow>x + a\sin x \sim x,\quad x(a + \sin x) \asymp x\ \ (a \gt 1),</mrow>
+                <mrow>e^{a + \sin x} \asymp 1,\quad \cosh x \sim \sinh x \asympbar e^x,</mrow>
+                <mrow>x^m = O(e^{\delta x}),\quad (\log x)/x = O(x^{\delta - 1}),</mrow>
+                <mrow>1 + \frac{1}{2} + \dots + \frac{1}{n} \succ 1,\quad 1 + \frac{1}{2^2} + \dots + \frac{1}{n^2} \asympbar 1,</mrow>
+                <mrow>1 + \frac{1}{2} + \dots + \frac{1}{n} \sim \log n,\quad 1 + \frac{1}{2} + \dots + \frac{1}{n} - \log n \asympbar 1,</mrow>
+                <mrow>n! \prec n^n,\quad n! \succ e^{\Delta n},\quad n! = n^{n^{1 + \epsilon}} = n^{n(1 + \epsilon)},</mrow>
+                <mrow>n! \sim n^{n + \frac{1}{2}} e^{-n} \surd(2\pi),\quad n!\,(e/n)^n = (1 + \epsilon)\surd(2\pi n),</mrow>
+                <mrow>\int_1^x \frac{dt}{t} \succ 1,\quad \int_1^x \frac{dt}{t} \sim \log x,\quad \int_2^x \frac{dt}{\log t} \sim \frac{x}{\log x}.</mrow>
+            </md>
+        </p>
+    </section>
 </chapter>
