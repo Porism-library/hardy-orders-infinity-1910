@@ -39,8 +39,8 @@ Ten numbered articles, untitled, each a `section` with an empty `title`.
 | (1) of § 7 | 13 | numbered `md` | `ch2-eq-7-1` |
 | (2) of § 7 | 13 | numbered `md` | `ch2-eq-7-2` |
 | (3) of § 7 | 13 | numbered `md` | `ch2-eq-7-3` |
-| theorems 1.-3. of § 8 (italic) | 14 | `ol marker="1."`, italic words in `em` | none |
-| theorems 1.-3. of § 8, small type | 15 | `ol marker="1."` | none |
+| theorems 1.-3. of § 8 (italic) | 14 | three `theorem`s (changed after review) | `ch2-theorem-8-1` ... `ch2-theorem-8-3` |
+| theorems 1.-3. of § 8, small type | 15 | three `theorem`s (changed after review) | `ch2-theorem-8-small-1` ... `ch2-theorem-8-small-3` |
 | Fig. 2 | 9 | `figure` | `ch2-figure-joining-points`, image `ch2-figure-1` |
 | Fig. 3 | 11 | `figure` | `ch2-figure-inverse-functions`, image `ch2-figure-2` |
 | Fig. 4 | 12 | `figure` | `ch2-figure-intersections`, image `ch2-figure-3` |

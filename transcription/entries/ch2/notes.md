@@ -102,3 +102,19 @@ settled it as α, by the glyph.
 The reviewer kept judgments 1-5, 7, 8, 10, 11 and 12 as they are, settled 6 (α, by the glyph),
 and asked that the glyph choices of 9 be one choice for the whole book.  Those choices are
 now in `transcription/conventions.md`.
+
+## After the AI review (19 December)
+
+Claude and Codex reviewed the entry as first transcribed; these are the fixes from their findings that I checked on the scan.
+
+- PDF 28–29, § 8: the two sets of numbered italic statements 1.–3. are now `theorem`s (`ch2-theorem-8-1`…`-3`, `ch2-theorem-8-small-1`…`-3`), with their printed numbers in Original comments. "the requirement of theorem 2" is now an xref to `ch2-theorem-8-2`.
+- The two other italic results inside sentences (§ 7 "More precisely, *if* f ≻ φ (F) …", and § 8 "To these he may add the theorem … that f ≻ φ *involves* …") stay as text. They are woven into the sentence, and cutting them out would rewrite Hardy's prose.
+- The eight `§ <xref text="local"/>` references are plain xrefs now, under the renumbering rule.
+- *rôle*, *rôles* are now `foreign xml:lang="fr"`.
+
+## After the second AI review (19 December)
+
+Claude and Codex reviewed the entry again after the first round of fixes. These are the fixes from that review, each checked on the scan.
+
+- PDF 28–29: the six § 8 theorems are titled "1", "2", "3", their printed labels, as the conventions ask for labelled unheaded results.
+- PDF 22 and 24: *i.e.* (three places, inside the italic theorems) is `foreign xml:lang="la"`.

@@ -186,7 +186,7 @@
             </md>
             which, in the form
             <md>
-                n\,! \sim n^{n+\frac{1}{2}} e^{-n} \surd(2\pi),
+                n! \sim n^{n+\frac{1}{2}} e^{-n} \surd(2\pi),
             </md>
             constitutes <em>Stirling's Theorem</em>. The literature connected with Stirling's Theorem and its extensions to the Gamma-function of a non-integral
             <!-- page 52 (PDF 66) -->
@@ -208,7 +208,7 @@
         <p>
             All these results are intimately bound up with the theory of the general <sq>Euler-Maclaurin Sum Formula</sq>
             <md>
-                \sum_1^n f(n) = \int^n f(x)\, dx + C + \tfrac{1}{2} f(n) + \frac{B_1}{2\,!} f'(n) - \frac{B_2}{4\,!} f'''(n) + \ldots
+                \sum_1^n f(n) = \int^n f(x)\, dx + C + \tfrac{1}{2} f(n) + \frac{B_1}{2!} f'(n) - \frac{B_2}{4!} f'''(n) + \ldots
             </md>
             which also possesses an extensive literature (see Schlömilch, <pubtitle>Theorie der Differenzen und Summen</pubtitle>; Boole, <pubtitle>Finite differences</pubtitle>; Markoff, <pubtitle>Differenzenrechnung</pubtitle>; Seliwanoff, <pubtitle>Differenzenrechnung</pubtitle>; <pubtitle>Encykl. der Math. Wiss.</pubtitle>, Bd. I. S. 929 <foreign xml:lang="la">et seq.</foreign>; Bromwich, <pubtitle>Infinite series</pubtitle>, p. 238 and p. 324; Barnes, <pubtitle>Proc. Lond. Math. Soc.</pubtitle>, ser. 2, vol. 3, pp. 253 <foreign xml:lang="la">et seq.</foreign>; where many further references are given).
         </p>
@@ -324,7 +324,7 @@
             <p>
                 Thus for the function
                 <md>
-                    \frac{\sin(\surd x)}{\surd x} = 1 - \frac{x}{3\,!} + \frac{x^2}{5\,!} - \ldots
+                    \frac{\sin(\surd x)}{\surd x} = 1 - \frac{x}{3!} + \frac{x^2}{5!} - \ldots
                 </md>
                 we have <m>\lambda = \nu = \frac{1}{2}</m> and <m>\mu = 2</m>, as the reader will easily verify (using Stirling's Theorem to determine <m>\mu</m>).
             </p>
@@ -349,7 +349,7 @@
                 As examples of still more accurate, but more special results, we may quote the following:
                 <md>
                     <mrow>\Sigma \frac{x^n}{n^{\alpha n}} \amp\sim \sqrt{\left(\frac{2\pi}{e\alpha}\right)}\, x^{1/2\alpha}\, e^{(\alpha/e) x^{1/\alpha}},</mrow>
-                    <mrow>\Sigma \frac{x^n}{(n\,!)^\alpha} \amp\sim \frac{1}{\surd\alpha}\, (2\pi)^{(1-\alpha)/2}\, x^{(1-\alpha)/2\alpha}\, e^{\alpha x^{1/\alpha}},</mrow>
+                    <mrow>\Sigma \frac{x^n}{(n!)^\alpha} \amp\sim \frac{1}{\surd\alpha}\, (2\pi)^{(1-\alpha)/2}\, x^{(1-\alpha)/2\alpha}\, e^{\alpha x^{1/\alpha}},</mrow>
                     <mrow>\Sigma \frac{x^n}{\Gamma(\alpha n + 1)} \amp\sim (1/\alpha)\, e^{x^{1/\alpha}},</mrow>
                     <mrow>\Sigma e^{-n^p} x^n \amp\sim \sqrt{\left\{\frac{2\pi}{p\, (p-1)}\right\}}\, \left(\frac{\log x}{p}\right)^{\frac{2-p}{2p-2}} e^{(p-1) \left(\frac{\log x}{p}\right)^{p/(p-1)}},</mrow>
                 </md>

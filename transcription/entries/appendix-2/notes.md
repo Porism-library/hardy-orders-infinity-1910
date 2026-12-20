@@ -107,3 +107,9 @@ Nothing.
 This entry was written before the book conventions reached `main`. Checked against them afterwards:
 
 - Small surds written `\surd` instead of `\sqrt{...}` (10: √(2π), √(ln), √n, √x, √α), and ⁿ√γₙ, ⁿ√|cₙ| as `{}^{n}\!\surd`; the large radicals over fractions stay `\sqrt{\left(...\right)}`.
+
+## After the AI review (19 December)
+
+Claude and Codex reviewed the entry as first transcribed; these are the fixes from their findings that I checked on the scan.
+
+- Factorials are `n!`, without `\,` (6 places), per the conventions.

@@ -21,13 +21,15 @@ is raised in its notes for the reviewer rather than changed silently.
 | inline surd without a vinculum: √φ, √(φψ), √x | `\surd\phi`, `\surd(\phi\psi)`, `\surd x` | also in exponents, fractions and displays (e^{√x}, 1/√2, √(2π)); this book prints the small surd without a vinculum everywhere, so never `\sqrt{…}` for it |
 | ∛x, ⁿ√x | `{}^3\!\surd x`, `{}^n\!\surd x` | |
 | large radical over a fraction | `\sqrt{\left(...\right)}` | adds a vinculum the original lacks; accepted |
-| Latin italic a and α | `a`, `\alpha` | Decided by the reviewer: **a = the glyph with the longer tail that looks more italic; α = the other** (rounder, more upright, a short foot). Reference: p. 42 (PDF 56), "f(x+a)/f(x) = e^{lf(x+a)−lf(x)} = e{a f′(x+α)/f(x+α)}, where 0 < α < a"; p. 23 (PDF 37) prints both in "(a, A, α > 0)". Transcribe by the glyph, even where the context seems to want the other letter. A small superscript that cannot be told apart follows the full-size letter for the same quantity nearby (p. 25, PDF 39: f = x^α(lx)^{α₁}… with Of = α + α₁l₁ + …). |
+| Latin italic a and α | `a`, `\alpha` | Decided by the reviewer: **a = the glyph with the longer tail that looks more italic; α = the other** (rounder, more upright, a short foot). Reference: p. 42 (PDF 56), "f(x+a)/f(x) = e^{lf(x+a)−lf(x)} = e{a f′(x+α)/f(x+α)}, where 0 < α < a"; p. 23 (PDF 37) prints both in "(a, A, α > 0)". Transcribe by the glyph, even where the context seems to want the other letter. A small superscript that cannot be told apart follows the full-size letter for the same quantity nearby (p. 25, PDF 39: f = x^α(lx)^{α₁}… with Of = α + α₁l₁ + …). Rulings by the reviewer (2026-12-20) on glyphs the AI reviews disputed: p. 21 (PDF 35) "however large be α … x^α" and p. 55 (PDF 69) n^{αn}, (n!)^α, Γ(αn+1), (1/α) are all the short-tailed α. |
 
 ## Markup
 
 - **Unheaded italic statements are `theorem`s.**  Where the text treats an italic
   statement as a theorem, mark it up as a `theorem`, even though PreTeXt then prints a
-  "Theorem n.m" heading the original does not have.
+  "Theorem n.m" heading the original does not have.  An italic result woven into a
+  sentence (II. § 7 "More precisely, *if* …"; II. § 8 "To these he may add the theorem …")
+  may stay in the sentence, at the transcriber's judgment; either way is acceptable.
 - **Small type** has no equivalent in PreTeXt.  Set it as ordinary paragraphs and mark
   each run with a comment `<!-- Small type in the original ... -->`.
 - **Clarity over exact typography.**  Where reproducing the printed form exactly would
@@ -41,6 +43,10 @@ is raised in its notes for the reviewer rather than changed silently.
 - **Latin abbreviations** printed in italic (e.g., i.e., et seq., l.c., ibid.) are
   `<foreign xml:lang="la">`; other foreign phrases are `foreign` with their own language
   (`fr`, `de`).  Titles of books and journals are `pubtitle`; defined terms are `term`.
+- **Quotation marks.**  The book's quotation marks are single, so a quotation is `sq`;
+  `q` (double marks) is only for a quotation printed inside another one.
+- **Labelled unheaded results** printed with a number ("1.", "2.", …) are titled with the
+  number without its point ("1", "2", …), like the "(i)", "(ii)" titles.
 - **Cross-references (reviewer's rule).**  PreTeXt numbers divisions its own way, so a
   reference must never keep the printed number of a division PreTeXt renumbers.  Every
   reference to a division, anywhere in the book, is an `xref` to its `xml:id`, and PreTeXt
