@@ -2,7 +2,426 @@
 <!-- Original: VI. Differentiation and integration -->
 <chapter xml:id="ch6" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Differentiation and integration</title>
-    <p>
-        Not yet transcribed (printed pages 36-41).
-    </p>
+
+    <!-- page 36 (PDF 50): the chapter begins below the end of chapter V -->
+
+    <!-- Original: 1. Integration -->
+    <section xml:id="ch6-art-1">
+        <title>Integration</title>
+
+        <p>
+            It is important to know when relations of the types <m>f(x) \succ \phi(x)</m>, etc., can be differentiated or integrated.
+            The results are very much what might be expected from analogy with similar results in other branches of analysis, and may therefore be discussed somewhat summarily.
+            For brevity we denote
+            <md>
+                <mrow>\int_a^x f(t)\, dt,\ \int_a^x \phi(t)\, dt</mrow>
+            </md>
+            (where <m>a</m> is a constant) by <m>F(x)</m> and <m>\Phi(x)</m>.
+            And we suppose for the moment that <m>f</m> and <m>\phi</m> are positive for <m>x \geqq a</m>.
+        </p>
+
+        <p>
+            It may be well to repeat (cf. <xref ref="ch1-art-4"/>) that <m>f</m> and <m>\phi</m> are always supposed to be (at any rate for <m>x \gt x_0</m>) positive, continuous, and monotonic, unless the contrary is stated or clearly implied.
+            Some of our conclusions are valid under more general conditions; but the case thus defined, and the corresponding case in which <m>f</m> or <m>\phi</m> or both of them are negative, are the only cases of importance.
+        </p>
+
+        <!-- Original: unnumbered Lemma, page 36 -->
+        <lemma xml:id="ch6-lemma-integration">
+            <statement>
+                <p>
+                    If <m>\Phi \succ 1</m>, and <m>f \gt H\phi</m> for <m>x \gt x_0</m>, then <m>x_1</m> can be found so that <m>F \gt (H - \delta)\Phi</m> for <m>x \gt x_1</m>: similarly <m>f \lt h\phi</m> for <m>x \gt x_0</m> involves <m>F \lt (h + \delta)\Phi</m> for <m>x \gt x_1</m>.
+                </p>
+            </statement>
+        </lemma>
+
+        <p>
+            For if <m>f \gt H\phi</m> for <m>x \gt x_0</m>, we have
+            <md>
+                <mrow>F = \int_a^x f\, dt \gt \int_a^{x_0} f\, dt + H \int_{x_0}^x \phi\, dt \gt H\Phi + \int_a^{x_0} f\, dt - H \int_a^{x_0} \phi\, dt,</mrow>
+            </md>
+            and if we choose <m>x_1</m> so that
+            <md>
+                <mrow>\left(\int_a^{x_0} f\, dt + H \int_a^{x_0} \phi\, dt\right)\Big/ \Phi \lt \epsilon</mrow>
+            </md>
+            for <m>x \geqslant x_1</m>, as we certainly can if <m>\Phi \succ 1</m>, the result follows.
+            Similarly in the other case.
+            From this lemma we can at once deduce the following
+        </p>
+
+        <!-- page 37 (PDF 51) -->
+        <!-- Original: unnumbered Theorem, page 37 -->
+        <theorem xml:id="ch6-theorem-integration">
+            <statement>
+                <p>
+                    Any one of the relations
+                    <md>
+                        <mrow>f \succ \phi,\ f \prec \phi,\ f \asymp \phi,\ f \asympbar \phi,\ f \sim \phi</mrow>
+                    </md>
+                    involves the corresponding one of the relations
+                    <md>
+                        <mrow>F \succ \Phi,\ \ F \prec \Phi,\ \ F \asymp \Phi,\ \ F \asympbar \Phi,\ \ F \sim \Phi</mrow>
+                    </md>
+                    if either <m>F \succ 1</m> or <m>\Phi \succ 1</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            To this we may add: <em>if both <m>\int^{\infty} f\, dt</m>, <m>\int^{\infty} \phi\, dt</m> are convergent, then <m>f \succ \phi, f \prec \phi, f \asymp \phi, f \asympbar \phi, f \sim \phi</m> involve corresponding relations between</em>
+            <md>
+                <mrow>\bar{F} = \int_x^{\infty} f\, dt,\ \ \bar{\Phi} = \int_x^{\infty} \phi\, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The proof we may leave to the reader.
+            These results have been stated primarily for the case in which <m>f</m> and <m>\phi</m> are positive; but there is no difficulty in extending them to the case in which either function or both are negative.
+        </p>
+    </section>
+
+    <!-- Original: 2. Differentiation -->
+    <section xml:id="ch6-art-2">
+        <title>Differentiation</title>
+
+        <p>
+            It follows from <xref ref="ch6-art-1"/> that <m>f \succ \phi</m> involves <m>f' \succ \phi'</m> if <m>f \succ 1</m> or <m>f \prec 1</m> and <em>if any one of the relations expressed by <m>\succ</m>, <m>\prec</m>, <m>\asymp</m>, <m>\asympbar</m>, <m>\sim</m> holds between <m>f'</m> and <m>\phi'</m>.</em>
+        </p>
+
+        <!-- Small type in the original: this paragraph -->
+        <p>
+            In interpreting this statement regard must be paid to the conventions laid down in <xref ref="ch1-art-4"/>.
+            Thus if <m>f \succ \phi \succ 1</m>, <m>f'</m> and <m>\phi'</m> are positive, and <m>f' \succ \phi'</m>.
+            But if <m>f \succ 1 \succ \phi</m>, <m>\phi</m> is a decreasing function and <m>\phi' \lt 0</m>.
+            In this case <m>f' \succ -\phi'</m>, a relation which we have agreed to denote by <m>f' \succ \phi'</m>.
+            If <m>1 \succ f \succ \phi</m> both <m>f'</m> and <m>\phi'</m> are negative: the relation <m>-f' \prec -\phi'</m> would involve
+            <md>
+                <mrow>-\int_x^{\infty} f' dt \prec -\int_x^{\infty} \phi' dt</mrow>
+            </md>
+            or <m>f \prec \phi</m>, and is therefore impossible; similarly for <m>-f' \asymp -\phi'</m>; so we must have <m>-f' \succ -\phi'</m>, a relation which we have agreed also to denote by <m>f' \succ \phi'</m>.
+            The case in which <m>f \asymp 1</m> is exceptional; any one of the relations <m>f' \succ \phi'</m>, etc. may then hold.
+            Thus if <m>f = 1 + e^{-x}</m>, <m>f' = 1/x</m>, we have <m>f \succ \phi</m>, <m>f' \prec \phi'</m>.
+            The fact is that in this case <m>f</m>, regarded as the integral of <m>f'</m>, is dominated by the constant of integration.
+        </p>
+
+        <p>
+            Similar results hold, of course, for the relations <m>f \prec \phi</m>, etc., with similar exceptions.
+            With regard to all of them it is to be observed that the assumption that one of the relations holds between <m>f'</m> and <m>\phi'</m> is essential.
+            We can never <em>infer</em> that one of them holds.
+            We cannot even infer that <m>f'</m> or <m>\phi'</m> is a steadily increasing or decreasing function at all.
+            Thus if <m>f = e^x</m>, <m>\phi = e^x + \sin e^x</m>, we have <m>f' = e^x</m> and <m>\phi' = e^x(1 + \cos e^x)</m>.
+            Thus <m>f</m> and <m>\phi</m> increase steadily and <m>f \sim \phi</m>, <m>f' \sim f</m>;
+            <!-- page 38 (PDF 52) -->
+            but <m>\phi'</m> does not tend to infinity (vanishing for an infinity of values of <m>x</m>).
+            Again if
+            <md>
+                <mrow>\phi = e^x(\surd 2 + \sin x) + \tfrac{1}{2}x^2,</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>\phi' = e^x(\surd 2 + \sin x + \cos x) + x</mrow>
+            </md>
+            and <m>\phi \asymp e^x</m>, while <m>\phi'</m> oscillates between the orders of <m>e^x</m> and <m>x</m>.
+            It is possible, though less easy, to obtain examples of this character in which <m>\phi'</m> also is monotonic.
+        </p>
+    </section>
+
+    <!-- Original: 3. Differentiation of L-functions -->
+    <section xml:id="ch6-art-3">
+        <title>Differentiation of <m>L</m>-functions</title>
+
+        <p>
+            If <m>f</m> and <m>\phi</m> are <m>L</m>-functions, so are <m>f'</m> and <m>\phi'</m>, and one of the relations <m>f' \succ \phi'</m>, <m>f' \asympbar \phi'</m>, <m>f' \prec \phi'</m> certainly holds (<xref ref="ch3-art-2"/>).
+            Thus in this case <em>both differentiation and integration are always legitimate</em><!-- Original: footnote * on page 38 --><fn>A tacit assumption to this effect underlies much of Du Bois-Reymond's work.</fn><mdash/>this statement, however, being subject to certain exceptions in the cases in which <m>f \asymp 1</m> or <m>\phi \asymp 1</m>.
+        </p>
+
+        <p>
+            In what follows we shall suppose that all the functions concerned are <m>L</m>-functions, or at any rate resemble <m>L</m>-functions in so far that one of the relations <m>f \succ \phi</m>, <m>f \asympbar \phi</m>, <m>f \prec \phi</m> is bound to hold between any pair of functions, and that differentiation and integration are permissible<!-- Original: footnote † on page 38 --><fn>The results which follow are all in substance due to Du Bois-Reymond.</fn>.
+        </p>
+
+        <!-- Original: 1. (italic statement without a heading), page 38 -->
+        <theorem xml:id="ch6-theorem-type-exponential">
+            <title>1</title>
+            <statement>
+                <p>
+                    If <m>f</m> is an increasing function, and <m>f' \succ f</m>, then <m>f \succ e^{\Delta x}</m>.
+                    If <m>f' \prec f</m>, then <m>f \prec e^{\delta x}</m>.
+                    Similarly if <m>f</m> is a decreasing function, <m>f' \succ f</m> and <m>f' \prec f</m> involve <m>f \prec e^{-\Delta x}</m> and <m>f \succ e^{-\delta x}</m> respectively.
+                    If <m>f' \asympbar f</m>, then <m>e^{\delta x} \prec f \prec e^{\Delta x}</m> or <m>e^{-\Delta x} \prec f \prec e^{-\delta x}</m>, and we can find a number <m>\mu</m> such that <m>f = e^{\mu x} f_1</m>, where <m>e^{-\delta x} \prec f_1 \prec e^{\delta x}</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The proofs of these assertions are almost obvious.
+            Thus if <m>f</m> is an increasing function, and <m>f' \succ f</m>, we have
+            <md>
+                <mrow>f'/f \succ 1,\ \log f \succ x,</mrow>
+            </md>
+            and so <m>\log f \gt \Delta x</m> for <m>x \gt x_0</m>, <foreign xml:lang="la">i.e.</foreign> <m>f \gt e^{\Delta x}</m>, or, what is the same thing, <m>f \succ e^{\Delta x}</m>.
+            The last clause of the theorem follows at once from <xref ref="ch3-art-4"/>.
+        </p>
+
+        <!-- Original: 2. (italic statement without a heading), page 38 -->
+        <theorem xml:id="ch6-theorem-type-general">
+            <title>2</title>
+            <statement>
+                <p>
+                    More generally, if <m>v</m> is any increasing function, <m>f'/f \succ v'/v</m> involves <m>f \succ v^{\Delta}</m> or <m>f \prec v^{-\Delta}</m>, according as <m>f</m> is an increasing or a decreasing function; and <m>f'/f \prec v'/v</m> involves <m>f \prec v^{\delta}</m> or <m>f \succ v^{-\delta}</m>.
+                    And <m>f'/f \asympbar v'/v</m> involves <m>v^{\delta} \prec f \prec v^{\Delta}</m> or <m>v^{-\Delta} \prec f \prec v^{-\delta}</m>; and then we can find a number <m>\mu</m> such that <m>f = v^{\mu} f_1</m>, where <m>v^{-\delta} \prec f_1 \prec v^{\delta}</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            When <m>f</m> is an increasing function we shall call <m>f'/f</m> the <term>type</term> <m>t</m> of <m>f</m><!-- Original: footnote ‡ on page 38 --><fn>Du Bois-Reymond calls <m>f/f'</m> the type; the notation here adopted seems slightly more convenient.</fn>: it being understood that <m>t</m> may be replaced by any simpler function <m>\tau</m> such that <m>t \asympbar \tau</m>.
+            The type of a <em>decreasing</em> function <m>f</m> we define to be
+            <!-- page 39 (PDF 53) -->
+            the same as that of the increasing function <m>1/f</m>.
+            The following table shews the types of some standard functions:
+        </p>
+
+        <!-- Original: unnumbered table without a caption, page 39 -->
+        <tabular>
+            <row>
+                <cell><em>Function</em></cell>
+                <cell><m>1</m></cell>
+                <cell><m>llx</m></cell>
+                <cell><m>lx</m></cell>
+                <cell><m>x^a</m></cell>
+                <cell><m>e^x</m></cell>
+                <cell><m>e^{a x^{\beta}}</m></cell>
+                <cell><m>e_2 x</m></cell>
+                <cell><m>e_3 x</m></cell>
+                <cell><m>\dots</m></cell>
+            </row>
+            <row>
+                <cell><em>Type</em></cell>
+                <cell><m>0</m></cell>
+                <cell><m>\dfrac{1}{x\, lx\, llx}</m></cell>
+                <cell><m>\dfrac{1}{x\, lx}</m></cell>
+                <cell><m>\dfrac{1}{x}</m></cell>
+                <cell><m>1</m></cell>
+                <cell><m>x^{\beta - 1}</m></cell>
+                <cell><m>ex</m></cell>
+                <cell><m>e_2 x\, ex</m></cell>
+                <cell><m>\dots</m></cell>
+            </row>
+        </tabular>
+
+        <!-- Small type in the original: from here to "which tends to zero." -->
+        <p>
+            If <m>f \succ \phi</m>, then <m>f'/f \succcurlyeq \phi'/\phi</m>.
+            By making the increase of <m>f</m> large enough we can make the increase of <m>t = f'/f</m> as large as we please.
+            The reader will find it instructive to write out formal proofs of these propositions, and also of the following.
+        </p>
+
+        <p>
+            <ol marker="1.">
+                <li>
+                    <p>
+                        As the increase of <m>f</m> becomes smaller and smaller, <m>f'/f</m> tends to zero more and more rapidly, but, so long as <m>f \to \infty</m> at all, we cannot have
+                        <md>
+                            <mrow>f'/f \prec \phi,\ \ \int^{\infty} \phi\, dx \ \text{ convergent.}</mrow>
+                        </md>
+                        On the other hand, if the last integral is divergent we can find <m>f</m> so that <m>f \succ 1</m>, <m>f'/f \prec \phi</m>.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Although we can find <m>f</m> so that <m>f'/f</m> shall have an increase larger than that of any given function of <m>x</m>, we cannot have
+                        <md>
+                            <mrow>f'/f \succ \phi(f),\ \ \int^{\infty} \frac{dx}{x\phi(x)} \ \text{ convergent.}</mrow>
+                        </md>
+                        On the other hand, if the last integral is divergent we can find <m>f</m> so that <m>f'/f \succ \phi(f)</m>.
+                    </p>
+                    <p>
+                        [Thus we cannot find a function <m>f</m> which tends to infinity so slowly that <m>f'/f \prec 1/x^\alpha</m> (<m>\alpha \gt 1</m>).
+                        But we can find <m>f</m> so that <m>f'/f \prec 1/x\, lx\, llx</m> (<foreign xml:lang="la">e.g.</foreign> <m>f = l_3 x</m>).
+                        We cannot find <m>f</m> so that <m>f'/f \succ f^\alpha</m> or <m>f' \succ f^{1+\alpha}</m> (<m>\alpha \gt 0</m>).
+                        But we can find <m>f</m> so that <m>f'/f \succ lf</m> (<foreign xml:lang="la">e.g.</foreign> <m>f = e_3 x</m>).]
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        If <m>f \succ e_k x</m> for all values of <m>k</m>, <m>f'/f</m> satisfies the same condition, and
+                        <md>
+                            <mrow>f' \succ f\, lf\, l_2 f \dots l_k f.</mrow>
+                        </md>
+                    </p>
+                </li>
+            </ol>
+        </p>
+
+        <p>
+            He will also find it profitable to formulate corresponding theorems about functions of a positive variable <m>x</m> which tends to zero.
+        </p>
+        <!-- End of small type -->
+    </section>
+
+    <!-- Original: 4. Successive differentiation -->
+    <section xml:id="ch6-art-4">
+        <title>Successive differentiation</title>
+
+        <p>
+            Du Bois-Reymond has given the following general theorem, which enables us to write down the increase of any derivative of any logarithmico-exponential function.
+            We write <m>t</m> for <m>f'/f</m>, as in the last section, and we assume that no derivative <m>f^{(n)}</m> satisfies <m>f^{(n)} \asympbar 1</m>: if this should be the case the results of the theorem, so far as the derivatives <m>f^{(n+1)}, \dots</m> are concerned, cease to be true.
+        </p>
+
+        <!-- Original: unnumbered Theorem, pages 39-40 -->
+        <theorem xml:id="ch6-theorem-successive">
+            <statement>
+                <p>
+                    <ol marker="(i)">
+                        <li>
+                            <p>
+                                If <m>t \succ 1/x</m> (so that <m>f \succ x^{\Delta}</m>) then
+                                <md>
+                                    <mrow>f \asympbar f'/t \asympbar f''/t^2 \asympbar f'''/t^3 \dots \asympbar f^{(n)}/t^n \dots.</mrow>
+                                </md>
+                            </p>
+                        </li>
+                        <!-- page 40 (PDF 54) -->
+                        <li>
+                            <p>
+                                If <m>t \prec 1/x</m> (so that <m>f \prec x^{\delta}</m>) then
+                                <md>
+                                    <mrow>f \asympbar f'/t \asympbar xf''/t \asympbar x^2 f'''/t \dots \asympbar x^{n-1} f^{(n)}/t \dots.</mrow>
+                                </md>
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                If <m>t \asympbar 1/x</m> (so that <m>f = x^{\mu} f_1</m>, where <m>x^{-\delta} \prec f_1 \prec x^{\delta}</m>), then if <m>\mu</m> is not integral either set of formulae is valid.
+                                But if <m>\mu</m> is integral
+                                <md>
+                                    <mrow>f \asympbar xf' \asympbar x^2 f'' \dots \asympbar x^{\mu} f^{(\mu)} \asympbar x^{\mu} f^{(\mu+1)}/t_1 \asympbar x^{\mu+1} f^{(\mu+2)}/t_1 \dots,</mrow>
+                                </md>
+                                where <m>t_1</m> is the type of <m>f_1</m>.
+                            </p>
+                        </li>
+                    </ol>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            (i) If <m>t \succ 1/x</m>, <m>1/t \prec x</m> and so <m>t'/t^2 \prec 1</m>; hence <m>t'/t \prec t = f'/f</m> or
+            <md>
+                <mrow>ft' \prec f't.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Differentiating the relation <m>f' \asympbar ft</m>, and using the relation just established, we obtain
+            <md>
+                <mrow>f'' \asympbar f't + ft' \asympbar f't.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Thus the type of <m>f'</m> is the same as that of <m>f</m>; accordingly the argument may be repeated and the first part of the theorem follows.
+        </p>
+
+        <p>
+            (ii) If <m>t \prec 1/x</m>, <m>xf' \prec f</m> and so
+            <md>
+                <mrow>xf'' + f' \prec f'.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But this cannot possibly be the case unless <m>xf'' \asympbar f'</m>.
+            Differentiating again we infer
+            <md>
+                <mrow>xf''' + 2f'' \prec f'',</mrow>
+            </md>
+            whence <m>xf''' \asympbar f''</m>; and so on generally<!-- Original: footnote * on page 40 --><fn>More precisely <m>xf'' \sim -f'</m>, <m>xf''' \sim -2f''</m>, and so on.</fn>.
+            Thus the second part follows.
+        </p>
+
+        <p>
+            (iii) If <m>t \asymp 1/x</m>, <m>f = x^{\mu} f_1</m> and <m>t_1</m>, the type of <m>f_1</m>, satisfies <m>t_1 \prec 1/x</m>.
+            Then
+            <md>
+                <mrow>f' = \mu x^{\mu-1} f_1 + x^{\mu} f_1' \asympbar x^{\mu-1} f_1 (\mu + xt_1) \asympbar x^{\mu-1} f_1;</mrow>
+            </md>
+            Similarly <m>f'' \asympbar x^{\mu-2} f_1</m> and so on.
+            We can proceed indefinitely in this way unless <m>\mu</m> is integral: in this case we find <m>f^{(\mu)} \asymp f_1</m>, and from this point we proceed as in case (ii).
+        </p>
+
+        <!-- Small type in the original: from "Examples." to "ultimately negative." on page 41 -->
+        <paragraphs>
+            <title>Examples</title>
+        <p>
+            (i) If <m>f = e^{\surd x}</m>, then <m>t = 1/\surd x \succ 1/x</m>, and <m>f^{(n)} \asympbar e^{\surd x}/(\surd x)^n</m>.
+            If <m>f = e^{(\log x)^2}</m>, then <m>t = (\log x)/x \succ 1/x</m>, and <m>f^{(n)} \asympbar e^{(\log x)^2} (\log x)^n/x^n</m>.
+        </p>
+
+        <p>
+            (ii) If <m>f = (\log x)^m</m>, then <m>t = 1/(x \log x) \prec 1/x</m>, and
+            <md>
+                <mrow>f^{(n)} \asympbar tx^{-(n-1)} f \asympbar (\log x)^{m-1}/x^n.</mrow>
+            </md>
+        </p>
+
+        <p>
+            (iii) If <m>f = x^2 llx</m>, <m>t \asympbar 1/x</m>.
+            Here
+            <md>
+                <mrow>f' \asympbar x\, llx,\ f'' \asympbar llx,\ f''' \asympbar 1/x\, lx,\ f'''' \asympbar 1/x^2 lx,\ \dots.</mrow>
+            </md>
+        </p>
+
+        <p>
+            (iv) The results of the theorem, in the first two cases, can be stated more precisely as follows:
+        </p>
+
+        <p>
+            If <m>t \succ 1/x</m>, then
+            <md>
+                <mrow>f^{(n)} \sim (f'/f)^n f.</mrow>
+            </md>
+            <!-- page 41 (PDF 55) -->
+            If <m>t \prec 1/x</m>, then
+            <md>
+                <mrow>f^{(n)} \sim (-1)^{n-1} (n-1)!\, x^{-(n-1)} f'.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If <m>f</m> is a positive increasing function, then if <m>t \succ 1/x</m> all the derivatives are ultimately positive, while if <m>t \prec 1/x</m> they are alternately ultimately positive and ultimately negative.
+        </p>
+        </paragraphs>
+        <!-- End of small type -->
+    </section>
+
+    <!-- Original: 5. Functions of an integral variable -->
+    <section xml:id="ch6-art-5">
+        <title>Functions of an integral variable</title>
+
+        <p>
+            The theorems for functions of an integral variable <m>n</m>, corresponding to those of <xref first="ch6-art-1" last="ch6-art-4"/>, involve sums
+            <md>
+                <mrow>A_n = a_1 + a_2 + \dots + a_n</mrow>
+            </md>
+            in place of integrals, and differences
+            <md>
+                <mrow>\Delta a_n = a_n - a_{n+1}</mrow>
+            </md>
+            instead of differential coefficients.
+            The reader will be able to formulate and to prove for himself the theorems which correspond to those of <xref ref="ch6-art-1"/>.
+            Thus
+        </p>
+
+        <blockquote>
+            <p>
+                <sq><em><m>a_n \succ b_n</m>, <m>a_n \prec b_n</m>, <m>a_n \asymp b_n</m>, <m>a_n \asympbar b_n</m>, <m>a_n \sim b_n</m> involve the corresponding equations for <m>A_n</m>, <m>B_n</m>, if one at least of <m>A_n</m>, <m>B_n</m> tends to infinity with <m>n</m></em></sq>
+            </p>
+        </blockquote>
+
+        <p>
+            and so on<!-- Original: footnote * on page 41 --><fn>This is of course the well known theorem of Cauchy and Stolz: see Bromwich, <pubtitle>Infinite Series</pubtitle>, p. 377.</fn>.
+            Considerations of space forbid that we should go further into the subject here.
+        </p>
+    </section>
 </chapter>
