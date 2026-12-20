@@ -16,11 +16,11 @@
             <md>
                 <mrow>f \geqslant \phi \quad (x = x_1,\ x_2,\ \ldots), \qquad f \leqslant \psi \quad (x = x_1',\ x_2',\ \ldots),</mrow>
             </md>
-            <m>x_1, x_2, \ldots</m> and <m>x_1', x_2', \ldots</m> being any two indefinitely increasing sequences of values of <m>x</m>. We shall also say that <q>the increase of <m>f</m> is irregular</q> and that <q>the logarithmico-exponential scales are <em>inapplicable</em> to <m>f</m>.</q>
+            <m>x_1, x_2, \ldots</m> and <m>x_1', x_2', \ldots</m> being any two indefinitely increasing sequences of values of <m>x</m>. We shall also say that <sq>the increase of <m>f</m> is irregular</sq> and that <sq>the logarithmico-exponential scales are <em>inapplicable</em> to <m>f</m>.</sq>
         </p>
-        <!-- The next two paragraphs are in smaller type in the original. -->
+        <!-- Small type in the original: the next three paragraphs, to the end of § 1 -->
         <p>
-            The phrase <q><foreign xml:lang="fr">fonction à croissance irrégulière</foreign></q> has been defined by various writers in various senses. Borel<fn><pubtitle>Leçons sur les fonctions entières</pubtitle>, p. 107.</fn> originally defined <m>f</m> to be <foreign xml:lang="fr">à croissance régulière</foreign> if
+            The phrase <sq><foreign xml:lang="fr">fonction à croissance irrégulière</foreign></sq> has been defined by various writers in various senses. Borel<fn><pubtitle>Leçons sur les fonctions entières</pubtitle>, p. 107.</fn> originally defined <m>f</m> to be <foreign xml:lang="fr">à croissance régulière</foreign> if
             <md>
                 <mrow>e^{x^{\alpha-\delta}} \lt f \lt e^{x^{\alpha+\delta}}, \qquad (x \gt x_0),</mrow>
             </md>
@@ -56,7 +56,7 @@
         <p>
             Functions whose increase is irregular may be constructed in a variety of ways.
         </p>
-        <!-- Case (i) is in smaller type in the original. -->
+        <!-- Small type in the original: cases (i) and (ii), to the end of § 3 -->
         <p>
             (i) Pringsheim<fn>See <pubtitle>Math. Annalen</pubtitle>, Bd. 35, S. 347 <foreign xml:lang="la">et seq.</foreign> and <pubtitle>Münchener Sitzungsberichte</pubtitle>, Bd. 26, S. 605 <foreign xml:lang="la">et seq.</foreign></fn> has used, in connection with the theory of the convergence of series, functions of an integral variable <m>n</m> whose increase is irregular. A simple example of such a function is
             <md>
@@ -120,7 +120,7 @@
             <md>
                 <mrow>f(x) = \sum c_n x^n,</mrow>
             </md>
-            where every <m>c_n</m> is equal either to <m>a_n</m> or to <m>b_n</m>, in such a way that, for an infinity of values <m>x_{\nu}</m> whose limit is infinity, we have <m>f \sim \phi</m>, and for a similar infinity of values <m>x_{\nu}'</m> we have <m>f \sim \psi</m><fn>By <q><m>f \sim \phi</m> for an infinity of values <m>x_{\nu}</m></q> we mean of course that <m>f/\phi \to 1</m> as <m>x \to \infty</m> through this particular sequence of values.</fn>.
+            where every <m>c_n</m> is equal either to <m>a_n</m> or to <m>b_n</m>, in such a way that, for an infinity of values <m>x_{\nu}</m> whose limit is infinity, we have <m>f \sim \phi</m>, and for a similar infinity of values <m>x_{\nu}'</m> we have <m>f \sim \psi</m><fn>By <sq><m>f \sim \phi</m> for an infinity of values <m>x_{\nu}</m></sq> we mean of course that <m>f/\phi \to 1</m> as <m>x \to \infty</m> through this particular sequence of values.</fn>.
         </p>
         <p>
             Let <m>(\eta_{\nu})</m> be a sequence of decreasing positive numbers whose limit is zero. Take a positive number <m>x_0</m> such that <m>\phi(x_0) \gt 1</m>, <m>\psi(x_0) \gt 1</m>, and a number <m>x_1</m> greater than <m>x_0</m>. When <m>x_1</m> is fixed we can choose <m>n_1</m> so that
@@ -183,7 +183,7 @@
             It is clear that, if we were given any number of integral functions <m>\phi_1</m>, <m>\phi_2</m>, <m>\ldots</m>, <m>\phi_k</m>, with positive coefficients, we could define <m>f</m> so that <m>f/\phi_s \to 1</m>, as <m>x \to \infty</m> through a suitably chosen sequence of values, for each of the functions <m>\phi_s</m>.
         </p>
 
-        <!-- Case (iv), to the top of p. 33, is in smaller type in the original. -->
+        <!-- Small type in the original: case (iv), to the top of p. 33 -->
         <paragraphs xml:id="ch5-power-series-gaps">
             <title>(iv) Power series with gaps</title>
             <p>
@@ -330,7 +330,7 @@
             <!-- page 34 (PDF 48) -->
             which is plainly convergent, and therefore that the original series is convergent; and it is obviously only one of a large class of series possessing similar properties.
         </p>
-        <!-- Case (ii), to the end of the article, is in smaller type in the original. -->
+        <!-- Small type in the original: case (ii), to the end of the article -->
         <p>
             (ii) Let <m>\phi(x)</m> be an increasing function such that <m>\phi(0) \gt 0</m>, <m>\phi \succ x</m>. We can define an increasing function <m>f</m>, which satisfies the equation
             <md>
@@ -396,7 +396,7 @@
             It is easily verified that <m>\lambda_n\lambda_n x \prec e^x</m> and <m>\mu_n\mu_n x \succ e^x</m> for all values of <m>n</m>. Hence it is clear <foreign xml:lang="la">a priori</foreign> that any increasing solution of <xref ref="ch5-eq-5-1"/> must satisfy <m>\lambda_n \prec f \prec \mu_n</m>.
         </p>
         <p>
-            This kind of <q>graphical</q> method may also be employed to define functions whose increase, like that of the function considered under (i) above, is slower than that of any logarithm or more rapid than that of any exponential. It can be employed, for example, to solve the equation
+            This kind of <sq>graphical</sq> method may also be employed to define functions whose increase, like that of the function considered under (i) above, is slower than that of any logarithm or more rapid than that of any exponential. It can be employed, for example, to solve the equation
             <md>
                 <mrow>\phi(2^x) = 2\phi(x);</mrow>
             </md>
@@ -413,7 +413,7 @@
         <p>
             It would be natural to expect that the arithmetical functions which occur in the theory of the distribution of primes might give rise to genuinely new modes of increase. But, so far as analysis has gone, the evidence is the other way.
         </p>
-        <!-- The next two paragraphs are in smaller type in the original. -->
+        <!-- Small type in the original: the next two paragraphs -->
         <p>
             Thus if we denote by <m>\varpi(x)</m> the number of prime numbers less than <m>x</m>, it is known that
             <md>

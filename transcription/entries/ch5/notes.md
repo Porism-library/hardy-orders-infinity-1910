@@ -118,3 +118,12 @@ Claude and Codex reviewed the entry as first transcribed; these are the fixes fr
 - PDF 46–47: damaged e's corrected: considcrations → considerations, wc → we, becn → been.
 - PDF 44, footnote: "tban" really prints a closed b (compared at 1000 dpi with "than" on the same page). It is kept as printed, with a misprint comment.
 - PDF 44, 47, 49: the references to this chapter's own §§ 1, 2, 5 are plain xrefs now, not custom "§ n" text, under the renumbering rule.
+
+## After the second AI review (19 December)
+
+Claude and Codex reviewed the entry again after the first round of fixes. These are the fixes from that review, each checked on the scan.
+
+- PDF 40–41: the § 1 small type is three paragraphs, to the end of § 1, not two.
+- PDF 41–42: the § 3 small type covers cases (i) and (ii), to the end of § 3. Before, the comment named (i) only.
+- All small-type comments are now in the conventions' form.
+- Quotations are `sq`.
