@@ -1,8 +1,670 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: III. Some numerical illustrations -->
 <appendix xml:id="appendix-3" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 58 (PDF 72) -->
     <title>Some numerical illustrations</title>
-    <p>
-        Not yet transcribed (printed pages 58-62).
-    </p>
+
+    <introduction>
+        <p>
+            Mr J. Jackson, scholar of Trinity College, has been kind enough to
+            calculate for me the following numerical results, which will, I think,
+            be found instructive as comments on some of the matters dealt with in
+            the body of this tract and in <xref ref="appendix-2"/>.
+            It will of course be understood that, except in one or two instances, they are approximations
+            and sometimes quite rough approximations.
+        </p>
+    </introduction>
+
+    <!-- Original: 1. -->
+    <section xml:id="appendix-3-table-logarithms">
+        <title>Table of the functions <m>\log x</m>, <m>\log\log x</m>, <m>\log\log\log x</m>, etc.</title>
+
+        <tabular top="major" bottom="major" left="major" right="major" halign="center">
+            <col halign="left" right="minor"/>
+            <col halign="right" right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col/>
+            <row header="yes" bottom="minor">
+                <cell><m>x</m></cell>
+                <cell halign="center"><m>\log x</m></cell>
+                <cell><m>\log_2 x</m></cell>
+                <cell><m>\log_3 x</m></cell>
+                <cell><m>\log_4 x</m></cell>
+                <cell><m>\log_5 x</m></cell>
+            </row>
+            <row>
+                <cell>10</cell>
+                <cell>2.30</cell>
+                <cell>0.834</cell>
+                <cell><m>-0.182</m></cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+            </row>
+            <row>
+                <cell><m>10^3</m></cell>
+                <cell>6.91</cell>
+                <cell>1.933</cell>
+                <cell>0.659</cell>
+                <cell><m>-0.417</m></cell>
+                <cell><mdash/></cell>
+            </row>
+            <row>
+                <cell><m>10^6</m></cell>
+                <cell>13.82</cell>
+                <cell>2.626</cell>
+                <cell>0.966</cell>
+                <cell><m>-0.035</m></cell>
+                <cell><mdash/></cell>
+            </row>
+            <row>
+                <cell><m>10^{10}</m></cell>
+                <cell>23.03</cell>
+                <cell>3.137</cell>
+                <cell>1.143</cell>
+                <cell>0.134</cell>
+                <cell><m>-2.011</m></cell>
+            </row>
+            <row>
+                <cell><m>10^{15}</m></cell>
+                <cell>34.54</cell>
+                <cell>3.542</cell>
+                <cell>1.265</cell>
+                <cell>0.235</cell>
+                <cell><m>-1.449</m></cell>
+            </row>
+            <row>
+                <cell><m>10^{20}</m></cell>
+                <cell>46.05</cell>
+                <cell>3.830</cell>
+                <cell>1.343</cell>
+                <cell>0.295</cell>
+                <cell><m>-1.221</m></cell>
+            </row>
+            <row>
+                <cell><m>10^{30}</m></cell>
+                <cell>69.08</cell>
+                <cell>4.235</cell>
+                <cell>1.443</cell>
+                <cell>0.367</cell>
+                <cell><m>-1.003</m></cell>
+            </row>
+            <row>
+                <cell><m>10^{60}</m></cell>
+                <cell>138.15</cell>
+                <cell>4.928</cell>
+                <cell>1.595</cell>
+                <cell>0.467</cell>
+                <cell><m>-0.762</m></cell>
+            </row>
+            <row>
+                <cell><m>10^{100}</m></cell>
+                <cell>230.26</cell>
+                <cell>5.439</cell>
+                <cell>1.693</cell>
+                <cell>0.527</cell>
+                <cell><m>-0.641</m></cell>
+            </row>
+            <row>
+                <cell><m>10^{1000}</m></cell>
+                <cell>2302.58</cell>
+                <cell>7.742</cell>
+                <cell>2.047</cell>
+                <cell>0.716</cell>
+                <cell><m>-0.334</m></cell>
+            </row>
+            <row>
+                <cell><m>10^{10^6}</m></cell>
+                <cell halign="center"><m>2303 \times 10^3</m></cell>
+                <cell>14.650</cell>
+                <cell>2.685</cell>
+                <cell>0.987</cell>
+                <cell><m>-0.013</m></cell>
+            </row>
+            <row>
+                <cell><m>10^{10^{10}}</m></cell>
+                <cell halign="center"><m>2303 \times 10^7</m></cell>
+                <cell>23.860</cell>
+                <cell>3.172</cell>
+                <cell>1.154</cell>
+                <cell>0.144</cell>
+            </row>
+        </tabular>
+    </section>
+
+    <!-- page 59 (PDF 73) -->
+    <!-- Original: 2. -->
+    <section xml:id="appendix-3-table-exponentials">
+        <title>Table of the functions <m>e^x</m>, <m>e^{e^x}</m>, <m>e^{e^{e^x}}</m>, etc.</title>
+
+        <!-- The second column is headed "ex" as printed (not e^x, not e_1 x). -->
+        <tabular top="major" bottom="major" left="major" right="major" halign="center">
+            <col halign="left" right="minor"/>
+            <col halign="right" right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col/>
+            <row header="yes" bottom="minor">
+                <cell><m>x</m></cell>
+                <cell halign="center"><m>ex</m></cell>
+                <cell><m>e_2 x</m></cell>
+                <cell><m>e_3 x</m></cell>
+                <cell><m>e_4 x</m></cell>
+            </row>
+            <row>
+                <cell>1</cell>
+                <cell>2.718</cell>
+                <cell>15.154</cell>
+                <cell>3,814,260</cell>
+                <cell><m>10^{1{,}656{,}510}</m></cell>
+            </row>
+            <row>
+                <cell>2</cell>
+                <cell>7.389</cell>
+                <cell>1618.2</cell>
+                <cell><m>5.85 \times 10^{702}</m></cell>
+                <cell><mdash/></cell>
+            </row>
+            <row>
+                <cell>3</cell>
+                <cell>20.085</cell>
+                <cell><m>5.28 \times 10^8</m></cell>
+                <cell><m>10^{2.295 \times 10^8}</m></cell>
+                <cell><mdash/></cell>
+            </row>
+            <row>
+                <cell>5</cell>
+                <cell>148.413</cell>
+                <cell><m>2.85 \times 10^{64}</m></cell>
+                <cell><m>10^{1.24 \times 10^{64}}</m></cell>
+                <cell><mdash/></cell>
+            </row>
+            <row>
+                <cell>10</cell>
+                <cell>22026</cell>
+                <cell><m>9.44 \times 10^{9505}</m></cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+            </row>
+        </tabular>
+
+        <p>
+            The function <m>\log x</m> is defined only for <m>x > 0</m>, <m>\log_2 x</m> for <m>x > 1</m>,
+            <m>\log_3 x</m> for <m>x > e</m>, <m>\log_4 x</m> for <m>x > e^e = e_2</m>, and so on.
+            The values of the first few numbers <m>e</m>, <m>e_2</m>, <m>e_3</m>, <m>\dots</m> are given above,
+            viz. <m>e = 2.718</m>, <m>e_2 = 15.154</m>, <m>e_3 = 3{,}814{,}260</m>, <m>e_4 = 10^{1{,}656{,}510}</m>.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="appendix-3-table-factorials">
+        <title>Table of the functions <m>n!</m>, <m>n^n</m>, <m>n^{n^n}</m></title>
+
+        <tabular top="major" bottom="major" left="major" right="major" halign="center">
+            <col halign="left" right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col/>
+            <row header="yes" bottom="minor">
+                <cell><m>n</m></cell>
+                <cell><m>n!</m></cell>
+                <cell><m>n^n</m></cell>
+                <cell><m>n^{n^n}</m></cell>
+            </row>
+            <row>
+                <cell>1</cell>
+                <cell>1</cell>
+                <cell>1</cell>
+                <cell>1</cell>
+            </row>
+            <row>
+                <cell>2</cell>
+                <cell>2</cell>
+                <cell>4</cell>
+                <cell>16</cell>
+            </row>
+            <row>
+                <cell>3</cell>
+                <cell>6</cell>
+                <cell>27</cell>
+                <cell><m>7.634 \times 10^{12}</m></cell>
+            </row>
+            <row>
+                <cell>4</cell>
+                <cell>24</cell>
+                <cell>256</cell>
+                <cell><m>1.491 \times 10^{154}</m></cell>
+            </row>
+            <row>
+                <cell>5</cell>
+                <cell>120</cell>
+                <cell>3,125</cell>
+                <cell><m>9.55 \times 10^{2{,}184}</m></cell>
+            </row>
+            <row>
+                <cell>6</cell>
+                <cell>720</cell>
+                <cell>46,656</cell>
+                <cell><m>2.7 \times 10^{36{,}305}</m></cell>
+            </row>
+            <row>
+                <cell>7</cell>
+                <cell>5,040</cell>
+                <cell>823,543</cell>
+                <cell><m>1.4 \times 10^{695{,}974}</m></cell>
+            </row>
+            <row>
+                <!-- 16,827,216 as printed (8^8 = 16,777,216). -->
+                <cell>8</cell>
+                <cell>40,320</cell>
+                <cell>16,827,216</cell>
+                <cell><m>10^{15{,}151{,}345}</m></cell>
+            </row>
+            <row>
+                <cell>9</cell>
+                <cell>362,880</cell>
+                <cell><m>3.8742 \times 10^8</m></cell>
+                <cell><m>10^{369{,}693{,}100}</m></cell>
+            </row>
+            <row>
+                <cell>10</cell>
+                <cell>3,628,800</cell>
+                <cell><m>10^{10}</m></cell>
+                <cell><m>10^{10{,}000{,}000{,}000}</m></cell>
+            </row>
+            <row>
+                <cell>100</cell>
+                <cell><m>9.346 \times 10^{157}</m></cell>
+                <cell><m>10^{200}</m></cell>
+                <cell><mdash/></cell>
+            </row>
+            <row>
+                <cell><m>10^{10}</m></cell>
+                <cell><m>10^{9.57 \times 10^{10}}</m></cell>
+                <cell><m>10^{10^{11}}</m></cell>
+                <cell><mdash/></cell>
+            </row>
+        </tabular>
+    </section>
+
+    <!-- page 60 (PDF 74) -->
+    <!-- Original: 4. -->
+    <section xml:id="appendix-3-table-convergence">
+        <title>Table to illustrate the convergence of the series</title>
+
+        <p>
+            <ol marker="(1)" cols="3">
+                <li xml:id="appendix-3-convergent-series-1"><m>\displaystyle\sum_3^\infty \frac{1}{n \log n\, (\log\log n)^2}.</m></li>
+                <li xml:id="appendix-3-convergent-series-2"><m>\displaystyle\sum_2^\infty \frac{1}{n\, (\log n)^2}.</m></li>
+                <li xml:id="appendix-3-convergent-series-3"><m>\displaystyle\sum_1^\infty \frac{1}{n^s}\ (s = 1.1).</m></li>
+                <li xml:id="appendix-3-convergent-series-4"><m>\displaystyle\sum_1^\infty \frac{1}{n^s}\ (s = 1.5).</m></li>
+                <li xml:id="appendix-3-convergent-series-5"><m>\displaystyle\sum_1^\infty \frac{1}{n^s}\ (s = 2).</m></li>
+                <li xml:id="appendix-3-convergent-series-6"><m>\displaystyle\sum_1^\infty \frac{1}{n^s}\ (s = 10).</m></li>
+                <li xml:id="appendix-3-convergent-series-7"><m>\displaystyle\sum_1^\infty \frac{1}{n^s}\ (s = 100).</m></li>
+                <li xml:id="appendix-3-convergent-series-8"><m>\displaystyle\sum_0^\infty x^n\ (x = .9).</m></li>
+                <li xml:id="appendix-3-convergent-series-9"><m>\displaystyle\sum_0^\infty x^n\ (x = .5).</m></li>
+                <li xml:id="appendix-3-convergent-series-10"><m>\displaystyle\sum_0^\infty x^n\ (x = .1).</m></li>
+                <li xml:id="appendix-3-convergent-series-11"><m>\displaystyle 1 + \frac{1}{2!} + \frac{1}{3!} + \dots.</m></li>
+                <li xml:id="appendix-3-convergent-series-12"><m>\displaystyle 1 + \frac{1}{2^2} + \frac{1}{3^3} + \dots.</m></li>
+                <li xml:id="appendix-3-convergent-series-13"><m>\displaystyle\sum_0^\infty x^{n^2}\ (x = .9).</m></li>
+                <li xml:id="appendix-3-convergent-series-14"><m>\displaystyle\sum_0^\infty x^{n^2}\ (x = .5).</m></li>
+                <li xml:id="appendix-3-convergent-series-15"><m>\displaystyle\sum_0^\infty x^{n^2}\ (x = .1).</m></li>
+                <li xml:id="appendix-3-convergent-series-16"><m>\displaystyle \frac{1}{1^{1^1}} + \frac{1}{2^{2^2}} + \frac{1}{3^{3^3}} + \dots.</m></li>
+            </ol>
+        </p>
+
+        <tabular top="major" bottom="major" left="major" right="major" halign="center">
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col/>
+            <row header="yes">
+                <cell>Series</cell>
+                <cell>Sum</cell>
+                <cell colspan="4">Number of terms required to calculate the sum correctly to</cell>
+            </row>
+            <row header="yes">
+                <cell/>
+                <cell/>
+                <cell>2</cell>
+                <cell>10</cell>
+                <cell>100</cell>
+                <cell>1000</cell>
+            </row>
+            <row header="yes" bottom="minor">
+                <cell/>
+                <cell/>
+                <!-- Original: footnote * -->
+                <cell colspan="4">decimal places<tn>
+                    The phrase <sq>calculate the sum correctly to <m>m</m> decimal places</sq> is used as
+                    equivalent to <sq>calculate with an error less than <m>\frac{1}{2} \times 10^{-m}</m>.</sq>
+                    In the case of a very slowly convergent series the interpretation affects the numbers to a considerable
+                    extent.  The numbers would be considerably more difficult to calculate were the
+                    phrase interpreted in its literal sense.
+                </tn></cell>
+            </row>
+            <row>
+                <cell>1</cell>
+                <cell>38.43</cell>
+                <cell><m>10^{3.14 \times 10^{86}}</m></cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+            </row>
+            <row>
+                <cell>2</cell>
+                <cell>2.11</cell>
+                <cell><m>7.23 \times 10^{86}</m></cell>
+                <cell><m>10^{8.6 \times 10^9}</m></cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+            </row>
+            <row>
+                <cell>3</cell>
+                <cell>10.58</cell>
+                <cell><m>10^{33}</m></cell>
+                <cell><m>10^{113}</m></cell>
+                <cell><m>10^{1013}</m></cell>
+                <cell><m>10^{10013}</m></cell>
+            </row>
+            <row>
+                <cell>4</cell>
+                <cell>2.612</cell>
+                <cell>160,000</cell>
+                <cell><m>16 \times 10^{20}</m></cell>
+                <cell><m>16 \times 10^{200}</m></cell>
+                <cell><m>16 \times 10^{2000}</m></cell>
+            </row>
+            <row>
+                <cell>5</cell>
+                <cell><m>\frac{1}{6}\pi^2 = 1.64493</m></cell>
+                <cell>200</cell>
+                <cell><m>2 \times 10^{10}</m></cell>
+                <cell><m>2 \times 10^{100}</m></cell>
+                <cell><m>2 \times 10^{1000}</m></cell>
+            </row>
+            <row>
+                <cell>6</cell>
+                <cell>1.0009846</cell>
+                <cell>1</cell>
+                <cell>11</cell>
+                <cell><m>1.093 \times 10^{11}</m></cell>
+                <cell><m>1.093 \times 10^{111}</m></cell>
+            </row>
+            <row>
+                <cell>7</cell>
+                <cell><m>1 + (1.27 \times 10^{-30})</m></cell>
+                <cell>1</cell>
+                <cell>1</cell>
+                <cell>10</cell>
+                <cell><m>1.213 \times 10^{10}</m></cell>
+            </row>
+            <row>
+                <cell>8</cell>
+                <cell>10</cell>
+                <cell>73</cell>
+                <cell>247</cell>
+                <cell>2214</cell>
+                <cell>21883</cell>
+            </row>
+            <row>
+                <cell>9</cell>
+                <cell>2</cell>
+                <cell>9</cell>
+                <cell>36</cell>
+                <cell>336</cell>
+                <cell>3325</cell>
+            </row>
+            <row>
+                <cell>10</cell>
+                <cell><m>10/9</m></cell>
+                <cell>3</cell>
+                <cell>11</cell>
+                <cell>101</cell>
+                <cell>1001</cell>
+            </row>
+            <row>
+                <cell>11</cell>
+                <cell><m>e - 1 = 1.718282</m></cell>
+                <cell>5</cell>
+                <cell>13</cell>
+                <cell>70</cell>
+                <cell>440</cell>
+            </row>
+            <row>
+                <cell>12</cell>
+                <cell>1.291286</cell>
+                <cell>3</cell>
+                <cell>10</cell>
+                <cell>57</cell>
+                <cell>386</cell>
+            </row>
+            <row>
+                <cell>13</cell>
+                <cell>3.234989</cell>
+                <cell>8</cell>
+                <cell>15</cell>
+                <cell>46</cell>
+                <cell>148</cell>
+            </row>
+            <row>
+                <cell>14</cell>
+                <cell>1.564468</cell>
+                <cell>3</cell>
+                <cell>6</cell>
+                <cell>19</cell>
+                <cell>58</cell>
+            </row>
+            <row>
+                <cell>15</cell>
+                <cell>1.100100</cell>
+                <cell>2</cell>
+                <cell>4</cell>
+                <cell>11</cell>
+                <cell>32</cell>
+            </row>
+            <row>
+                <cell>16</cell>
+                <cell>1.062500</cell>
+                <cell>2</cell>
+                <cell>2</cell>
+                <cell>3</cell>
+                <cell>4</cell>
+            </row>
+        </tabular>
+
+        <!-- page 61 (PDF 75) -->
+        <p>
+            Such a series as <xref ref="appendix-3-convergent-series-7" text="custom">(7)</xref> is of course exceedingly rapidly convergent <em>at
+            first</em>, <foreign xml:lang="la">i.e.</foreign> a very few terms suffice to give the sum correctly to a
+            considerable number of places; but if the sums are wanted to a very large
+            number of places, even the series <xref ref="appendix-3-convergent-series-8" text="custom">(8)</xref> proves to be far more practicable.
+        </p>
+
+        <p>
+            Mr William Shanks (<pubtitle>Proc. Roy. Soc.</pubtitle>, vol. 21, p. 318) calculated
+            the value of <m>\pi</m> to 707 places of decimals from Machin's formula
+            <md>
+                <mrow>\pi = 16 \left(\frac{1}{5} - \frac{1}{3 \cdot 5^3} + \frac{1}{5 \cdot 5^5} - \dots\right) - 4 \left(\frac{1}{239} - \frac{1}{3 \cdot 239^3} + \dots\right).</mrow>
+            </md>
+            He does not state the number of terms be<!-- Misprint in the original: "be" for "he"; kept as printed --> found it necessary to use,
+            but, in a previous calculation to 530 places, used 747 terms of the
+            first and 219 terms of the second series.  He also (<foreign xml:lang="la">ibid.</foreign>, vol. 6, p. 397)
+            calculated <m>e</m> to 205 places from the series <xref ref="appendix-3-convergent-series-11" text="custom">(11)</xref>.
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="appendix-3-table-divergence">
+        <title>Table to illustrate the divergence of the series</title>
+
+        <p>
+            <ol marker="(1)" cols="2">
+                <li xml:id="appendix-3-divergent-series-1"><m>\displaystyle \frac{1}{\log\log 3} + \frac{1}{\log\log 4} + \dots.</m></li>
+                <li xml:id="appendix-3-divergent-series-2"><m>\displaystyle \frac{1}{\log 2} + \frac{1}{\log 3} + \dots.</m></li>
+                <li xml:id="appendix-3-divergent-series-3"><m>\displaystyle 1 + \frac{1}{\surd 2} + \frac{1}{\surd 3} + \dots.</m></li>
+                <li xml:id="appendix-3-divergent-series-4"><m>\displaystyle 1 + \frac{1}{2} + \frac{1}{3} + \dots.</m></li>
+                <li xml:id="appendix-3-divergent-series-5"><m>\displaystyle \frac{1}{2 \log 2} + \frac{1}{3 \log 3} + \dots.</m></li>
+                <li xml:id="appendix-3-divergent-series-6"><m>\displaystyle \frac{1}{3 \log 3 \log\log 3} + \frac{1}{4 \log 4 \log\log 4}.</m></li>
+            </ol>
+        </p>
+
+        <tabular top="major" bottom="major" left="major" right="major" halign="center">
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col/>
+            <row header="yes">
+                <cell>Series</cell>
+                <cell colspan="6">Number of terms required to make the sum greater than</cell>
+            </row>
+            <row header="yes" bottom="minor">
+                <cell/>
+                <cell>3</cell>
+                <cell>5</cell>
+                <cell>10</cell>
+                <cell>100</cell>
+                <cell>1000</cell>
+                <cell><m>10^6</m></cell>
+            </row>
+            <row>
+                <cell>1</cell>
+                <cell>1</cell>
+                <cell>1</cell>
+                <cell>1</cell>
+                <cell>116</cell>
+                <cell>1800</cell>
+                <cell><m>2.6 \times 10^6</m></cell>
+            </row>
+            <row>
+                <cell>2</cell>
+                <cell>3</cell>
+                <cell>7</cell>
+                <cell>20</cell>
+                <cell>440</cell>
+                <cell>7600</cell>
+                <cell><m>1.5 \times 10^7</m></cell>
+            </row>
+            <row>
+                <cell>3</cell>
+                <cell>5</cell>
+                <cell>10</cell>
+                <cell>33</cell>
+                <cell>2500</cell>
+                <cell><m>2.5 \times 10^5</m></cell>
+                <cell><m>2.5 \times 10^{11}</m></cell>
+            </row>
+            <row>
+                <cell>4</cell>
+                <cell>11</cell>
+                <cell>82</cell>
+                <cell>12390</cell>
+                <cell><m>10^{43}</m></cell>
+                <cell><m>10^{.43 \times 10^3}</m></cell>
+                <!-- The last superscript prints as 0 (10^{.43 x 10^0}); 10^6 is expected.  Kept as printed. -->
+                <cell><m>10^{.43 \times 10^0}</m></cell>
+            </row>
+            <row>
+                <cell>5</cell>
+                <cell>8690</cell>
+                <cell><m>1.3 \times 10^{29}</m></cell>
+                <cell><m>10^{4300}</m></cell>
+                <cell><m>10^{5 \times 10^{42}}</m></cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+            </row>
+            <row>
+                <cell>6</cell>
+                <cell>1</cell>
+                <cell>60 <em>to</em> 70</cell>
+                <cell><m>10^{10^{100}}</m></cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+            </row>
+        </tabular>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="appendix-3-roots-equations">
+        <title>Roots of certain equations</title>
+
+        <p>
+            (i) The equation <m>e^x = x^{1{,}000{,}000}</m> has a root just larger than unity (the
+            excess of the root over unity being practically <m>10^{-6}</m>) and a large root
+            in the neighbourhood of 16,610,800.  The equation <m>e^x = 1{,}000{,}000\, x^{1{,}000{,}000}</m>
+            has roots nearly equal to those of the above.  The one near unity is
+            practically <m>12.82 \times 10^{-6}</m> less than unity, while the large root exceeds
+            the root of the above equation by about 13.82.
+        </p>
+
+        <!-- page 62 (PDF 76) -->
+        <p>
+            (ii) The equation <m>e^{x^2} = x^{10^{10}}</m> has a root somewhere near 357,500.
+        </p>
+
+        <p>
+            (iii) The equation <m>e^{e^x} = 10^{10} x^{10} e^{10^{10} x^{10}}</m> has a root near 64.7.
+            The root differs by less than <m>10^{-26}</m> from the corresponding root of <m>e^x = 10^{10} x^{10}</m>.
+            The corresponding root of <m>e^x = x^{10}</m> is about 35.8.
+        </p>
+
+        <p>
+            (iv) The positive roots of <m>x^{x^x} = 1{,}000{,}000</m> and <m>x^{x^x} = 10^{1{,}000{,}000}</m> are
+            approximately 2.68 and 7.11.
+        </p>
+
+        <p>
+            (v) If <m>x^{10} = 10^y</m>, then for <m>x = 100</m>, <m>y = 20</m>; and for <m>x = 10^{10}</m>, <m>y = 100</m>.
+        </p>
+
+        <p>
+            If <m>x^{10^{10}} = 10^{10^y}</m>, tben<!-- Misprint in the original: "tben" for "then"; kept as printed --> for <m>x = 100</m>, <m>y = 10.30</m>; for <m>x = 10^{10}</m>, <m>y = 11</m>; and
+            for <m>x = 10^{10^{10}}</m>, <m>y = 20</m>.
+        </p>
+
+        <p>
+            If <m>x^{10^{10^{10}}} = 10^{10^{10^y}}</m>, then for <m>x = 10^{10}</m>, <m>y = 10 + (4.3 \times 10^{-11})</m>; for <m>x = 10^{10^{10}}</m>,
+            <m>y = 10 + (4.3 \times 10^{-10})</m>; and for <m>x = 10^{10^{10^{10}}}</m>, <m>y = 10.30</m>.
+        </p>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="appendix-3-numbers-physics">
+        <title>Some numbers of physics</title>
+
+        <p>
+            The distance to <m>\alpha</m> Centauri is roughly 26,000,000,000,000 miles or
+            <m>1.65 \times 10^{18}</m> inches.  The number of inches lies between <m>19!</m> and <m>20!</m> and
+            is approximately equal to <m>e^{e^{3.74}}</m> or <m>16^{e^e}</m>.  Again, writing 15 letters to the
+            inch (an average size in print) a line to the star would be sufficient
+            for the writing at length of <m>10^{2.47 \times 10^{19}}</m>.  The latter number is
+            approximately equal to <m>(14 \times 10^{17})!</m>, <m>e^{e^{e^{3.83}}}</m>, or <m>(10^{6.5 \times 10^{12}})^{e^{e^e}}</m>.
+        </p>
+
+        <p>
+            If we take the distance to the end of the visible universe to be that
+            through which light travels in 10,000 years, we find that this distance
+            when expressed in wave-lengths of sodium light is measured roughly
+            by the numbers
+            <md>
+                <mrow>1.6 \times 10^{26}, \quad 26!, \quad e^{e^{4.10}}, \quad (53.6)^{e^e}, \quad 3.29^{3.29^{3.29}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If we assume the average distance between the centres of two
+            adjacent molecules of the earth's substance to be <m>10^{-8}</m> cm., we find
+            that the number of molecules in the earth is roughly
+            <md>
+                <mrow>10.8 \times 10^{50}, \quad 42!, \quad e^{e^{4.77}}, \quad (2333)^{e^e}, \quad 3.56^{3.56^{3.56}}.</mrow>
+            </md>
+        </p>
+    </section>
 </appendix>
