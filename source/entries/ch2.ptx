@@ -54,11 +54,11 @@
             <creator>Paul du Bois-Reymond</creator>
             <statement>
                 <p>
-                    Given any ascending scale of increasing functions <m>\phi_n</m>, i.e. a
+                    Given any ascending scale of increasing functions <m>\phi_n</m>, <foreign xml:lang="la">i.e.</foreign> a
                     series of functions such that
                     <m>\phi_1 \prec \phi_2 \prec \phi_3 \prec \dots</m>, we can always find a
                     function <m>f</m> which increases more rapidly than any function of the
-                    scale, i.e. which satisfies the relation <m>\phi_n \prec f</m> for all values
+                    scale, <foreign xml:lang="la">i.e.</foreign> which satisfies the relation <m>\phi_n \prec f</m> for all values
                     of <m>n</m>.
                 </p>
             </statement>
@@ -256,7 +256,7 @@
             <statement>
                 <p>
                     Given any continuous increasing function <m>\phi(x)</m>, we can always find
-                    an integral function <m>f(x)</m> (i.e. a function <m>f(x)</m> defined by a
+                    an integral function <m>f(x)</m> (<foreign xml:lang="la">i.e.</foreign> a function <m>f(x)</m> defined by a
                     power series <m>\sum a_n x^n</m> convergent for all values of <m>x</m>) such
                     that <m>f(x) \succ \phi(x)</m>.
                 </p>
@@ -583,6 +583,7 @@
         <!-- Original: three numbered italic statements 1.-3., page 14, each a theorem below -->
         <!-- Original: 1. (italic statement without a heading) -->
         <theorem xml:id="ch2-theorem-8-1">
+            <title>1</title>
             <statement>
                 <p>
                     However rapid the increase of <m>f</m>, as compared with that
@@ -593,6 +594,7 @@
         </theorem>
         <!-- Original: 2. (italic statement without a heading) -->
         <theorem xml:id="ch2-theorem-8-2">
+            <title>2</title>
             <statement>
                 <p>
                     If <m>f - \phi</m> is positive for <m>x > x_0</m>, we
@@ -602,6 +604,7 @@
         </theorem>
         <!-- Original: 3. (italic statement without a heading) -->
         <theorem xml:id="ch2-theorem-8-3">
+            <title>3</title>
             <statement>
                 <p>
                     If <m>f - \phi</m> is monotonic and not negative for
@@ -674,6 +677,7 @@
         </p>
         <!-- Original: 1. (italic statement without a heading) -->
         <theorem xml:id="ch2-theorem-8-small-1">
+            <title>1</title>
             <statement>
                 <p>
                     However great be the increase of <m>f</m> as compared with that
@@ -684,6 +688,7 @@
         </theorem>
         <!-- Original: 2. (italic statement without a heading) -->
         <theorem xml:id="ch2-theorem-8-small-2">
+            <title>2</title>
             <statement>
                 <p>
                     If <m>f - \phi</m> is positive for <m>x > x_0</m>, we
@@ -694,6 +699,7 @@
         </theorem>
         <!-- Original: 3. (italic statement without a heading) -->
         <theorem xml:id="ch2-theorem-8-small-3">
+            <title>3</title>
             <statement>
                 <p>
                     If <m>f - \phi</m> is monotonic and not negative for

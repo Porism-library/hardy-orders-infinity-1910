@@ -41,6 +41,10 @@ is raised in its notes for the reviewer rather than changed silently.
 - **Latin abbreviations** printed in italic (e.g., i.e., et seq., l.c., ibid.) are
   `<foreign xml:lang="la">`; other foreign phrases are `foreign` with their own language
   (`fr`, `de`).  Titles of books and journals are `pubtitle`; defined terms are `term`.
+- **Quotation marks.**  The book's quotation marks are single, so a quotation is `sq`;
+  `q` (double marks) is only for a quotation printed inside another one.
+- **Labelled unheaded results** printed with a number ("1.", "2.", …) are titled with the
+  number without its point ("1", "2", …), like the "(i)", "(ii)" titles.
 - **Cross-references (reviewer's rule).**  PreTeXt numbers divisions its own way, so a
   reference must never keep the printed number of a division PreTeXt renumbers.  Every
   reference to a division, anywhere in the book, is an `xref` to its `xml:id`, and PreTeXt

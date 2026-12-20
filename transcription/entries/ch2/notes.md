@@ -111,3 +111,10 @@ Claude and Codex reviewed the entry as first transcribed; these are the fixes fr
 - The two other italic results inside sentences (§ 7 "More precisely, *if* f ≻ φ (F) …", and § 8 "To these he may add the theorem … that f ≻ φ *involves* …") stay as text. They are woven into the sentence, and cutting them out would rewrite Hardy's prose.
 - The eight `§ <xref text="local"/>` references are plain xrefs now, under the renumbering rule.
 - *rôle*, *rôles* are now `foreign xml:lang="fr"`.
+
+## After the second AI review (19 December)
+
+Claude and Codex reviewed the entry again after the first round of fixes. These are the fixes from that review, each checked on the scan.
+
+- PDF 28–29: the six § 8 theorems are titled "1", "2", "3", their printed labels, as the conventions ask for labelled unheaded results.
+- PDF 22 and 24: *i.e.* (three places, inside the italic theorems) is `foreign xml:lang="la"`.
