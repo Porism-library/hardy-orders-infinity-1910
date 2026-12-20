@@ -61,7 +61,7 @@ is raised in its notes for the reviewer rather than changed silently.
   | --- | --- | --- |
   | Chapters I–VII | Chapters 1–7 | `ch1` … `ch7` |
   | Chapter k, § n | Section k.n | `chk-art-n` (chapter VII: `ch7-section-n`) |
-  | Chapter VII, § 2 (i)–(vi) | Theorems 7.2.x, titled "(i)"–"(vi)" | `ch7-theorem-2-i` … `ch7-theorem-2-vi` |
+  | Chapter VII, § 2 (i)–(vi) | Theorems 7.1–7.6 (theorems are numbered within the chapter), titled "(i)"–"(vi)" | `ch7-theorem-2-i` … `ch7-theorem-2-vi` |
   | Appendices I, II, III | Appendices A, B, C | `appendix-1`, `appendix-2`, `appendix-3` |
   | Appendix II, A–E | Sections B.1–B.5 | `appendix-2-section-convergence-divergence`, `-asymptotic-formulae`, `-prime-numbers`, `-integral-functions`, `-power-series` |
 
