@@ -4,6 +4,10 @@
     <source>
         <directories generated="../generated-assets"/>
     </source>
+    <common>
+        <!-- One HTML page per chapter (and per appendix), not per section. -->
+        <chunking level="1"/>
+    </common>
     <numbering>
         <divisions level="2"/>
         <blocks level="1"/>
