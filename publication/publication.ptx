@@ -12,7 +12,7 @@
         <divisions level="2"/>
         <blocks level="1"/>
         <equations level="1"/>
-        <figures level="1"/>
+        <figures level="1" distinct="yes"/>
         <footnotes level="0"/>
     </numbering>
     <latex>
