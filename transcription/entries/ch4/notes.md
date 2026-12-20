@@ -113,3 +113,9 @@ This entry was written before the book conventions reached `main`. Checked again
 Claude and Codex reviewed the entry as first transcribed; these are the fixes from their findings that I checked on the scan.
 
 - PDF 37, § 1: "(every r)" is printed in italic (twice). It was upright and is now `\textit{(every }r\textit{)}`.
+
+## After the second AI review (19 December)
+
+Claude and Codex reviewed the entry again after the first round of fixes. These are the fixes from that review, each checked on the scan.
+
+- Quotations are `sq` (single marks in the book).
