@@ -3,6 +3,6 @@
 <project ptx-version="2">
     <targets>
         <target name="web" format="html"/>
-        <target name="print" format="pdf"/>
+        <target name="print" format="pdf" xsl="porism-latex.xsl"/>
     </targets>
 </project>

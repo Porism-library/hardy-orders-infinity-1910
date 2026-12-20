@@ -11,4 +11,10 @@
         <figures level="1"/>
         <footnotes level="0"/>
     </numbering>
+    <latex>
+        <page>
+            <!-- Count the running head inside the 9in text block, so it sits a full inch below the page edge. -->
+            <geometry>includehead, top=1in, bottom=1in</geometry>
+        </page>
+    </latex>
 </publication>
