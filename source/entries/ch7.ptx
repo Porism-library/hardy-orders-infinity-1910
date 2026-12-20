@@ -16,7 +16,7 @@
 
         <!-- Original: unnumbered italic subhead, centred, page 41 -->
         <paragraphs xml:id="ch7-paragraphs-functions-ratio">
-            <title>The functions <m>\dfrac{f(x+a)}{f(x)}</m>, <m>\dfrac{f(ax)}{f(x)}</m>, etc</title>
+            <title>The functions <m>\dfrac{f(x+a)}{f(x)}</m>, <m>\dfrac{f(ax)}{f(x)}</m>, etc.</title>
             <p>
                 It is often necessary to obtain approximations to such functions as
                 <md>
@@ -203,7 +203,7 @@
                 has given the following more precise definitions.
             </p>
             <p>
-                He defines <m>\psi(x, u, u_1, \dots)</m> to be an <q>approximate form</q> of <m>y</m> if
+                He defines <m>\psi(x, u, u_1, \dots)</m> to be an <sq>approximate form</sq> of <m>y</m> if
                 <md>
                     <mrow>y = \psi(x, u, u_1, \dots),</mrow>
                 </md>
@@ -457,7 +457,7 @@
             close. It is a theory that has found, and is finding, a large and
             increasing variety of applications in various branches of mathematics:
             the nature of some of these applications the reader may glean from
-            <xref ref="appendix-2" text="custom">Appendix II</xref>.
+            <xref ref="appendix-2"/>.
         </p>
     </section>
 </chapter>

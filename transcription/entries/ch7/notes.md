@@ -90,3 +90,11 @@ This entry was written before the book conventions reached `main`. Checked again
 Claude and Codex reviewed the entry as first transcribed; these are the fixes from their findings that I checked on the scan.
 
 - PDF 57: "where α ≻ ½" is now "where α > ½". The print has the ordinary greater-than sign.
+
+## After the second AI review (19 December)
+
+Claude and Codex reviewed the entry again after the first round of fixes. These are the fixes from that review, each checked on the scan.
+
+- PDF 55: the subhead keeps the abbreviation's point: "… etc.".
+- PDF 60: the reference to Appendix II is a plain `<xref ref="appendix-2"/>`. I missed it in the first round.
+- PDF 57: ‘approximate form’ is `sq`.
