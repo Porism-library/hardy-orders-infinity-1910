@@ -62,7 +62,8 @@ the symbol is defined) may want the same symbol; they should reuse this macro.
 1. **Italic a against α.**  At 300 dpi the two differ only slightly (the italic a has a
    hook at the top left, α is rounder with a tail to the right).  Read as follows:
    - p. 21 (PDF 35): "however large be α ... x^α" — Greek (glyph closer to α; the sentence
-     pairs it with β).
+     pairs it with β). An AI review later read it as a; the reviewer ruled on 2026-12-20
+     that it is the short-tailed α, so it stays.
    - p. 23 (PDF 37), § 2 (ii): f = x^a(lx)^b, φ = e^{A(lx)^α(llx)^β}, (a, A, α > 0);
      "f = e(alx + bllx)"; then "If α < 1 ... if α > 1 ... If α = 1, β < 0 ... If α = 1,
      β = 0, a > A ..." — the conditions on the exponent are α, those compared with A are a.
