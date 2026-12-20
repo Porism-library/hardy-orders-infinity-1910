@@ -8,17 +8,17 @@
     <section xml:id="ch1-art-1">
         <title/>
         <p>
-            The notions of the <q>order of greatness</q> or <q>order of smallness</q>
-            of a function <m>f(n)</m> of a positive integral variable <m>n</m>, when <m>n</m> is <q>large,</q>
-            or of a function <m>f(x)</m> of a continuous variable <m>x</m>, when <m>x</m> is <q>large</q> or
-            <q>small</q> or <q>nearly equal to <m>a</m>,</q> are of the greatest importance even in
+            The notions of the <sq>order of greatness</sq> or <sq>order of smallness</sq>
+            of a function <m>f(n)</m> of a positive integral variable <m>n</m>, when <m>n</m> is <sq>large,</sq>
+            or of a function <m>f(x)</m> of a continuous variable <m>x</m>, when <m>x</m> is <sq>large</sq> or
+            <sq>small</sq> or <sq>nearly equal to <m>a</m>,</sq> are of the greatest importance even in
             the most elementary stages of mathematical analysis<!-- Original: footnote * on page 1 --><fn>See, for instance, my <pubtitle>Course of pure mathematics</pubtitle>, pp. 168 <foreign xml:lang="la">et seq.</foreign>, 183 <foreign xml:lang="la">et seq.</foreign>, 344 <foreign xml:lang="la">et seq.</foreign>, 350.</fn>.
             The student
             soon learns that as <m>x</m> tends to infinity (<m>x \to \infty</m>) then also <m>x^2 \to \infty</m>, and
             moreover that <m>x^2</m> tends to infinity <em>more rapidly than <m>x</m></em>, <foreign xml:lang="la">i.e.</foreign> that the
             ratio <m>x^2/x</m> tends to infinity as well; and that <m>x^3</m> tends to infinity more
             rapidly than <m>x^2</m>, and so on indefinitely: and it is not long before he
-            begins to appreciate the idea of a <q>scale of infinity</q> <m>(x^n)</m> formed by the
+            begins to appreciate the idea of a <sq>scale of infinity</sq> <m>(x^n)</m> formed by the
             functions <m>x, x^2, x^3, \dots, x^n, \dots</m>. This scale he may supplement and to
             some extent complete by the interpolation of fractional powers of <m>x</m>,
             and, when he is familiar with the elements of the theory of the
@@ -40,7 +40,7 @@
             greater. It is the systematic study of them, the investigation of
             general theorems concerning them and ready methods of handling
             them, that is the subject of Paul du Bois-Reymond's <foreign xml:lang="de">Infinitärcalcül</foreign>
-            or <q>calculus of infinities.</q>
+            or <sq>calculus of infinities.</sq>
         </p>
     </section>
 
@@ -48,9 +48,9 @@
     <section xml:id="ch1-art-2">
         <title/>
         <p>
-            The notion of the <q>order</q> or the <q>rate of increase</q> of a function
-            is essentially a relative one. If we wish to say that <q>the rate of
-            increase of <m>f(x)</m> is so and so</q> all we can say is that it is greater than,
+            The notion of the <sq>order</sq> or the <sq>rate of increase</sq> of a function
+            is essentially a relative one. If we wish to say that <sq>the rate of
+            increase of <m>f(x)</m> is so and so</sq> all we can say is that it is greater than,
             equal to, or less than that of some other function <m>\phi(x)</m>.
         </p>
         <p>
@@ -114,13 +114,13 @@
             (iv) It may happen that <m>f/\phi</m> neither tends to infinity nor to zero,
             nor remains between fixed positive limits.
         </p>
-        <!-- Original: the next paragraph is set in smaller type, with Fig. 1 beside it -->
+        <!-- Small type in the original: from "Suppose, for example" to the end of § 2 ("Later on …"), with Fig. 1 beside it -->
         <p>
             Suppose, for example, that <m>\phi_1</m>, <m>\phi_2</m> are two continuous and increasing
             functions such that <m>\phi_1 \succ \phi_2</m>. A glance at the
             figure (<xref ref="ch1-figure-1"/>) will probably show with sufficient
             clearness how we can construct, by means of a
-            <q>staircase</q> of straight or curved lines, running
+            <sq>staircase</sq> of straight or curved lines, running
             backwards and forwards between the graphs of
             <m>\phi_1</m> and <m>\phi_2</m>, the graph of a steadily increasing
             function <m>f</m> such that <m>f = \phi_1</m> for <m>x = x_1, x_3, \dots</m> and
@@ -158,6 +158,7 @@
             Later on (<xref ref="ch5-art-3"/>) we shall meet with cases of this kind in which the
             functions are defined by explicit analytical formulae.
         </p>
+        <!-- End of small type -->
     </section>
 
     <!-- Original: § 3 -->
@@ -180,7 +181,7 @@
             It is however important to observe (i) that <m>f \succcurlyeq \phi</m> is not logically
             equivalent to the negation of <m>f \prec \phi</m><!-- Original: footnote * on page 3 --><fn>The relations <m>f \succcurlyeq \phi</m>, <m>f \prec \phi</m> are mutually exclusive but not exhaustive: <m>f \succcurlyeq \phi</m>
             implies the negation of <m>f \prec \phi</m>, but the converse is not true.</fn> and (ii) that it is not logically
-            equivalent to the alternative <q><m>f \succ \phi</m> <em>or</em> <m>f \asymp \phi</m>.</q> Thus, in the example
+            equivalent to the alternative <sq><m>f \succ \phi</m> <em>or</em> <m>f \asymp \phi</m>.</sq> Thus, in the example
             discussed at the end of <xref ref="ch1-art-2"/>, <m>\phi_1 \succcurlyeq f \succcurlyeq \phi_2</m>, but no one of the relations
             <m>\phi_1 \succ f</m>, etc. holds. If however we know that one of the relations
             <m>f \succ \phi</m>, <m>f \asymp \phi</m>, <m>f \prec \phi</m> <em>must</em> hold, then these various assertions <em>are</em>
@@ -345,14 +346,14 @@
             <md>
                 <mrow>f \lt \delta\phi\quad (x \gt x_0)</mrow>
             </md>
-            means <q>however small <m>\delta</m>, we can find <m>x_0</m> so that <m>f \lt \delta\phi</m> for <m>x \gt x_0</m>,</q>
+            means <sq>however small <m>\delta</m>, we can find <m>x_0</m> so that <m>f \lt \delta\phi</m> for <m>x \gt x_0</m>,</sq>
             <foreign xml:lang="la">i.e.</foreign> means the same as <m>f \prec \phi</m>; and <m>\phi \gt \Delta f\ (x \gt x_0)</m> means the same:
             and
             <md>
                 <mrow>(\log x)^\Delta \prec x^\delta</mrow>
             </md>
-            means <q>any power of <m>\log x</m>, however great, tends to infinity more
-            slowly than any positive power of <m>x</m>, however small.</q>
+            means <sq>any power of <m>\log x</m>, however great, tends to infinity more
+            slowly than any positive power of <m>x</m>, however small.</sq>
         </p>
         <p>
             Finally, we denote by <m>\epsilon</m> a function (of a variable or variables
@@ -365,7 +366,7 @@
             are equivalent to one another.
         </p>
         <!-- page 7 (PDF 21) -->
-        <!-- Original: the next paragraph and its relations are set in smaller type -->
+        <!-- Small type in the original: from here to the end of the chapter -->
         <p>
             In order to become familiar with the use of the symbols defined in the
             preceding sections the reader is advised to verify the following relations; in

@@ -89,3 +89,11 @@ Claude and Codex reviewed the entry as first transcribed; these are the fixes fr
 
 - PDF 17, Fig. 1 description: the staircase f never falls. P3 → P4 rises gently; the old text said "down to P4".
 - PDF 16: the defined term *increase* is now `term`, not `em`.
+
+## After the second AI review (19 December)
+
+Claude and Codex reviewed the entry again after the first round of fixes. These are the fixes from that review, each checked on the scan.
+
+- PDF 17: the small type runs from "Suppose, for example" to the end of § 2, so it includes "Later on …". The comment now says so, in the conventions' form, and `<!-- End of small type -->` closes it.
+- PDF 21: the small-type comment is now in the conventions' form.
+- Quotations are `sq`, since the book's quotation marks are single (new convention).
