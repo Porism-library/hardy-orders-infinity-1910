@@ -103,3 +103,10 @@ Claude and Codex reviewed the entry as first transcribed; these are the fixes fr
 - PDF 52–53: `<ie/>` and `<eg/>` are now `foreign xml:lang="la"`. PDF 52: the defined term *type* is now `term`.
 - PDF 54–55: "*Examples.*" is now a `paragraphs` titled Examples, holding (i)–(iv).
 - The two theorems of § 3 already keep their printed labels 1. and 2. in Original comments.
+
+## After the second AI review (19 December)
+
+Claude and Codex reviewed the entry again after the first round of fixes. These are the fixes from that review, each checked on the scan.
+
+- The two § 3 theorems are titled "1" and "2", their printed labels (conventions: labelled unheaded results are titled).
+- PDF 55: the § 5 quotation is `sq` (single marks).

@@ -140,6 +140,7 @@
 
         <!-- Original: 1. (italic statement without a heading), page 38 -->
         <theorem xml:id="ch6-theorem-type-exponential">
+            <title>1</title>
             <statement>
                 <p>
                     If <m>f</m> is an increasing function, and <m>f' \succ f</m>, then <m>f \succ e^{\Delta x}</m>.
@@ -162,6 +163,7 @@
 
         <!-- Original: 2. (italic statement without a heading), page 38 -->
         <theorem xml:id="ch6-theorem-type-general">
+            <title>2</title>
             <statement>
                 <p>
                     More generally, if <m>v</m> is any increasing function, <m>f'/f \succ v'/v</m> involves <m>f \succ v^{\Delta}</m> or <m>f \prec v^{-\Delta}</m>, according as <m>f</m> is an increasing or a decreasing function; and <m>f'/f \prec v'/v</m> involves <m>f \prec v^{\delta}</m> or <m>f \succ v^{-\delta}</m>.
@@ -413,7 +415,7 @@
 
         <blockquote>
             <p>
-                <q><em><m>a_n \succ b_n</m>, <m>a_n \prec b_n</m>, <m>a_n \asymp b_n</m>, <m>a_n \asympbar b_n</m>, <m>a_n \sim b_n</m> involve the corresponding equations for <m>A_n</m>, <m>B_n</m>, if one at least of <m>A_n</m>, <m>B_n</m> tends to infinity with <m>n</m></em></q>
+                <sq><em><m>a_n \succ b_n</m>, <m>a_n \prec b_n</m>, <m>a_n \asymp b_n</m>, <m>a_n \asympbar b_n</m>, <m>a_n \sim b_n</m> involve the corresponding equations for <m>A_n</m>, <m>B_n</m>, if one at least of <m>A_n</m>, <m>B_n</m> tends to infinity with <m>n</m></em></sq>
             </p>
         </blockquote>
 
