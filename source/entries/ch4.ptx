@@ -2,7 +2,262 @@
 <!-- Original: IV. Special problems connected with logarithmico-exponential scales -->
 <chapter xml:id="ch4" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Special problems connected with logarithmico-exponential scales</title>
-    <p>
-        Not yet transcribed (printed pages 21-26).
-    </p>
+
+    <!-- page 21 (PDF 35) -->
+    <!-- Original: § 1 -->
+    <section xml:id="ch4-art-1">
+        <title>The functions <m>e_r(l_s x)^\mu</m></title>
+        <p>
+            We have agreed to express the fact that, however large be <m>\alpha</m> and however small be <m>\beta</m>, <m>x^\alpha</m> has an increase less than that of <m>e^{x^\beta}</m>, by<!-- Original: footnote *, p. 21, marked on the equation number (1) --><fn>Such a relation as <!-- displayed in the original --><m>x^{\Delta_1}(lx)^{\Delta_2} \prec e^{\delta_1 x^{\delta_2}(lx)^{-\Delta_3}}</m> might at first sight appear to afford more information than <xref ref="ch4-equation-1-1"/>: but <!-- displayed in the original --><m>x^{\Delta_1}(lx)^{\Delta_2} \prec x^{\Delta_1'}. \quad \delta_1 x^{\delta_2}(lx)^{-\Delta_3} \succ x^{\delta_2'}</m>, where <m>\Delta_1'</m>, <m>\delta_2'</m> are any positive numbers greater than <m>\Delta_1</m> and less than <m>\delta_2</m> respectively. Hence our relation really expresses no more than <xref ref="ch4-equation-1-1"/>.</fn>
+            <!-- Original: (1) -->
+            <md xml:id="ch4-equation-1-1" number="yes">
+                x^\Delta \prec e^{x^\delta}.
+            </md>
+        </p>
+        <p>
+            Let us endeavour to find a function <m>f</m> such that
+            <!-- Original: (2) -->
+            <md xml:id="ch4-equation-1-2" number="yes">
+                x^\Delta \prec f \prec e^{x^\delta}.
+            </md>
+        </p>
+        <p>
+            If <m>\phi_1 \succ \phi_2</m>, <m>e^{\phi_1} \succ e^{\phi_2}</m> (<xref ref="ch2-art-8"/>). Thus <xref ref="ch4-equation-1-2"/> will certainly be satisfied if
+            <md>
+                \log x \prec \log f \prec x^\delta.
+            </md>
+            Hence a solution of our problem is given by
+            <md>
+                f = e^{(\log x)^{1+\delta}}.
+            </md>
+        </p>
+        <!-- page 22 (PDF 36) -->
+        <p>
+            Similarly we can prove that
+            <md>
+                f = e^{(\log x)^{1-\delta}}
+            </md>
+            satisfies
+            <md>
+                (\log x)^\Delta \prec f \prec x^\delta.
+            </md>
+        </p>
+        <p>
+            It will be convenient to write
+            <md>
+                e_0 x \equiv l_0 x \equiv x,
+            </md>
+            and then we have the relations
+            <!-- Original: (3) -->
+            <md xml:id="ch4-equation-1-3" number="yes">
+                e_0(l_1 x)^\gamma \prec e_1(l_1 x)^{1-\delta} \prec e_0(l_0 x)^\gamma \prec e_1(l_1 x)^{1+\delta} \prec e_1(l_0 x)^\gamma,
+            </md>
+            where <m>\gamma</m> denotes <em>any</em> positive number<!-- Original: footnote *, p. 22 --><fn>Here <m>\delta</m>, as usual, denotes <sq>any positive number however small.</sq> Of course, in using the index <m>1 - \delta</m>, it is tacitly implied that <m>\delta \lt 1</m>.</fn>.
+        </p>
+        <p>
+            Let us now consider the functions
+            <md>
+                f = e_r(l_s x)^\mu, \quad f' = e_{r'}(l_{s'} x)^\mu,
+            </md>
+            where <m>\mu</m>, <m>\mu'</m> are positive and not equal to 1. If <m>r = r'</m>, <m>f \succ f'</m> or <m>f \prec f'</m> according as <m>s \lt s'</m> or <m>s \gt s'</m>. If <m>s = s'</m>, the same relations hold according as <m>r \gt r'</m> or <m>r \lt r'</m>. If <m>r = r'</m> and <m>s = s'</m>, then <m>f \succ f'</m> or <m>f \prec f'</m> according as <m>\mu \gt \mu'</m> or <m>\mu \lt \mu'</m>. Leaving these cases aside, suppose <m>s \gt s'</m>, <m>s - s' = \sigma \gt 0</m>. Putting <m>l_{s'} x = y</m>, we obtain
+            <md>
+                f = e_r(l_\sigma y)^\mu, \quad f' = e_{r'} y^{\mu'}.
+            </md>
+            If <m>r \lt r'</m> it is clear that <m>f \prec \phi</m>. If <m>r \gt r'</m>, let <m>r - r' = \rho</m>; then
+            <md>
+                l_r f = (l_\sigma y)^\mu, \quad l_r f' = l_\rho y^{\mu'} \asympbar l_\rho y:
+            </md>
+            if <m>\rho \gt 1</m> the symbol <m>\asympbar</m> may be replaced by <m>\sim</m>. If <m>\sigma \gt \rho</m>, <m>l_r f \prec l_r f'</m> and so <m>f \prec f'</m>. If <m>\sigma \lt \rho</m>, <m>f \succ f'</m>. If <m>\sigma = \rho</m>, <m>f \succ f'</m> or <m>f \prec f'</m> according as <m>\mu \gt 1</m> or <m>\mu \lt 1</m>. Thus
+            <md>
+                f \succ f' \ (r - s \gt r' - s'), \quad f \prec f' \ (r - s \lt r' - s'),
+            </md>
+            while if <m>r - s = r' - s'</m>, <m>f \succ f'</m> or <m>f \prec f'</m> according as <m>\mu \gt 1</m> or <m>\mu \lt 1</m>, <m>\mu</m> being the exponent of the logarithm of higher order which occurs in <m>f</m> or <m>f'</m>.
+        </p>
+        <p>
+            From this it follows that
+            <md>
+                <mrow>\ldots e_1(l_2 x)^{1-\delta} \prec e_0(l_1 x)^\gamma \equiv (lx)^\gamma \prec e_1(l_2 x)^{1+\delta} \prec e_2(l_3 x)^{1+\delta} \prec \ldots</mrow>
+                <mrow>\ldots \prec e_2(l_2 x)^{1-\delta} \prec e_1(l_1 x)^{1-\delta} \prec e_0(l_0 x)^\gamma \equiv x^\gamma \prec e_1(l_1 x)^{1+\delta} \prec \ldots</mrow>
+                <mrow>\ldots \prec e_3(l_2 x)^{1-\delta} \prec e_2(l_1 x)^{1-\delta} \prec e_1(l_0 x)^\gamma \equiv ex^\gamma \prec e_2(l_1 x)^{1+\delta} \prec \ldots</mrow>
+            </md>
+        </p>
+        <p>
+            These relations enable us to interpolate to any extent among what we may call the fundamental logarithmico-exponential orders of infinity, viz. <m>(l_k x)^\gamma</m>, <m>x^\gamma</m>, <m>e_k x^\gamma</m>. Thus
+            <md>
+                <mrow>\amp e^{(lx)^{1+\delta}}, \quad e^{e^{(llx)^{1+\delta}}}, \quad \ldots,</mrow>
+                <mrow>\text{and} \qquad \amp e^{e^{(lx)^{1-\delta}}}, \quad e^{e^{e^{(llx)^{1-\delta}}}}, \quad \ldots,</mrow>
+            </md>
+            are two scales, the first rising from above <m>x^\gamma</m>, the second falling from below <m>ex^\gamma</m>, and never overlapping.
+        </p>
+        <p>
+            These scales, and the analogous scales which can be interpolated between other pairs of the fundamental logarithmico-exponential orders, possess
+            <!-- page 23 (PDF 37) -->
+            another interesting property. The two scales written above <em>cover up</em> (to put it roughly) <em>the whole interval between <m>x^\gamma</m> and <m>ex^\gamma</m>, so far as <m>L</m>-functions</em> (<xref ref="ch3-art-2"/>) <em>are concerned</em>: that is to say, it is impossible that an <m>L</m>-function <m>f</m> should satisfy
+            <md>
+                <mrow>f \amp \succ e_r(l_r x)^{1+\delta}, \amp \amp \textit{(every }r\textit{)},</mrow>
+                <mrow>f \amp \prec e_{r+1}(l_r x)^{1-\delta}, \amp \amp \textit{(every }r\textit{)};</mrow>
+            </md>
+            and the corresponding pairs of scales lying between <m>(l_{k+1} x)^\gamma</m> and <m>(l_k x)^\gamma</m>, or between <m>e_k x^\gamma</m> and <m>e_{k+1} x^\gamma</m>, possess a similar property. This property is analogous to that possessed (<xref ref="ch3-art-3"/>) by the scales <m>(l_r x)</m>, <m>(e_r x)</m>; viz. that no <m>L</m>-function <m>f</m> can satisfy <m>f \succ e_r x</m>, or <m>1 \prec f \prec l_r x</m>, for all values of <m>r</m>. A little consideration is all that is needed to render this theorem plausible: to attempt to carry out the details of a formal proof would occupy more space than we can afford.
+        </p>
+    </section>
+
+    <!-- Original: § 2 -->
+    <section xml:id="ch4-art-2">
+        <title/>
+        <p>
+            (i) <em>Compare the rates of increase of</em>
+            <md>
+                f = (lx)^{(lx)^\mu}, \quad \phi = x^{(lx)^{-\nu}}.
+            </md>
+        </p>
+        <p>
+            These functions are the same as <m>e\{(lx)^\mu llx\}</m>, <m>e\{(lx)^{1-\nu}\}</m>. If <m>\mu + \nu \geqq 1</m>, <m>f \succ \phi</m>; if <m>\mu + \nu \lt 1</m>, <m>f \prec \phi</m>.
+        </p>
+        <p>
+            (ii) <em>Compare the rates of increase of</em>
+            <md>
+                f = x^a (lx)^b, \quad \phi = e^{A(lx)^\alpha (llx)^\beta}, \qquad (a, A, \alpha \gt 0).
+            </md>
+            Here <m>f = e(alx + bllx)</m>. If <m>\alpha \lt 1</m>, then <m>f \succ \phi</m>; if <m>\alpha \gt 1</m>, then <m>f \prec \phi</m>. If <m>\alpha = 1</m>, <m>\beta \lt 0</m>, then <m>f \succ \phi</m>; if <m>\alpha = 1</m>, <m>\beta \gt 0</m>, then <m>f \prec \phi</m>. If <m>\alpha = 1</m>, <m>\beta = 0</m>, <m>a \gt A</m>, then <m>f \succ \phi</m>; if <m>\alpha = 1</m>, <m>\beta = 0</m>, <m>a \lt A</m>, then <m>f \prec \phi</m>. If <m>\alpha = 1</m>, <m>\beta = 0</m>, <m>a = A</m>, then <m>f \succ \phi</m> if <m>b \gt 0</m> and <m>f \prec \phi</m> if <m>b \lt 0</m>. Finally if <m>\alpha = 1</m>, <m>\beta = 0</m>, <m>a = A</m>, <m>b = 0</m> the two functions are identical.
+        </p>
+        <p>
+            (iii) <em>Compare the increase of <m>f = x^{\phi/(1+\phi)}</m>, where <m>\phi</m> is a function of <m>x</m> such that <m>\phi \succ 1</m>, with that of <m>x^\gamma</m>.</em>
+        </p>
+        <p>
+            It is clear that <m>f \preccurlyeq x</m>, but <m>f \succ x^\gamma</m> for any value of <m>\gamma</m> less than unity. For, if <m>x</m> is large enough, <m>\phi \gt n</m>, where <m>n</m> is any positive integer, and so
+            <md>
+                f \gt x^{n/(1+n)}.
+            </md>
+            Again <m>f = xe^{-lx/(1+\phi)}</m>, and so, if <m>\phi \prec lx</m>, <m>f \prec x</m>: but if <m>\phi \asymp lx</m>, <m>f \asymp x</m>; while if <m>\phi \succ lx</m>, <m>f \sim x</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 3 -->
+    <section xml:id="ch4-art-3">
+        <title>Successive approximations to a logarithmico-exponential function</title>
+        <p>
+            Consider such a function as
+            <md>
+                f = \surd(x)\,(lx)^2\, e^{\surd(lx)\,(l_2 x)^2\, e^{\surd(l_2 x)\,(l_3 x)^2}}.
+            </md>
+            If we omit one or more of the parts of the expression of <m>f</m> we obtain another function whose increase differs more or less widely from that of <m>f</m>. The question arises as to which parts are of the greatest and which of the least importance; <foreign xml:lang="la">i.e.</foreign> as to which are the parts whose omission affects the increase of <m>f</m> most or least fundamentally.
+        </p>
+        <p>
+            Taking logarithms we find
+            <!-- Original: (a) -->
+            <md xml:id="ch4-equation-3-a" number="yes">
+                lf = \tfrac{1}{2} lx + \surd(lx)\,(l_2 x)^2\, e^{\surd(l_2 x)\,(l_3 x)^2} + 2 l_2 x,
+            </md>
+            <!-- page 24 (PDF 38) -->
+            the three terms being arranged in order of importance. Again
+            <md>
+                l_2 f = l_2 x - l2 + \epsilon, \quad l_3 f = l_3 x + \epsilon,
+            </md>
+            where (<xref ref="ch1-art-5"/>) in each of the last equations <m>\epsilon</m> denotes a function (not the same function) which tends to zero as <m>x \to \infty</m>. If we neglect this term in each of them in turn we deduce the approximations
+            <md>
+                (1)\ f = x, \qquad (2)\ f = \surd x.
+            </md>
+        </p>
+        <p>
+            By neglecting the last term in the equation <xref ref="ch4-equation-3-a"/> we obtain the much closer approximation
+            <md>
+                (6)\quad f = \surd(x)\, e^{\surd(lx)(l_2 x)^2 e^{\surd(l_2 x)(l_3 x)^2}}.
+            </md>
+        </p>
+        <p>
+            In order to obtain a more complete series of approximations to <m>f</m> we must replace the equation <xref ref="ch4-equation-3-a"/> by a series of approximate equations. Now if
+            <md>
+                \phi = \surd(lx)\,(l_2 x)^2\, e^{\surd(l_2 x)\,(l_3 x)^2}
+            </md>
+            we have
+            <md>
+                <mrow>l\phi \amp = \tfrac{1}{2} l_2 x + \surd(l_2 x)\,(l_3 x)^2 + 2 l_3 x,</mrow>
+                <mrow>l_2 \phi \amp = l_3 x - l2 + \epsilon, \quad l_3 \phi = l_4 x + \epsilon.</mrow>
+            </md>
+            Hence we obtain (0) <m>\phi = lx</m>, (3) <m>\phi = \surd(lx)</m>, and (5) <m>\phi = \surd(lx)\, e^{\surd(l_2 x)\,(l_3 x)^2}</m> as approximations to the increase of <m>\phi</m>: of these, however, the first is valueless, inasmuch as it would make <m>\phi</m> preponderate over the first term on the right hand side of <xref ref="ch4-equation-3-a"/>.
+        </p>
+        <p>
+            A similar argument, applied to the function <m>e^{\surd(l_2 x)\,(l_3 x)^2}</m>, leads us to interpolate (4) <m>\phi = \surd(lx)\, e^{\surd(l_2 x)}</m> between (3) and (5). We can now, by adopting a series of approximate forms of the equation <xref ref="ch4-equation-3-a"/>, deduce a complete system of closer and closer approximations to the increase of <m>f</m>, viz.
+            <md>
+                <mrow>(1)\ x, \quad (2)\ \surd x, \quad (3)\ \surd(x)\, e^{\surd(lx)}, \quad (4)\ \surd(x)\, e^{\surd(lx)\, e^{\surd(l_2 x)}},</mrow>
+                <mrow>(5)\ \surd(x)\, e^{\surd(lx)\, e^{\surd(l_2 x)\,(l_3 x)^2}}, \quad (6)\ \surd(x)\, e^{\surd(lx)\,(l_2 x)^2\, e^{\surd(l_2 x)\,(l_3 x)^2}}.</mrow>
+            </md>
+            This order corresponds exactly to the order of importance of the various parts of the expression of <m>f</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 4 -->
+    <section xml:id="ch4-art-4">
+        <title>Legitimate and illegitimate forms of approximation to a logarithmico-exponential function</title>
+        <p>
+            In applications of this theory, such as occur, for instance, in the theory of integral functions, we are continually meeting such equations as
+            <!-- Original: (1) -->
+            <md xml:id="ch4-equation-4-1" number="yes">
+                f = (1 + \epsilon)\, e^{x^\alpha}, \quad f = e^{(1+\epsilon) x^\alpha}, \quad f = e^{x^{\alpha+\epsilon}}, \quad (\alpha \gt 0).
+            </md>
+        </p>
+        <p>
+            It is important to have clear ideas as to the degree of accuracy of such representations of <m>f</m>. The simplest method is to take logarithms repeatedly, as in <xref ref="ch4-art-3"/> above.
+        </p>
+        <p>
+            In the first example the term <m>\epsilon</m> does not affect the increase of <m>f</m>: we have <m>f \sim ex^\alpha</m>. This is not true in the second; but <m>lf \sim x^\alpha</m>, so that the term <m>\epsilon</m> does not affect the increase of <m>lf</m>; while in the third this is not true, though <m>llf \sim \alpha</m>. Of the three formulae the first gives the most, and the last the least, information as to the increase of <m>f</m> (see also <xref ref="ch7-section-3"/>).
+        </p>
+        <!-- page 25 (PDF 39) -->
+        <p>
+            Such a formula as
+            <!-- Original: (2) -->
+            <md xml:id="ch4-equation-4-2" number="yes">
+                f = xe^{(1+\epsilon) x^\alpha}
+            </md>
+            would not be a legitimate form of approximation at all. For the factor <m>e(\epsilon x^\alpha)</m> which is not completely specified may well be far more important than the explicitly expressed factor <m>x</m>: we might for example have <m>\epsilon = x^{-\beta}</m>, where <m>0 \lt \beta \lt \alpha</m>, in which case <m>e(\epsilon x^\alpha)</m> is more important than any power of <m>x</m>. Thus <xref ref="ch4-equation-4-2"/> does not really convey more information than the second equation <xref ref="ch4-equation-4-1"/>, and to use it would involve a logical error similar to that involved in saying that the sun's distance is 92,713,600 miles, with a probable error of some 100,000 miles.
+        </p>
+    </section>
+
+    <!-- Original: § 5 -->
+    <section xml:id="ch4-art-5">
+        <title>Attempts to represent orders of infinity by symbols</title>
+        <p>
+            It is natural to try to devise some simple method of representing orders of infinity by symbols which can be manipulated according to laws resembling as far as possible those of ordinary algebra. Thus Thomae<!-- Original: footnote *, p. 25 --><fn><pubtitle>Elementare Theorie der analytischen Funktionen</pubtitle>, S. 112.</fn> has proposed to represent the order of infinity of <m>f = x^\alpha (lx)^{\alpha_1} (l_2 x)^{\alpha_2} \ldots</m> by<!-- Original: footnote †, p. 25, marked at the end of the display --><fn>The reader will not confuse this use of the symbol <m>O</m> (which does not extend beyond this paragraph) with that explained in <xref ref="ch1-art-5"/>.</fn>
+            <md>
+                Of = \alpha + \alpha_1 l_1 + \alpha_2 l_2 + \ldots,
+            </md>
+            where the symbols <m>l_1</m>, <m>l_2</m>, <m>\ldots</m> are to be regarded as new units. It is clear that these units cannot, in relation to one another, obey the Axiom of Archimedes<!-- Original: footnote ‡, p. 25 --><fn><sq>If <m>x \gt y \gt 0</m>, we can find an integer <m>n</m> such that <m>ny \gt x</m>.</sq></fn>: however great <m>n</m>, <m>nl_2</m> cannot be as great as <m>l_1</m>, nor <m>nl_1</m> as great as 1.
+        </p>
+        <p>
+            The consideration of a few simple cases is enough to show that any such notation, if it is to be of any use, must obey the following laws:
+            <md>
+                <mrow>\text{(i)} \quad \amp \text{if } f \succcurlyeq \phi, \quad O(f + \phi) = Of;</mrow>
+                <mrow>\text{(ii)} \quad \amp O(f\phi) = Of + O\phi;</mrow>
+                <mrow>\text{(iii)} \quad \amp O\{f(\phi)\} = Of \times O\phi.</mrow>
+            </md>
+        </p>
+        <p>
+            And Pincherle<!-- Original: footnote §, p. 25 --><fn><foreign xml:lang="la">l.c.</foreign> (see <xref ref="ch2-fn-p13" text="custom">p. 13</xref> above).</fn> has pointed out that these laws are in any case inconsistent with the maintenance of the laws of algebra in their entirety. Thus if
+            <md>
+                Ox = 1, \quad Olx = \lambda,
+            </md>
+            we have, by (iii), <m>Ollx = \lambda^2</m>, and by (iii) and (ii),
+            <md>
+                Ol(xlx) = \lambda(1 + \lambda) = \lambda + \lambda^2;
+            </md>
+            and on the other hand, by (i),
+            <md>
+                Ol(xlx) = O(lx + llx) = \lambda.
+            </md>
+        </p>
+        <p>
+            Pincherle has suggested another system of notation; but the best yet formulated is Borel's<!-- Original: footnote ‖, p. 25 --><fn><pubtitle>Leçons sur les séries à termes positifs</pubtitle>, pp. 35 <foreign xml:lang="la">et seq.</foreign>; for further information see his recently published <pubtitle>Leçons sur la théorie de la croissance</pubtitle>, pp. 14 <foreign xml:lang="la">et seq.</foreign></fn>. Borel preserves the three laws (i), (ii), (iii), the
+            <!-- page 26 (PDF 40) -->
+            commutative law of addition, and the associative law of multiplication. But multiplication is no longer commutative, and only distributive on one side<!-- Original: footnote *, p. 26 (printed below the heading of chapter V) --><fn><m>(a + b)c = ac + bc</m>, but in general <m>a(b + c) \neq ab + ac</m>.</fn>. He would denote the orders of
+            <md>
+                \begin{array}{rccccccc}
+                \amp e^x x^n, \amp x^n (lx)^p, \amp e^{2x}, \amp e^{x^2}, \amp e^{e^x}, \amp e^{\surd lx}, \amp \tfrac{1}{2} x,\\
+                \text{by} \amp \omega + n, \amp n + \dfrac{p}{\omega}, \amp 2 \cdot \omega, \amp \omega \cdot 2, \amp \omega^2, \amp \omega \cdot \dfrac{1}{2} \cdot \dfrac{1}{\omega}, \amp \dfrac{1}{\omega} \cdot \dfrac{1}{2} \cdot \omega.
+                \end{array}
+            </md>
+        </p>
+        <p>
+            But little application, however, has yet been found for any such system of notation; and the whole matter appears to be rather of the nature of a mathematical curiosity.
+        </p>
+    </section>
 </chapter>
