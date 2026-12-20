@@ -128,7 +128,8 @@
         <!-- Original: Fig. 2, page 9 -->
         <figure xml:id="ch2-figure-joining-points">
             <caption/>
-            <image source="ch2-figure-1" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-1.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two vertical lines stand at the abscissae labelled <m>n</m> and
@@ -146,6 +147,120 @@
                         staying above <m>\psi_n</m>.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch2-figure-1-diagram">
+                    <diagram dimensions="(508,762)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,508,762)">
+                        <definition>A=(193.5,186)</definition>
+                        <definition>B=(396.7,659)</definition>
+
+                        <line at="ordinate-n" endpoints="((193.5,156),(193.5,566))" thickness="2.5"/>
+                        <line at="ordinate-n-plus-1" endpoints="((396.7,217),B)" thickness="3"/>
+
+                        <group at="psi-n-plus-1">
+                          <spline stroke="black" thickness="2.5" points="((35,405),(120,472),(193.5,522))"/>
+                          <spline stroke="black" thickness="3.5" points="((193.5,522),(280,577),(360,632),B)"/>
+                          <line endpoints="(B,(437,697))" thickness="2"/>
+                        </group>
+
+                        <spline at="psi-n" stroke="black" thickness="2"
+                          points="((108,79),(125,89),(150,109),(170,132),(186,155),A,(197,230),(204,260),(221,300),(245,336),(300,391),(396.7,473),(467,527))"/>
+
+                        <line at="chord" endpoints="(A,B)" thickness="2"/>
+
+                        <group at="arc">
+                          <point p="(129.5,14)" size="1.5" fill="black"/>
+                          <point p="(136,24)" size="1.5" fill="black"/>
+                          <point p="(142,34)" size="1.5" fill="black"/>
+                          <point p="(147,44)" size="1.5" fill="black"/>
+                          <point p="(153,55)" size="1.5" fill="black"/>
+                          <point p="(157.6,64)" size="1.5" fill="black"/>
+                          <point p="(163,75)" size="1.5" fill="black"/>
+                          <point p="(167.3,85)" size="1.5" fill="black"/>
+                          <point p="(171.6,94)" size="1.5" fill="black"/>
+                          <point p="(175.5,104)" size="1.5" fill="black"/>
+                          <point p="(178.7,114)" size="1.5" fill="black"/>
+                          <point p="(182,124)" size="1.5" fill="black"/>
+                          <point p="(185,138)" size="1.5" fill="black"/>
+                          <point p="(188,150)" size="1.5" fill="black"/>
+                          <point p="(190,162)" size="1.5" fill="black"/>
+                          <point p="(191.8,174)" size="1.5" fill="black"/>
+                          <point p="A" size="1.5" fill="black"/>
+                          <point p="(194.5,199)" size="1.5" fill="black"/>
+                          <point p="(195.2,212)" size="1.5" fill="black"/>
+                          <point p="(196,225)" size="1.5" fill="black"/>
+                          <point p="(196.6,238)" size="1.5" fill="black"/>
+                          <point p="(197,251)" size="1.5" fill="black"/>
+                          <point p="(197.6,264)" size="1.5" fill="black"/>
+                          <point p="(199.2,275)" size="1.5" fill="black"/>
+                          <point p="(200.6,286)" size="1.5" fill="black"/>
+                          <point p="(202.5,297)" size="1.5" fill="black"/>
+                          <point p="(204.7,308)" size="1.5" fill="black"/>
+                          <point p="(207.5,319)" size="1.5" fill="black"/>
+                          <point p="(209.5,328)" size="1.5" fill="black"/>
+                          <point p="(212.5,339)" size="1.5" fill="black"/>
+                          <point p="(215.3,350)" size="1.5" fill="black"/>
+                          <point p="(218.5,360)" size="1.5" fill="black"/>
+                          <point p="(222.3,371)" size="1.5" fill="black"/>
+                          <point p="(225.8,381)" size="1.5" fill="black"/>
+                          <point p="(229.5,392)" size="1.5" fill="black"/>
+                          <point p="(233.3,402)" size="1.5" fill="black"/>
+                          <point p="(238,413)" size="1.5" fill="black"/>
+                          <point p="(242.5,424)" size="1.5" fill="black"/>
+                          <point p="(248.6,437)" size="1.5" fill="black"/>
+                          <point p="(253.2,447)" size="1.5" fill="black"/>
+                          <point p="(258.2,457)" size="1.5" fill="black"/>
+                          <point p="(263.7,468)" size="1.5" fill="black"/>
+                          <point p="(269.5,478)" size="1.5" fill="black"/>
+                          <point p="(275.6,488)" size="1.5" fill="black"/>
+                          <point p="(281.6,498)" size="1.5" fill="black"/>
+                          <point p="(287.6,508)" size="1.5" fill="black"/>
+                          <point p="(293.8,518)" size="1.5" fill="black"/>
+                          <point p="(300.6,528)" size="1.5" fill="black"/>
+                          <point p="(306.7,537)" size="1.5" fill="black"/>
+                          <point p="(312.6,547)" size="1.5" fill="black"/>
+                          <point p="(319.5,556)" size="1.5" fill="black"/>
+                          <point p="(325.5,565)" size="1.5" fill="black"/>
+                          <point p="(332.7,574)" size="1.5" fill="black"/>
+                          <point p="(339.7,584)" size="1.5" fill="black"/>
+                          <point p="(347,594)" size="1.5" fill="black"/>
+                          <point p="(354,602)" size="1.5" fill="black"/>
+                          <point p="(360.7,610)" size="1.5" fill="black"/>
+                          <point p="(370,622)" size="1.5" fill="black"/>
+                          <point p="(377,632)" size="1.5" fill="black"/>
+                          <point p="(383.5,641)" size="1.5" fill="black"/>
+                          <point p="(389.5,649)" size="1.5" fill="black"/>
+                          <point p="B" size="1.5" fill="black"/>
+                          <point p="(401,667)" size="1.5" fill="black"/>
+                          <point p="(405.5,675)" size="1.5" fill="black"/>
+                          <point p="(410.8,686)" size="1.5" fill="black"/>
+                          <point p="(415.8,695)" size="1.5" fill="black"/>
+                          <point p="(421.2,706)" size="1.5" fill="black"/>
+                          <point p="(425.7,716)" size="1.5" fill="black"/>
+                          <point p="(431,726)" size="1.5" fill="black"/>
+                          <point p="(434.7,736)" size="1.5" fill="black"/>
+                        </group>
+
+                        <label at="label-n" anchor="(201,130)" alignment="c"><m>n</m></label>
+                        <label at="label-n-plus-1" anchor="(388,129)" alignment="c"><m>n+1</m></label>
+                        <label at="label-psi-n-plus-1" anchor="(474,676)" alignment="c"><m>\psi_{n+1}</m></label>
+                        <label at="label-psi-n" anchor="(486,512)" alignment="c"><m>\psi_n</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two rising curves, psi n below and psi n plus 1 above, crossed by the ordinates at n and n plus 1. A straight chord joins the point of psi n above n to the point of psi n plus 1 above n plus 1 and falls below psi n for part of the way; a dotted arc joins the same two points and stays above psi n.">
+                          <annotation ref="ordinate-n" text="The vertical line at the abscissa n, rising from the point of psi n above n."/>
+                          <annotation ref="ordinate-n-plus-1" text="The vertical line at the abscissa n plus 1, ending above at the point of psi n plus 1 above n plus 1."/>
+                          <annotation ref="psi-n-plus-1" text="The curve psi n plus 1, the upper curve, drawn heaviest between the two ordinates and thinner beyond them, crossing the ordinate at n and ending a little beyond the ordinate at n plus 1."/>
+                          <annotation ref="psi-n" text="The curve psi n, the lower curve, rising steeply close to the ordinate at n and then more gently, crossing the ordinate at n plus 1."/>
+                          <annotation ref="chord" text="The straight line from the point n, psi n of n, to the point n plus 1, psi n plus 1 of n plus 1. Near n it lies below psi n, and it crosses psi n between the two ordinates."/>
+                          <annotation ref="arc" text="The dotted arc through the same two points, continued below n and above n plus 1, staying above psi n between the ordinates: an appropriate arc for joining the points."/>
+                          <annotation ref="label-n" text="The label n, beside the foot of the left ordinate."/>
+                          <annotation ref="label-n-plus-1" text="The label n plus 1, below the right ordinate."/>
+                          <annotation ref="label-psi-n-plus-1" text="The label psi n plus 1, at the right end of the upper curve."/>
+                          <annotation ref="label-psi-n" text="The label psi n, at the right end of the lower curve."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <p>
@@ -334,7 +449,8 @@
         <!-- Original: Fig. 3, page 11 -->
         <figure xml:id="ch2-figure-inverse-functions">
             <caption/>
-            <image source="ch2-figure-2" width="33%">
+            <image width="33%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-2.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A vertical axis labelled <m>y</m> and a horizontal axis labelled
@@ -351,6 +467,43 @@
                         <m>\bar{\phi}</m> on the way.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch2-figure-2-diagram">
+                    <diagram dimensions="(367,521)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,367,521)">
+                        <definition>O=(33,51.5)</definition>
+                        <definition>A=(137.3,258.8)</definition>
+                        <definition>B=(218,258.8)</definition>
+                        <definition>C=(134.8,51.5)</definition>
+                        <definition>D=(136,178)</definition>
+                        <line at="y-axis" endpoints="(O,(36.3,485))" thickness="3"/>
+                        <line at="z-axis" endpoints="(O,(341,50.4))" thickness="3"/>
+                        <spline at="phi" points="((88,203),(100,214.2),(120,236.2),A,(160,286),(185,321),(205,356),(220,390),(229,415),(236,440.6))" stroke="black" thickness="2.5"/>
+                        <spline at="phi-bar" points="((92.5,148),(100,152.5),(120,165.8),D,(160,196.2),(180,214.8),(200,234.8),(210,246.8),B,(225,270),(234.4,288))" stroke="black" thickness="2.5"/>
+                        <line at="horizontal" endpoints="((34.5,258.8),B)" thickness="3"/>
+                        <line at="ordinate" endpoints="(C,A)" thickness="3"/>
+                        <label at="label-y" anchor="(24,465)" alignment="c"><m>y</m></label>
+                        <label at="label-O" anchor="(36,34)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="label-z" anchor="(336,30)" alignment="c"><m>z</m></label>
+                        <label at="label-phi" anchor="(257.5,447.5)" alignment="c"><m>\phi</m></label>
+                        <label at="label-phi-bar" anchor="(255,278)" alignment="c"><m>\bar{\phi}</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="A vertical axis y and a horizontal axis z meeting at O, two increasing curves phi above and phi bar below, a horizontal line from the y axis meeting phi and then phi bar, and a vertical line from its meeting with phi down to the z axis.">
+                          <annotation ref="y-axis" text="The vertical axis, labelled y."/>
+                          <annotation ref="z-axis" text="The horizontal axis, labelled z."/>
+                          <annotation ref="phi" text="The curve phi, the upper and steeper of the two increasing curves."/>
+                          <annotation ref="phi-bar" text="The curve phi bar, the lower of the two increasing curves."/>
+                          <annotation ref="horizontal" text="A horizontal line drawn from the y axis, meeting phi first and phi bar further to the right."/>
+                          <annotation ref="ordinate" text="A vertical line from the point where the horizontal line meets phi down to the z axis, crossing phi bar on the way."/>
+                          <annotation ref="label-y" text="The label y of the vertical axis."/>
+                          <annotation ref="label-O" text="The label O at the origin."/>
+                          <annotation ref="label-z" text="The label z of the horizontal axis."/>
+                          <annotation ref="label-phi" text="The label phi of the upper curve."/>
+                          <annotation ref="label-phi-bar" text="The label phi bar of the lower curve."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <!-- Original: unnumbered italic statement with no head, pages 11-12 -->
@@ -461,12 +614,13 @@
         <!-- Original: Fig. 4, page 12 -->
         <figure xml:id="ch2-figure-intersections">
             <caption/>
-            <image source="ch2-figure-3" width="47%">
+            <image width="47%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-3.pdf, which stays beside it. -->
                 <description>
                     <p>
-                        Three roughly parallel curves rise gently from left to right; the lower
-                        two are labelled, from the bottom, <m>\phi_n</m> and <m>\phi_{n+1}</m> at
-                        their left ends.  Two steeper curves cross them, rising from bottom to
+                        Four roughly parallel curves rise gently from left to right; the second
+                        and third from the bottom are labelled <m>\phi_n</m> and <m>\phi_{n+1}</m>
+                        at their left ends.  Two steeper curves cross them, rising from bottom to
                         top: the left one labelled <m>\psi_p</m> and the right one
                         <m>\psi_{p+1}</m> at their lower ends.
                     </p>
@@ -478,6 +632,55 @@
                         of <m>\mathsf{P}_{n+1,p}</m>.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch2-figure-3-diagram">
+                    <diagram dimensions="(533,475)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,533,475)">
+                        <definition>Pnp=(230,178.5)</definition>
+                        <definition>Pn1p=(261.3,257.5)</definition>
+                        <definition>Pnp1=(361.8,249.5)</definition>
+
+                        <spline at="bottom-curve" points="((88,42),(140,63.2),(200,90.5),(260,118.2),(320,149),(380,182),(421,206.5))" stroke="black" thickness="3.5"/>
+                        <spline at="phi-n" points="((112,120.8),(160,143.2),Pnp,(300,213.8),Pnp1,(420,284),(462,308.8))" stroke="black" thickness="3.5"/>
+                        <spline at="phi-n-plus-1" points="((140,196.8),(200,225.2),Pn1p,(320,288),(380,322),(440,359.8),(471,378.5))" stroke="black" thickness="3.5"/>
+                        <spline at="top-curve" points="((140,249),(200,278),(260,309.2),(320,341.8),(400,388.8),(482,441))" stroke="black" thickness="3.5"/>
+
+                        <spline at="psi-p" points="((175,46),(192.5,87),(216,140),Pnp,Pn1p,(296.2,360),(312,416))" stroke="black" thickness="3.5"/>
+                        <spline at="psi-p-plus-1" points="((296,79),(312.2,120),(329,160),Pnp1,(392.8,340),(424,457))" stroke="black" thickness="3.5"/>
+
+                        <point at="P-n-p" p="Pnp" size="4" fill="black"/>
+                        <point at="P-n1-p" p="Pn1p" size="4" fill="black"/>
+                        <point at="P-n-p1" p="Pnp1" size="4" fill="black"/>
+
+                        <label at="label-P-n-p" anchor="(240,174)" alignment="se"><m>\mathsf{P}_{n,p}</m></label>
+                        <label at="label-P-n1-p" anchor="(266,262)" alignment="se"><m>\mathsf{P}_{n+1,p}</m></label>
+                        <label at="label-P-n-p1" anchor="(370,258)" alignment="se"><m>\mathsf{P}_{n,p+1}</m></label>
+                        <label at="label-phi-n" anchor="(82,115)" alignment="c"><m>\phi_n</m></label>
+                        <label at="label-phi-n1" anchor="(85,188)" alignment="c"><m>\phi_{n+1}</m></label>
+                        <label at="label-psi-p" anchor="(176,18)" alignment="c"><m>\psi_p</m></label>
+                        <label at="label-psi-p1" anchor="(289,48)" alignment="c"><m>\psi_{p+1}</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Four gently rising curves, the second and third from the bottom being phi n and phi n plus one, crossed by two steeper rising curves, psi p on the left and psi p plus one on the right. Three crossing points are marked: P sub n comma p, P sub n plus one comma p, and P sub n comma p plus one.">
+                          <annotation ref="bottom-curve" text="The lowest gently rising curve, unlabelled, below phi n; both psi curves cross it."/>
+                          <annotation ref="phi-n" text="The curve y equals phi n, labelled at its left end, passing through P sub n comma p and P sub n comma p plus one."/>
+                          <annotation ref="phi-n-plus-1" text="The curve y equals phi n plus one, labelled at its left end, above phi n, passing through P sub n plus one comma p."/>
+                          <annotation ref="top-curve" text="The highest gently rising curve, unlabelled, above phi n plus one."/>
+                          <annotation ref="psi-p" text="The steeper curve y equals psi p, labelled at its lower end, crossing phi n at P sub n comma p and phi n plus one at P sub n plus one comma p."/>
+                          <annotation ref="psi-p-plus-1" text="The steeper curve y equals psi p plus one, to the right of psi p, labelled at its lower end, crossing phi n at P sub n comma p plus one."/>
+                          <annotation ref="P-n-p" text="The dot P sub n comma p, where psi p meets phi n."/>
+                          <annotation ref="P-n1-p" text="The dot P sub n plus one comma p, where psi p meets phi n plus one."/>
+                          <annotation ref="P-n-p1" text="The dot P sub n comma p plus one, where psi p plus one meets phi n."/>
+                          <annotation ref="label-P-n-p" text="Label P sub n comma p."/>
+                          <annotation ref="label-P-n1-p" text="Label P sub n plus one comma p."/>
+                          <annotation ref="label-P-n-p1" text="Label P sub n comma p plus one."/>
+                          <annotation ref="label-phi-n" text="Label phi n."/>
+                          <annotation ref="label-phi-n1" text="Label phi n plus one."/>
+                          <annotation ref="label-psi-p" text="Label psi p."/>
+                          <annotation ref="label-psi-p1" text="Label psi p plus one."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <p>

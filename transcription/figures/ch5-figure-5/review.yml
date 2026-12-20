@@ -1,0 +1,15 @@
+figure: ch5-figure-5
+findings:
+  - kind: place
+    severity: minor
+    where: "left end of the horizontal QR, near (209..220, 204)"
+    scan_shows: "The horizontal QR starts at about x = 220, at the foot of the vertical QP (x = 218), just under the point where that vertical meets the thick arc; nothing sticks out to the left of the vertical."
+    redraw_shows: "QR starts at x = 209, on the thick arc, so a short stub about 9 units long runs left of the vertical QP between the arc and the vertical."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "thick arc Q0Q1, near (274, 240)"
+    scan_shows: "The arc Q0 Q Q1 is a smooth, nearly straight stroke that flattens very slightly towards Q1, with no visible corner."
+    redraw_shows: "The arc is drawn as a polyline with a visible corner at about (274, 240), where it bends between Q and Q1."
+    confidence: medium
+summary: "Every line, label and crossing of the scan is in the redraw, in place, and the annotations are right. The only differences are a short stub of QR sticking out left of the vertical through Q, and a small visible corner in the arc Q0Q1."

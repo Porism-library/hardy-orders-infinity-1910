@@ -1,0 +1,96 @@
+# The figures of this book: redrawn in PreFigure, or still the scan's crop.
+# Written by porism-worker's figures job; the catalog reads it.  A figure is settled
+# when it is redrawn, or after 2 jobs without a redraw that passed its review.
+count: 5
+settled: 5
+figures:
+  ch1-figure-1:
+    entry: ch1
+    original: Fig. 1
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-20'
+      worker: porism-worker 0.1.0 (PR 12)
+      agent: Claude Code
+      agent_runs: 2
+      cost_usd: 1.01
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.835
+      redraw_ink_matched: 0.997
+    note: The redraw is faithful. Both axes, the four ordinates, phi one, phi two and the staircase f (P1 to P2 to P3 to P4 and on upward) lie where the scan's do, and they meet and cross in the same places. All labels match the scan and the text. The only difference is a small stub of OX sticking out to the left of the origin.
+  ch2-figure-1:
+    entry: ch2
+    original: Fig. 2, page 9
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-20'
+      worker: porism-worker 0.1.0 (PR 12)
+      agent: Claude Code
+      agent_runs: 4
+      cost_usd: 2.93
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.923
+      redraw_ink_matched: 0.99
+    note: 'The redraw is faithful. Every line, the dotted arc, all four labels, the crossings (chord with psi n near (265,365), psi n plus 1 with the ordinate at n, psi n with the ordinate at n plus 1) and the heavier middle of psi n plus 1 match the scan, and the annotations are correct. The one difference is minor: the ordinate at n reaches about 30 units below where psi n joins it.'
+  ch2-figure-2:
+    entry: ch2
+    original: Fig. 3, page 11
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-20'
+      worker: porism-worker 0.1.0 (PR 12)
+      agent: Claude Code
+      agent_runs: 2
+      cost_usd: 0.72
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.944
+      redraw_ink_matched: 0.999
+    note: The axes, the curves phi and phi bar, the horizontal line and the ordinate all match the scan in place, shape and ends to within a line's width. The ordinate meets phi where the horizontal line does, and crosses phi bar at about (136,177). The horizontal line stops on phi bar at about (218,259). The labels y, O, z, phi and phi bar print the same characters on the same sides, and the annotations describe the figure correctly.
+  ch2-figure-3:
+    entry: ch2
+    original: Fig. 4, page 12
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-20'
+      worker: porism-worker 0.1.0 (PR 12)
+      agent: Claude Code
+      agent_runs: 2
+      cost_usd: 1.02
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.848
+      redraw_ink_matched: 0.992
+    note: Every curve, dot, label and crossing in the scan is in the redraw, in the right place, and the annotations are correct (four rising curves; phi_n and phi_{n+1} are the second and third from the bottom). The only differences are small wobbles in the two psi curves, where the scan's strokes are smooth. (Separately, the transcription's own description says 'three roughly parallel curves', but the scan has four.)
+  ch5-figure-5:
+    entry: ch5
+    original: Fig. 5
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-20'
+      worker: porism-worker 0.1.0 (PR 12)
+      agent: Claude Code
+      agent_runs: 2
+      cost_usd: 1.22
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.859
+      redraw_ink_matched: 0.996
+    note: Every line, label and crossing of the scan is in the redraw, in place, and the annotations are right. The only differences are a short stub of QR sticking out left of the vertical through Q, and a small visible corner in the arc Q0Q1.

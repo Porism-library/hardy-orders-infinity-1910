@@ -140,7 +140,8 @@
         <!-- Original: Fig. 1 -->
         <figure xml:id="ch1-figure-1">
             <caption/>
-            <image source="ch1-figure-1" width="35%">
+            <image width="35%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch1-figure-1.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Axes OX and OY. Two increasing curves rise from left to right, the upper
@@ -152,6 +153,61 @@
                         x1, x2, x3 and x4 on the axis OX to the curves.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch1-figure-1-diagram">
+                    <diagram dimensions="(421,642)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,421,642)">
+                        <definition>P1=(76.5,163.5)</definition>
+                        <definition>P2=(121.2,174.5)</definition>
+                        <definition>P3=(158.5,273)</definition>
+                        <definition>P4=(266,329.5)</definition>
+
+                        <line at="axis-y" endpoints="((49.8,50.5),(47.2,604))" thickness="2.5"/>
+                        <line at="axis-x" endpoints="((44.8,50.5),(386.8,50.5))" thickness="2"/>
+
+                        <group at="ordinates">
+                          <line endpoints="((75.2,50.5),P1)" thickness="1.8"/>
+                          <line endpoints="((121.2,50.5),P2)" thickness="1.8"/>
+                          <line endpoints="((158.5,50.5),P3)" thickness="1.8"/>
+                          <line endpoints="((266.2,50.5),P4)" thickness="1.8"/>
+                        </group>
+
+                        <spline at="phi-one" points="(P1,(100,193.2),(130,234),P3,(190,320.8),(230,387.8),(270,472.2),(315,579.4))" stroke="black" thickness="1.8"/>
+                        <spline at="phi-two" points="((75.5,132.5),(100,154.2),P2,(160,213.2),(200,253.5),(240,297.8),P4,(300,377.2),(330,426.9))" stroke="black" thickness="1.8"/>
+                        <group at="f">
+                          <spline points="(P1,(100,168.2),P2)" stroke="black" thickness="1.8"/>
+                          <polygon points="(P2,P3,P4,(316.5,539.4))" stroke="black" thickness="1.8"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(30,592)" alignment="c">Y</label>
+                          <label anchor="(42.5,34)" alignment="c">O</label>
+                          <label anchor="(377.5,32)" alignment="c">X</label>
+                          <label anchor="(83,25)" alignment="c"><m>x_1</m></label>
+                          <label anchor="(127,25)" alignment="c"><m>x_2</m></label>
+                          <label anchor="(165,25)" alignment="c"><m>x_3</m></label>
+                          <label anchor="(274,26)" alignment="c"><m>x_4</m></label>
+                          <label anchor="(67,171)" alignment="c"><m>P_1</m></label>
+                          <label anchor="(136,165)" alignment="c"><m>P_2</m></label>
+                          <label anchor="(145,282)" alignment="c"><m>P_3</m></label>
+                          <label anchor="(288,318)" alignment="c"><m>P_4</m></label>
+                          <label anchor="(336,578)" alignment="c"><m>\phi_1</m></label>
+                          <label anchor="(319,498)" alignment="c"><m>f</m></label>
+                          <label anchor="(346,402)" alignment="c"><m>\phi_2</m></label>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Axes O X and O Y. Two increasing curves, phi one above and phi two below, phi one growing faster, and between them the graph of an increasing function f which climbs like a staircase from P one on phi one to P two on phi two, P three on phi one, P four on phi two, and on upward.">
+                          <annotation ref="axis-y" text="The axis O Y, vertical, labelled Y at its top."/>
+                          <annotation ref="axis-x" text="The axis O X, horizontal, labelled X at its right end."/>
+                          <annotation ref="ordinates" text="Four ordinates from x one, x two, x three and x four on the axis O X up to P one, P two, P three and P four."/>
+                          <annotation ref="phi-one" text="The curve phi one, the upper and steeper, rising from P one through P three, labelled phi one at its top."/>
+                          <annotation ref="phi-two" text="The curve phi two, the lower, rising from the ordinate at x one through P two and P four, labelled phi two at its top."/>
+                          <annotation ref="f" text="The graph of f: a gentle rise from P one on phi one to P two on phi two, a steep rise to P three on phi one, a gentle rise to P four on phi two, and a steep rise beyond, labelled f at its top."/>
+                          <annotation ref="labels" text="Labels O, X, Y; x one to x four under the ordinates; P one to P four beside their points; phi one, phi two and f at the tops of the curves."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <p>

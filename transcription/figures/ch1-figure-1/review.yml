@@ -1,0 +1,9 @@
+figure: ch1-figure-1
+findings:
+  - kind: place
+    severity: minor
+    where: "the origin, x = 44.8 to 49.8, y = 50.5"
+    scan_shows: "The axis OX begins at the foot of the axis OY; the two axes meet in a corner with nothing to the left of OY."
+    redraw_shows: "The axis OX begins at x = 44.8, so a stub about 5 units long sticks out to the left of OY at the origin."
+    confidence: medium
+summary: "The redraw is faithful. Both axes, the four ordinates, phi one, phi two and the staircase f (P1 to P2 to P3 to P4 and on upward) lie where the scan's do, and they meet and cross in the same places. All labels match the scan and the text. The only difference is a small stub of OX sticking out to the left of the origin."

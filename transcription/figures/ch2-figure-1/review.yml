@@ -1,0 +1,9 @@
+figure: ch2-figure-1
+findings:
+  - kind: place
+    severity: minor
+    where: "foot of the ordinate at n, x = 193.5, y = 156 to 186"
+    scan_shows: "The ordinate at n has no free end below. The lower branch of psi n comes up from the lower left, meets the ordinate at about y = 165 and runs along it up to the chord's start near y = 190. There is no vertical stub below the place where the curve joins it."
+    redraw_shows: "The ordinate runs down to y = 156, about 30 units below where psi n reaches it at A (193.5,186). This leaves a short straight stub hanging below and to the right of psi n (the stub is blue in the overlay), and psi n crosses the ordinate at A instead of merging into it."
+    confidence: medium
+summary: "The redraw is faithful. Every line, the dotted arc, all four labels, the crossings (chord with psi n near (265,365), psi n plus 1 with the ordinate at n, psi n with the ordinate at n plus 1) and the heavier middle of psi n plus 1 match the scan, and the annotations are correct. The one difference is minor: the ordinate at n reaches about 30 units below where psi n joins it."
