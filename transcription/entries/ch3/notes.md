@@ -90,3 +90,9 @@ Claude and Codex reviewed the entry as first transcribed; these are the fixes fr
 
 - PDF 31, PDF 33: the defined terms *logarithmico-exponential function*, *L-function* and *degree* are now `term`.
 - PDF 34: "Another interesting theorem is: *if f is any L-function …*" is now an unheaded `theorem` (`ch3-theorem-exponential-logarithm-bounds`), as the standing rule asks. The words "Another interesting theorem is:" stay as a paragraph before it. This reverses judgment 9 above.
+
+## After the second AI review (19 December)
+
+Claude and Codex reviewed the entry again after the first round of fixes. These are the fixes from that review, each checked on the scan.
+
+- PDF 33–34: *qua* and *ex hypothesi* are `foreign xml:lang="la"`.

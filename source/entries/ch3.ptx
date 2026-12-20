@@ -188,7 +188,7 @@
             <md>
                 <mrow>\frac{dM_0}{dx},\ \frac{dM_1}{dx},\ \dots,\ \frac{dM_p}{dx},</mrow>
             </md>
-            and the discriminant of <m>F</m> <foreign>qua</foreign> function of <m>f_n</m>.
+            and the discriminant of <m>F</m> <foreign xml:lang="la">qua</foreign> function of <m>f_n</m>.
         </p>
         <p>
             Let us suppose our conclusions established in so far as relates to
@@ -250,7 +250,7 @@
             <md>
                 <mrow>\rho_{n-1} e\sigma_{n-1}</mrow>
             </md>
-            vanishes for values of <m>x</m> surpassing all limit, which is <foreign>ex hypothesi</foreign>
+            vanishes for values of <m>x</m> surpassing all limit, which is <foreign xml:lang="la">ex hypothesi</foreign>
             untrue.
             Hence the theorem is established.
         </p>
