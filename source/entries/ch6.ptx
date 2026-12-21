@@ -187,9 +187,9 @@
                 <cell><m>1</m></cell>
                 <cell><m>llx</m></cell>
                 <cell><m>lx</m></cell>
-                <cell><m>x^a</m></cell>
+                <cell><m>x^{\alpha}</m></cell>
                 <cell><m>e^x</m></cell>
-                <cell><m>e^{a x^{\beta}}</m></cell>
+                <cell><m>e^{\alpha x^{\beta}}</m></cell>
                 <cell><m>e_2 x</m></cell>
                 <cell><m>e_3 x</m></cell>
                 <cell><m>\dots</m></cell>
