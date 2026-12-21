@@ -5,7 +5,7 @@
         <directories generated="../generated-assets"/>
     </source>
     <common>
-        <!-- One HTML page per chapter (and per appendix), not per section. -->
+        <!-- Web pages: 1 = one page per chapter (or article), 2 = one page per section. Chosen per book. -->
         <chunking level="1"/>
     </common>
     <numbering>
