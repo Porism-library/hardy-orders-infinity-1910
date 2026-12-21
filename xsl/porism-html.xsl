@@ -79,6 +79,57 @@
     </xsl:if>
 </xsl:template>
 
+<!-- ================================================================== -->
+<!-- Printed article numbers (porism.section-number = printed).         -->
+<!-- Some books number their articles straight through the book (§ 1   -->
+<!-- to § 300 in Dickson) and cite them that way, so a section's        -->
+<!-- heading, sidebar entry and chapter list show "§ 29" rather than    -->
+<!-- PreTeXt's 3.1.  The number is the one in the division's xml:id,    -->
+<!-- <entry>-art-<n>, which entry jobs give each printed article.  A    -->
+<!-- division without such an id keeps PreTeXt's number.  Every         -->
+<!-- reference to an article is custom text ("§ 29"), so no reference   -->
+<!-- is changed by this.  The default, pretext, changes nothing.        -->
+<!-- ================================================================== -->
+<xsl:param name="porism.section-number" select="'pretext'"/>
+
+<xsl:template match="section|exercises|subsection" mode="number">
+    <xsl:variable name="art" select="substring-after(@xml:id, '-art-')"/>
+    <xsl:choose>
+        <xsl:when test="$porism.section-number = 'printed' and $art != '' and translate($art, '0123456789', '') = ''">
+            <xsl:text>§&#xa0;</xsl:text>
+            <xsl:value-of select="$art"/>
+        </xsl:when>
+        <xsl:otherwise>
+            <xsl:apply-imports/>
+        </xsl:otherwise>
+    </xsl:choose>
+</xsl:template>
+
+<!-- An article of a journal volume is not a chapter: it has no number   -->
+<!-- and no "Chapter" label, in its heading, the contents or a reference; -->
+<!-- its title (and authors) stand alone, as in the printed volume.       -->
+<xsl:template match="chapter" mode="serial-number">
+    <xsl:choose>
+        <xsl:when test="$porism.numbering = 'article'"/>
+        <xsl:otherwise>
+            <xsl:apply-imports/>
+        </xsl:otherwise>
+    </xsl:choose>
+</xsl:template>
+
+<xsl:template match="chapter" mode="heading-content">
+    <xsl:choose>
+        <xsl:when test="$porism.numbering = 'article'">
+            <span class="title">
+                <xsl:apply-templates select="." mode="title-full"/>
+            </span>
+        </xsl:when>
+        <xsl:otherwise>
+            <xsl:apply-imports/>
+        </xsl:otherwise>
+    </xsl:choose>
+</xsl:template>
+
 <!-- A block numbered by its printed numeral: "Theorem I."  (Matched by  -->
 <!-- shape alone; in a book the title follows PreTeXt's number as usual.) -->
 <xsl:template match="*[self::theorem or self::lemma or self::proposition or self::corollary or self::claim or self::fact or self::conjecture or self::axiom or self::principle or self::definition or self::example or self::remark][ancestor::chapter][normalize-space(title) != ''][translate(normalize-space(title), 'IVXLC', '') = '']" mode="heading-full">
@@ -188,6 +239,19 @@
                 </xsl:otherwise>
             </xsl:choose>
         </a>
+    </xsl:if>
+</xsl:template>
+
+<!-- ================================================================== -->
+<!-- Dark mode and PreFigure diagrams.  An explorable PreFigure diagram  -->
+<!-- (diagcess) is drawn inline on a white ground, and its MathJax       -->
+<!-- labels are painted in the text colour, which dark mode makes pale.  -->
+<!-- Keep the diagram's ink black, as on paper, in either mode.          -->
+<!-- ================================================================== -->
+<xsl:template name="diagcess-header">
+    <xsl:if test="$b-has-prefigure-annotations">
+        <script src="{$html.js.dir}/diagcess/diagcess.js"></script>
+        <style>.ChemAccess-element { color: #000; }</style>
     </xsl:if>
 </xsl:template>
 
