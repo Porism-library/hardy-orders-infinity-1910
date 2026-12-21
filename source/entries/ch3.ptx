@@ -331,6 +331,7 @@
             Or the first holds for some values of <m>\alpha</m> and the third for others; and
             then there is a value <m>a</m> of <m>\alpha</m> which divides the two classes of values of <m>\alpha</m>,
             and we may write
+            <!-- p. 21 (PDF 35): the exponent is a small superscript whose shape does not settle a against α on either scan (Internet Archive; HathiTrust, Michigan copy); read as a, the value named in the sentence before ("a value a of α"). Project Gutenberg's edition has α. -->
             <md>
                 <mrow>f = \phi^a f_1,</mrow>
             </md>

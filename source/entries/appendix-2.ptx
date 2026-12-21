@@ -421,6 +421,7 @@
         <!-- page 57 (PDF 71) -->
         <p>
             As specimens of further results of this character we may quote
+            <!-- p. 57 (PDF 71): the superscripts in x + x^a + x^{a^2} are read as a, as in "(a > 1)" and "la" on the same line; the shapes are not decisive at this size on either scan. Project Gutenberg's edition has α. -->
             <md>
                 <mrow>x + x^4 + x^9 + \ldots \amp\sim \tfrac{1}{2} \sqrt{\left(\frac{\pi}{1-x}\right)},</mrow>
                 <mrow>x + x^a + x^{a^2} + \ldots \amp\sim \frac{1}{la}\, l\left(\frac{1}{1-x}\right) \qquad (a \gt 1),</mrow>

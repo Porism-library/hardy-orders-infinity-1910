@@ -86,7 +86,7 @@
             <md>
                 <mrow>\psi \succ \int^x t^a e^{t^{\rho}}\, dt = \frac{1}{\rho}\int^x t^{a-\rho+1} \frac{d}{dt}(e^{t^{\rho}})\, dt \sim \frac{1}{\rho} x^{a-\rho+1} e^{x^{\rho}},</mrow>
             </md>
-            as is easily seen on integrating by parts. Thus we may take <m>\psi = x^{\beta} e^{x^{\rho}}</m>, where <m>a - 2\rho + 2 \lt \beta \lt \alpha</m>. Changing our notation a little we see that
+            as is easily seen on integrating by parts. Thus we may take <m>\psi = x^{\beta} e^{x^{\rho}}</m>, where <m>\alpha - 2\rho + 2 \lt \beta \lt \alpha</m>. Changing our notation a little we see that
             <md>
                 <mrow>f = (x^{\gamma+\delta}\cos^2 x + x^{\gamma-\delta}\sin^2 x)\, e^{x^{\rho}}</mrow>
             </md>
