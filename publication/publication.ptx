@@ -5,7 +5,8 @@
         <directories generated="../generated-assets"/>
     </source>
     <common>
-        <!-- Web pages: 1 = one page per chapter (or article), 2 = one page per section. Chosen per book. -->
+        <!-- Web pages: one page per chapter (or article), or one page per section, chosen per book. -->
+        <!-- PreTeXt counts parts as a level, so in a book with parts every level here is one higher. -->
         <chunking level="1"/>
     </common>
     <numbering>
