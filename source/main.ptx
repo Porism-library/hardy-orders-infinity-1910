@@ -17,12 +17,14 @@
         <subtitle>The <sq>Infinitärcalcül</sq> of Paul du Bois-Reymond</subtitle>
 
         <frontmatter>
-            <bibinfo>
-                <author><personname>G. H. Hardy</personname></author>
-            </bibinfo>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
             <titlepage>
                 <titlepage-items/>
             </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
             <!-- Original: Preface, printed pages [v] -->
             <xi:include href="entries/preface.ptx"/>
         </frontmatter>
