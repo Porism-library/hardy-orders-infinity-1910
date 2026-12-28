@@ -1,0 +1,22 @@
+entry: appendix-1
+decisions:
+  - pdf_page: 61
+    where: 'p. 47'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'derivées'
+    corrected: 'dérivées'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 61
+    where: 'p. 47'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'infinitären Relationen'
+    corrected: 'infinitärer Relationen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+summary: "Only the corrections of apparent misprints are recorded here."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

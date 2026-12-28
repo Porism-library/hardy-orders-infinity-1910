@@ -30,9 +30,9 @@
                     <mrow>\amp f \preccurlyeq x^{-1-\alpha}</mrow>
                     <mrow>\textit{or}\qquad \amp f \preccurlyeq (x\,lx \ldots l_{k-1}x)^{-1}\, (l_k x)^{-1-\alpha},</mrow>
                 </md>
-                where <m>\alpha \gt 0</m>, and divergent if
+                where <m>\alpha \gt 0</m>, and divergent if<fn xml:id="appendix-2-corrected-1">The original prints <m>f \preccurlyeq x^{-1}</m>, an apparent misprint. The integral diverges when <m>f</m> is at least of this order, as in the second condition.</fn>
                 <md>
-                    <mrow>\amp f \preccurlyeq x^{-1}</mrow>
+                    <mrow>\amp f \succcurlyeq x^{-1}</mrow>
                     <mrow>\textit{or}\qquad \amp f \succcurlyeq (x\,lx \ldots l_k x)^{-1}.</mrow>
                 </md>
             </p>
@@ -356,9 +356,9 @@
                 where <m>\alpha \gt 0</m> and in the last formula <m>1 \lt p \lt 2</m>, and throughout <m>x \to \infty</m> by positive values.
             </p>
             <p>
-                These results may of course be used to give an upper limit for the modulus of the particular function considered when <m>x</m> is not necessarily real, and so for <m>M(r)</m>. Thus in the first case
+                These results may of course be used to give an upper limit for the modulus of the particular function considered when <m>x</m> is not necessarily real, and so for <m>M(r)</m>. Thus in the first case<fn xml:id="appendix-2-corrected-2">The original prints <m>x^{1/\alpha}</m> in the exponent, an apparent misprint. <m>M(r)</m> is a function of <m>r</m>.</fn>
                 <md>
-                    M(r) \preccurlyeq r^{1/2\alpha}\, e^{(\alpha/e) x^{1/\alpha}}.
+                    M(r) \preccurlyeq r^{1/2\alpha}\, e^{(\alpha/e) r^{1/\alpha}}.
                 </md>
             </p>
             <p>
@@ -413,9 +413,9 @@
             if <m>p = 0</m>, <m>q \lt 1</m> (if <m>p \lt 0</m> or <m>p = 0</m>, <m>q \gt 1</m>, then <m>\Sigma a_n</m> is convergent).
         </p>
         <p>
-            Thus, <foreign xml:lang="la">e.g.</foreign>
+            Thus, <foreign xml:lang="la">e.g.</foreign><fn xml:id="appendix-2-corrected-3">The original prints <m>(lx)^q</m> in the denominator, an apparent misprint. The factor depends on <m>n</m>, or the right-hand side would not have its last factor.</fn>
             <md>
-                \Sigma \frac{n^p x^n}{(lx)^q} \sim \Gamma(p+1) \bigg/ \left\{(1-x)^{p+1} \left(l \frac{1}{1-x}\right)^q\right\}.
+                \Sigma \frac{n^p x^n}{(ln)^q} \sim \Gamma(p+1) \bigg/ \left\{(1-x)^{p+1} \left(l \frac{1}{1-x}\right)^q\right\}.
             </md>
         </p>
         <!-- page 57 (PDF 71) -->

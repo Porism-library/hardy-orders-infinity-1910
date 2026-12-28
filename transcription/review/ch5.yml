@@ -1,0 +1,13 @@
+entry: ch5
+decisions:
+  - pdf_page: 45
+    where: 'p. 31'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'increases, and tends to <m>\infty</m> with <m>n</m>'
+    corrected: 'increases, and tends to <m>\infty</m> with <m>x</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+summary: "Only the corrections of apparent misprints are recorded here."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -1,0 +1,13 @@
+entry: ch6
+decisions:
+  - pdf_page: 51
+    where: 'p. 37'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>f = 1 + e^{-x}</m>, <m>f'' = 1/x</m>'
+    corrected: '<m>f = 1 + e^{-x}</m>, <m>\phi = 1/x</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+summary: "Only the corrections of apparent misprints are recorded here."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

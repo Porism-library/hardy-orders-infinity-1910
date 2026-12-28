@@ -199,11 +199,11 @@
                 <md>
                     <mrow>\varpi(x) = a_{\nu} x^{\nu}</mrow>
                 </md>
-                is the greatest term of the series. In general one term will be the greatest, but for certain particular values of <m>x</m>, say <m>\xi_1</m>, <m>\xi_2</m>, <m>\ldots</m>, two consecutive terms will be equal<fn>We leave aside the possibility, which obviously applies only to particular cases, of more tban<!-- Misprint in the original: "tban" for "than"; kept as printed --> two terms being equal.</fn>.
+                is the greatest term of the series. In general one term will be the greatest, but for certain particular values of <m>x</m>, say <m>\xi_1</m>, <m>\xi_2</m>, <m>\ldots</m>, two consecutive terms will be equal<fn>We leave aside the possibility, which obviously applies only to particular cases, of more than two terms being equal.</fn>.
             </p>
             <!-- page 31 (PDF 45) -->
             <p>
-                As <m>x</m> increases, the index <m>\nu</m> of <m>\varpi(x)</m> increases, and tends to <m>\infty</m> with <m>n</m>: it thus defines a function <m>\nu(x)</m> such that
+                As <m>x</m> increases, the index <m>\nu</m> of <m>\varpi(x)</m> increases, and tends to <m>\infty</m> with <m>x</m><fn xml:id="ch5-corrected-1">The original prints with <m>n</m>, an apparent misprint. It is <m>\nu</m> as a function of <m>x</m> that is meant.</fn>: it thus defines a function <m>\nu(x)</m> such that
                 <md>
                     <mrow>\nu(x) = i, \quad (\xi_i \lt x \lt \xi_{i+1}).</mrow>
                 </md>
