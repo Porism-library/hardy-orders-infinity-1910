@@ -94,7 +94,7 @@
             <md>
                 <mrow>f = (e^{\mu x}\cos^2 x + e^{\nu x}\sin^2 x)\, e^{e^x}</mrow>
             </md>
-            is monotonic if <m>\nu \lt \mu \lt \nu + 2</m><fn>Cf. <pubtitle>Messenger of Mathematics</pubtitle>, vol. 31, p. 1.</fn>; and again the increase of <m>f</m> is irregular.
+            is monotonic if <m>\nu \lt \mu \lt \nu + 2</m>;<fn>Cf. <pubtitle>Messenger of Mathematics</pubtitle>, vol. 31, p. 1.</fn> and again the increase of <m>f</m> is irregular.
         </p>
     </section>
 

@@ -78,6 +78,9 @@ is raised in its notes for the reviewer rather than changed silently.
   Thousands separators are `{,}` in mathematics and a plain comma in text.  A factorial
   printed "n !" is `n!`.  Ranges ("3—4") are `<ndash/>`; a rule standing for an empty table
   cell is `<mdash/>`.
+- **Footnote marks after a formula** go after the punctuation that follows it
+  (`<m>…</m>;<fn>…</fn>`), even where the print sets the mark first, so that the mark cannot
+  be read as an exponent.
 - **Signatures** (the preface's name, place and date) are plain paragraphs.
 
 ## Misprints and scan damage
