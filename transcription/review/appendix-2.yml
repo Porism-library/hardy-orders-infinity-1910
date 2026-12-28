@@ -1,0 +1,31 @@
+entry: appendix-2
+decisions:
+  - pdf_page: 62
+    where: 'the condition for divergence'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'f \preccurlyeq x^{-1}'
+    corrected: 'f \succcurlyeq x^{-1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 69
+    where: 'p. 55, the display for M(r)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'r^{1/2\alpha}\, e^{(\alpha/e) x^{1/\alpha}}'
+    corrected: 'r^{1/2\alpha}\, e^{(\alpha/e) r^{1/\alpha}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 70
+    where: 'p. 56'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{n^p x^n}{(lx)^q}'
+    corrected: '\frac{n^p x^n}{(ln)^q}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+summary: "Only the corrections of apparent misprints are recorded here."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -366,7 +366,7 @@
             <m>10^{-10}</m> and <m>K_2</m> be <m>10^{10}</m>). In this case all the <m>K</m>'s satisfy <m>0 \lt K_1 \lt K \lt K_2</m>,
             and every relation <m>f \lt K\phi</m> might be replaced by <m>f \lt K_2\phi</m>, and every
             relation <m>f \gt K\phi</m> by <m>f \gt K_1\phi</m>. But we shall also have occasion to use <m>K</m>
-            in equalities which (like the third above) involve a parameter (here <m>m</m>).
+            in inequalities which<fn xml:id="ch1-corrected-1">The original prints <q>in equalities</q>, an apparent typo.</fn> (like the third above) involve a parameter (here <m>m</m>).
             In this case <m>K</m>, though independent of <m>x</m>, is a function of <m>m</m>. Suppose
             that <m>\alpha</m>, <m>\beta</m>, <m>\dots</m> are all the parameters which occur in this way in this
             tract. Then if we give any special system of values to <m>\alpha</m>, <m>\beta</m>, <m>\dots</m>, we

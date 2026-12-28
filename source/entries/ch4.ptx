@@ -55,15 +55,15 @@
             where <m>\gamma</m> denotes <em>any</em> positive number<!-- Original: footnote *, p. 22 --><fn>Here <m>\delta</m>, as usual, denotes <sq>any positive number however small.</sq> Of course, in using the index <m>1 - \delta</m>, it is tacitly implied that <m>\delta \lt 1</m>.</fn>.
         </p>
         <p>
-            Let us now consider the functions
+            Let us now consider the functions<fn xml:id="ch4-corrected-1">The original prints the second exponent as <m>\mu</m>, an apparent misprint. The next form of <m>f'</m> has <m>y^{\mu'}</m>, with <m>y = l_{s'} x</m>.</fn>
             <md>
-                f = e_r(l_s x)^\mu, \quad f' = e_{r'}(l_{s'} x)^\mu,
+                f = e_r(l_s x)^\mu, \quad f' = e_{r'}(l_{s'} x)^{\mu'},
             </md>
             where <m>\mu</m>, <m>\mu'</m> are positive and not equal to 1. If <m>r = r'</m>, <m>f \succ f'</m> or <m>f \prec f'</m> according as <m>s \lt s'</m> or <m>s \gt s'</m>. If <m>s = s'</m>, the same relations hold according as <m>r \gt r'</m> or <m>r \lt r'</m>. If <m>r = r'</m> and <m>s = s'</m>, then <m>f \succ f'</m> or <m>f \prec f'</m> according as <m>\mu \gt \mu'</m> or <m>\mu \lt \mu'</m>. Leaving these cases aside, suppose <m>s \gt s'</m>, <m>s - s' = \sigma \gt 0</m>. Putting <m>l_{s'} x = y</m>, we obtain
             <md>
                 f = e_r(l_\sigma y)^\mu, \quad f' = e_{r'} y^{\mu'}.
             </md>
-            If <m>r \lt r'</m> it is clear that <m>f \prec \phi</m>. If <m>r \gt r'</m>, let <m>r - r' = \rho</m>; then
+            If <m>r \lt r'</m> it is clear that <m>f \prec f'</m><fn xml:id="ch4-corrected-2">The original prints <m>f \prec \phi</m>, an apparent misprint. The two functions compared are <m>f</m> and <m>f'</m>.</fn>. If <m>r \gt r'</m>, let <m>r - r' = \rho</m>; then
             <md>
                 l_r f = (l_\sigma y)^\mu, \quad l_r f' = l_\rho y^{\mu'} \asympbar l_\rho y:
             </md>
@@ -200,7 +200,7 @@
             It is important to have clear ideas as to the degree of accuracy of such representations of <m>f</m>. The simplest method is to take logarithms repeatedly, as in <xref ref="ch4-art-3"/> above.
         </p>
         <p>
-            In the first example the term <m>\epsilon</m> does not affect the increase of <m>f</m>: we have <m>f \sim ex^\alpha</m>. This is not true in the second; but <m>lf \sim x^\alpha</m>, so that the term <m>\epsilon</m> does not affect the increase of <m>lf</m>; while in the third this is not true, though <m>llf \sim \alpha</m>. Of the three formulae the first gives the most, and the last the least, information as to the increase of <m>f</m> (see also <xref ref="ch7-section-3"/>).
+            In the first example the term <m>\epsilon</m> does not affect the increase of <m>f</m>: we have <m>f \sim ex^\alpha</m>. This is not true in the second; but <m>lf \sim x^\alpha</m>, so that the term <m>\epsilon</m> does not affect the increase of <m>lf</m>; while in the third this is not true, though <m>llf \sim \alpha\, lx</m><fn xml:id="ch4-corrected-3">The original prints <m>llf \sim \alpha</m>, an apparent misprint. In the third form <m>lf = x^{\alpha+\epsilon}</m>, so that <m>llf = (\alpha + \epsilon)\, lx</m>.</fn>. Of the three formulae the first gives the most, and the last the least, information as to the increase of <m>f</m> (see also <xref ref="ch7-section-3"/>).
         </p>
         <!-- page 25 (PDF 39) -->
         <p>

@@ -1,0 +1,31 @@
+entry: ch4
+decisions:
+  - pdf_page: 36
+    where: 'p. 22'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'f'' = e_{r''}(l_{s''} x)^\mu,'
+    corrected: 'f'' = e_{r''}(l_{s''} x)^{\mu''},'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 36
+    where: 'p. 22'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>r \lt r''</m> it is clear that <m>f \prec \phi</m>'
+    corrected: '<m>r \lt r''</m> it is clear that <m>f \prec f''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 38
+    where: 'p. 24'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'llf \sim \alpha'
+    corrected: 'llf \sim \alpha\, lx'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+summary: "Only the corrections of apparent misprints are recorded here."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

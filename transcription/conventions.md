@@ -84,5 +84,15 @@ is raised in its notes for the reviewer rather than changed silently.
 
 - A letter that the scan has damaged (an e whose bar has not printed, read as c) is a
   failure of the scan, not a misprint: transcribe the intended word ("equation", not
-  "cquation"; "et seq.", not "et scq.").  Keep as printed only what is a real misprint in
-  the type, and list it in the notes.
+  "cquation"; "et seq.", not "et scq.").  A real misprint in the type is another matter: see
+  "Corrected misprints" below.
+
+## Corrected misprints
+
+- An apparent misprint is corrected in the text, with a footnote at the spot (`xml:id="…-corrected-k"`,
+  shown as "corrected") that gives what the original prints (the library's transcription policy). This is
+  done only where the page is clear, only one correction works, the surrounding text or mathematics forces
+  it and nothing else has to change, and only when a second reviewer who is not shown the correction
+  arrives at it too.
+- Everything else stays as printed, with a comment: unusual or inconsistent notation, old spelling, slips
+  of punctuation, and anything that may be an error of the author's mathematics rather than of the printing.

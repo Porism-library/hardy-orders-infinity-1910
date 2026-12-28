@@ -42,7 +42,7 @@
                     <!-- Original: (1) -->
                     <mrow xml:id="ch7-equation-1-1" number="yes">f(x+a) \sim f(x)</mrow>
                 </md>
-                if <m>a \prec 1</m> and <m>e^{-\Delta x} \prec f \prec e_{\Delta x}</m>. If <m>f'/f \prec 1</m>, <foreign xml:lang="la">i.e.</foreign> if <m>e^{-\delta x} \prec f \prec e^{\delta x}</m>, the
+                if <m>a \prec 1</m> and <m>e^{-\Delta x} \prec f \prec e^{\Delta x}</m><fn xml:id="ch7-corrected-1">The original prints <m>e_{\Delta x}</m>, an apparent misprint. It pairs with <m>e^{-\Delta x}</m>, as <m>e^{\delta x}</m> does with <m>e^{-\delta x}</m> in the next line.</fn>. If <m>f'/f \prec 1</m>, <foreign xml:lang="la">i.e.</foreign> if <m>e^{-\delta x} \prec f \prec e^{\delta x}</m>, the
                 relation <xref ref="ch7-equation-1-1"/> holds for <m>a \prec f/f'</m>: it certainly holds, for instance, if
                 <m>a = x\{f(x)\}^{-\mu}</m>, where <m>\mu \gt 0</m>, since <m>x/f^{\mu} \prec f/f'</m> whenever <m>f \succ 1</m><!-- Original: footnote † --><fn>For <m>\int^{\infty} f^{-1-\mu} f'\, dx</m> is convergent, and so <m>f'/f^{1+\mu} \prec 1/x</m>.</fn>.
             </p>
@@ -140,7 +140,7 @@
                     <md>
                         <mrow>\frac{f\{xf(x)\}}{f(x)} \asympbar 1,\quad e\left\{\frac{xlf(x)f'(x)}{f(x)}\right\} \asympbar 1;</mrow>
                     </md>
-                    and the limits of the two functions are the same: and if <m>e^{-\delta\surd(lx)} \prec e^{\delta\surd(lx)}</m> this
+                    and the limits of the two functions are the same: and if <m>e^{-\delta\surd(lx)} \prec f \prec e^{\delta\surd(lx)}</m><fn xml:id="ch7-corrected-2">The original prints <m>e^{-\delta\surd(lx)} \prec e^{\delta\surd(lx)}</m>, without the <m>f</m>, an apparent misprint. Compare the condition two lines above.</fn> this
                     limit is unity.
                 </p>
             </statement>

@@ -99,7 +99,7 @@
             </md>
             or <m>f \prec \phi</m>, and is therefore impossible; similarly for <m>-f' \asymp -\phi'</m>; so we must have <m>-f' \succ -\phi'</m>, a relation which we have agreed also to denote by <m>f' \succ \phi'</m>.
             The case in which <m>f \asymp 1</m> is exceptional; any one of the relations <m>f' \succ \phi'</m>, etc. may then hold.
-            Thus if <m>f = 1 + e^{-x}</m>, <m>f' = 1/x</m>, we have <m>f \succ \phi</m>, <m>f' \prec \phi'</m>.
+            Thus if <m>f = 1 + e^{-x}</m>, <m>\phi = 1/x</m><fn xml:id="ch6-corrected-1">The original prints <m>f' = 1/x</m>, an apparent misprint. Here <m>f' = -e^{-x}</m>, and the two functions compared are <m>f</m> and <m>\phi</m>.</fn>, we have <m>f \succ \phi</m>, <m>f' \prec \phi'</m>.
             The fact is that in this case <m>f</m>, regarded as the integral of <m>f'</m>, is dominated by the constant of integration.
         </p>
 
