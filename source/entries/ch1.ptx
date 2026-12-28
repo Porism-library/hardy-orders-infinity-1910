@@ -12,7 +12,7 @@
             of a function <m>f(n)</m> of a positive integral variable <m>n</m>, when <m>n</m> is <sq>large,</sq>
             or of a function <m>f(x)</m> of a continuous variable <m>x</m>, when <m>x</m> is <sq>large</sq> or
             <sq>small</sq> or <sq>nearly equal to <m>a</m>,</sq> are of the greatest importance even in
-            the most elementary stages of mathematical analysis<!-- Original: footnote * on page 1 --><fn>See, for instance, my <pubtitle>Course of pure mathematics</pubtitle>, pp. 168 <foreign xml:lang="la">et seq.</foreign>, 183 <foreign xml:lang="la">et seq.</foreign>, 344 <foreign xml:lang="la">et seq.</foreign>, 350.</fn>.
+            the most elementary stages of mathematical analysis<!-- Original: footnote * on page 1 --><fn>See, for instance, my <url href="https://porism-library.org/hardy-course-pure-mathematics-1908/ch5.html#ch5-ex-XXXVII-1" visual=""><pubtitle>Course of pure mathematics</pubtitle>, pp. 168</url> <foreign xml:lang="la">et seq.</foreign>, 183 <foreign xml:lang="la">et seq.</foreign>, 344 <foreign xml:lang="la">et seq.</foreign>, 350.</fn>.
             The student
             soon learns that as <m>x</m> tends to infinity (<m>x \to \infty</m>) then also <m>x^2 \to \infty</m>, and
             moreover that <m>x^2</m> tends to infinity <em>more rapidly than <m>x</m></em>, <foreign xml:lang="la">i.e.</foreign> that the
