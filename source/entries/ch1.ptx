@@ -18,7 +18,7 @@
             moreover that <m>x^2</m> tends to infinity <em>more rapidly than <m>x</m></em>, <foreign xml:lang="la">i.e.</foreign> that the
             ratio <m>x^2/x</m> tends to infinity as well; and that <m>x^3</m> tends to infinity more
             rapidly than <m>x^2</m>, and so on indefinitely: and it is not long before he
-            begins to appreciate the idea of a <sq>scale of infinity</sq> <m>(x^n)</m> formed by the
+            begins to appreciate the idea of a <sq><term>scale of infinity</term></sq> <m>(x^n)</m> formed by the
             functions <m>x, x^2, x^3, \dots, x^n, \dots</m>. This scale he may supplement and to
             some extent complete by the interpolation of fractional powers of <m>x</m>,
             and, when he is familiar with the elements of the theory of the
@@ -98,7 +98,7 @@
         <p>
             When we can compare the increase of <m>f</m> with that of some standard
             function <m>\phi</m> by means of a relation of the type <m>f \asymp \phi</m>, we shall say that
-            <m>\phi</m> <em>measures</em>, or simply <em>is</em>, the increase of <m>f</m>. Thus we shall say that
+            <m>\phi</m> <term>measures</term>, or simply <em>is</em>, the increase of <m>f</m>. Thus we shall say that
             the increase of <m>2x^2 + x + 3</m> is <m>x^2</m>.
         </p>
         <p>

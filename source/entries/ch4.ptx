@@ -82,7 +82,7 @@
             </md>
         </p>
         <p>
-            These relations enable us to interpolate to any extent among what we may call the fundamental logarithmico-exponential orders of infinity, viz. <m>(l_k x)^\gamma</m>, <m>x^\gamma</m>, <m>e_k x^\gamma</m>. Thus
+            These relations enable us to interpolate to any extent among what we may call the <term>fundamental logarithmico-exponential orders of infinity</term>, viz. <m>(l_k x)^\gamma</m>, <m>x^\gamma</m>, <m>e_k x^\gamma</m>. Thus
             <md>
                 <mrow>\amp e^{(lx)^{1+\delta}}, \quad e^{e^{(llx)^{1+\delta}}}, \quad \ldots,</mrow>
                 <mrow>\text{and} \qquad \amp e^{e^{(lx)^{1-\delta}}}, \quad e^{e^{e^{(llx)^{1-\delta}}}}, \quad \ldots,</mrow>
