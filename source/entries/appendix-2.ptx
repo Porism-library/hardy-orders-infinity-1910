@@ -74,7 +74,7 @@
                 Bromwich, <pubtitle>Infinite series</pubtitle>, pp. 29, 37.
             </p>
             <p>
-                Hardy, <pubtitle>Course of pure mathematics</pubtitle>, pp. 357 <foreign xml:lang="la">et seq.</foreign>
+                Hardy, <url href="https://porism-library.org/hardy-course-pure-mathematics-1908/ch9.html#ch9-page-357" visual=""><pubtitle>Course of pure mathematics</pubtitle>, pp. 357</url> <foreign xml:lang="la">et seq.</foreign>
             </p>
             <p>
                 Chrystal, <pubtitle>Algebra</pubtitle>, vol. 2, pp. 109 <foreign xml:lang="la">et seq.</foreign>]
@@ -163,7 +163,7 @@
             where <m>\phi(x)</m> is a positive and decreasing function of <m>x</m>, tends to a limit as <m>n \to \infty</m>.
         </p>
         <p>
-            [For (i) see Cauchy, <pubtitle>Analyse algébrique</pubtitle>, p. 52; Stolz, <pubtitle>Math. Annalen</pubtitle>, Bd. 14, S. 232, or <pubtitle>Allgemeine Arithmetik</pubtitle>, Bd. 1, S. 173; Jensen, <pubtitle>Tidskrift for Mathematik</pubtitle> (5), Bd. 2, S. 81; Bromwich, <pubtitle>Infinite series</pubtitle>, p. 378, and <pubtitle>Proc. Lond. Math. Soc.</pubtitle>, ser. 2, vol. 7, p. 101. Proofs of (iii) will be found in almost any modern treatise on analysis: <foreign xml:lang="la">e.g.</foreign>, Bromwich, <pubtitle>Infinite series</pubtitle>, p. 29; Hardy, <pubtitle>Course of pure mathematics</pubtitle>, p. 305. An important extension to <em>slowly oscillating</em> series has been given recently by Bromwich (<pubtitle>Proc. Lond. Math. Soc.</pubtitle>, ser. 2, vol. 7, p. 327).]
+            [For (i) see Cauchy, <pubtitle>Analyse algébrique</pubtitle>, p. 52; Stolz, <pubtitle>Math. Annalen</pubtitle>, Bd. 14, S. 232, or <pubtitle>Allgemeine Arithmetik</pubtitle>, Bd. 1, S. 173; Jensen, <pubtitle>Tidskrift for Mathematik</pubtitle> (5), Bd. 2, S. 81; Bromwich, <pubtitle>Infinite series</pubtitle>, p. 378, and <pubtitle>Proc. Lond. Math. Soc.</pubtitle>, ser. 2, vol. 7, p. 101. Proofs of (iii) will be found in almost any modern treatise on analysis: <foreign xml:lang="la">e.g.</foreign>, Bromwich, <pubtitle>Infinite series</pubtitle>, p. 29; Hardy, <url href="https://porism-library.org/hardy-course-pure-mathematics-1908/ch8.html#ch8-page-305" visual=""><pubtitle>Course of pure mathematics</pubtitle>, p. 305</url>. An important extension to <em>slowly oscillating</em> series has been given recently by Bromwich (<pubtitle>Proc. Lond. Math. Soc.</pubtitle>, ser. 2, vol. 7, p. 327).]
         </p>
         <p>
             Among the most important results which follow from these theorems are
