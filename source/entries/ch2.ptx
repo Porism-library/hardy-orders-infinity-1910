@@ -34,7 +34,7 @@
         </p>
         <!-- Small type in the original: the next paragraph -->
         <p>
-            These scales are <em>enumerable</em> scales, formed by a simple progression of
+            These scales are <term>enumerable</term> scales, formed by a simple progression of
             functions.  We can also, of course, by replacing the integral parameter <m>n</m> by
             a continuous parameter <m>\alpha</m>, define scales containing a non-enumerable
             multiplicity of functions: the simplest is <m>(x^\alpha)</m>, where <m>\alpha</m> is any
@@ -54,7 +54,7 @@
             <creator>Paul du Bois-Reymond</creator>
             <statement>
                 <p>
-                    Given any ascending scale of increasing functions <m>\phi_n</m>, <foreign xml:lang="la">i.e.</foreign> a
+                    Given any <term>ascending scale</term> of increasing functions <m>\phi_n</m>, <foreign xml:lang="la">i.e.</foreign> a
                     series of functions such that
                     <m>\phi_1 \prec \phi_2 \prec \phi_3 \prec \dots</m>, we can always find a
                     function <m>f</m> which increases more rapidly than any function of the
@@ -371,7 +371,7 @@
             <statement>
                 <p>
                     Given any continuous increasing function <m>\phi(x)</m>, we can always find
-                    an integral function <m>f(x)</m> (<foreign xml:lang="la">i.e.</foreign> a function <m>f(x)</m> defined by a
+                    an <term>integral function</term> <m>f(x)</m> (<foreign xml:lang="la">i.e.</foreign> a function <m>f(x)</m> defined by a
                     power series <m>\sum a_n x^n</m> convergent for all values of <m>x</m>) such
                     that <m>f(x) \succ \phi(x)</m>.
                 </p>
@@ -420,7 +420,7 @@
         <p>
             So far we have confined our attention to ascending scales, such as <m>x</m>,
             <m>x^2</m>, <m>x^3</m>, <m>\dots</m>, <m>x^n</m>, <m>\dots</m> or <m>(x^n)</m>; but it
-            is obvious that we may consider in a similar manner <em>descending</em> scales such
+            is obvious that we may consider in a similar manner <term>descending</term> scales such
             as <m>x</m>, <m>\surd x</m>, <m>{}^3\!\surd x</m>, <m>\dots</m>,
             <m>{}^n\!\surd x</m>, <m>\dots</m> or <m>({}^n\!\surd x)</m>.  It is very generally
             (though not always) true that if <m>(\phi_n)</m> is an ascending scale, and
