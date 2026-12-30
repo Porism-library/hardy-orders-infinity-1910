@@ -203,7 +203,7 @@
             </p>
             <!-- page 31 (PDF 45) -->
             <p>
-                As <m>x</m> increases, the index <m>\nu</m> of <m>\varpi(x)</m> increases, and tends to <m>\infty</m> with <m>x</m><fn xml:id="ch5-corrected-1">The original prints with <m>n</m>, an apparent misprint. It is <m>\nu</m> as a function of <m>x</m> that is meant.</fn>: it thus defines a function <m>\nu(x)</m> such that
+                As <m>x</m> increases, the index <m>\nu</m> of <m>\varpi(x)</m> increases, and tends to <m>\infty</m> with <m>x</m><fn xml:id="ch5-corrected-1">The original prints with <m>n</m>, an apparent misprint for <m>x</m>. It is <m>\nu</m> as a function of <m>x</m> that is meant.</fn>: it thus defines a function <m>\nu(x)</m> such that
                 <md>
                     <mrow>\nu(x) = i, \quad (\xi_i \lt x \lt \xi_{i+1}).</mrow>
                 </md>
